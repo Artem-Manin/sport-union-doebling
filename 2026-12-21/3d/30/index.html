@@ -133,7 +133,8 @@ footer a{color:var(--accent);font-weight:600;font-size:.875rem}
 </section>
 <aside id="reference">
 <div class="bar"><b>Original footage</b><button id="wideSource" aria-pressed="false">Full panorama</button></div>
-<div id="film"><video id="source" playsinline webkit-playsinline muted preload="auto" data-offset-frames="29" data-clip="../../30.mp4"></video></div>
+<div id="film"><video id="source" playsinline webkit-playsinline muted preload="auto" data-offset-frames="29" data-clip="../../30.mp4"></video>
+<p id="clipStatus" class="hint" role="status" hidden>Match footage is unavailable. You can still play the 3D replay.</p></div>
 <div class="bar"><b>Four passes and a shot</b><small>Jump to touch</small></div>
 <div id="events"></div>
 <p class="hint"><b>≈ Estimated</b> &nbsp;The ball leaves the bottom of the picture during pass 3. White 3 partly hides the shot. Use the arrows to compare adjacent frames.</p>
@@ -1066,7 +1067,29 @@ if(replay&&!location.search.includes('export')){
    const [a,x]=keys[Math.max(0,j-1)],[b,y]=keys[j]
    ref.style.objectPosition=(b===a?x:x+(y-x)*(t-a)/(b-a))+'% center'
  }
+ // Keep the 3D controls usable when a mobile media player cannot open the clip.
+ let soloId=null
+ function stopSolo(){
+   if(soloId===null)return
+   cancelAnimationFrame(soloId)
+   soloId=null
+   $('play').textContent='Play'
+ }
+ function solo(){
+   let previous=performance.now()
+   $('play').textContent='Pause'
+   function step(now){
+     const next=t+Math.max(0,now-previous)*.001*Number($('rate').value)
+     previous=now
+     if(next>=durationEnd){finish();return}
+     draw(Math.min(next,last/25),Math.min(last,Math.floor(next*25)))
+     soloId=requestAnimationFrame(step)
+   }
+   const durationEnd=(last+1)/25
+   soloId=requestAnimationFrame(step)
+ }
  function jump(v){
+   stopSolo()
    ref.pause()
    const frame=frameFor(v)
    if(ref.readyState||!ref.dataset.clip)ref.currentTime=frame===first?0:(frame-first+.02)/25
@@ -1077,8 +1100,10 @@ if(replay&&!location.search.includes('export')){
    document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===key))
  }
  function play(){
+   if(soloId!==null){stopSolo();return}
    if(!ref.paused){ref.pause();return}
    if(ref.ended||t>=last/25)jump(start)
+   if(ref.hidden){solo();return}
    ref.playbackRate=+$('rate').value
    ref.play().catch(e=>{
      if(e.name==='AbortError')return
@@ -1175,15 +1200,26 @@ if(replay&&!location.search.includes('export')){
  if(ref.dataset.clip){
    $('play').disabled=$('restart').disabled=true
    $('play').textContent='Loading'
-   ref.onloadedmetadata=()=>{
-     if(t>start)jump(t)
+   function showClip(available){
+     if(full&&!available)$('wideSource').click()
+     $('wideSource').hidden=ref.hidden=!available
+     $('clipStatus').hidden=available
      $('play').disabled=$('restart').disabled=false
-     $('play').textContent='Play'
+     if(soloId===null)$('play').textContent='Play'
+   }
+   const waitForClip=setTimeout(()=>{if(!ref.readyState)showClip(false)},4500)
+   ref.onloadedmetadata=()=>{
+     clearTimeout(waitForClip)
+     const resume=soloId!==null
+     stopSolo()
+     showClip(true)
+     if(t>start)jump(t)
+     if(resume)play()
    }
    ref.onerror=()=>{
-     $('fail').textContent='The match clip could not load. Use the frame controls or watch the 3D video below.'
-     $('fail').hidden=false
-     $('play').textContent='Play'
+     clearTimeout(waitForClip)
+     ref.pause()
+     showClip(false)
    }
    loadClip(ref)
  }
