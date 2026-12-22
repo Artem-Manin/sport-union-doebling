@@ -133,7 +133,7 @@ footer a{color:var(--accent);font-weight:600;font-size:.875rem}
 </section>
 <aside id="reference">
 <div class="bar"><b>Original footage</b><button id="wideSource" aria-pressed="false">Full panorama</button></div>
-<div id="film"><video id="source" playsinline muted preload="auto" data-offset-frames="29" data-clip="../../30.mp4"></video></div>
+<div id="film"><video id="source" playsinline webkit-playsinline muted preload="auto" data-offset-frames="29" data-clip="../../30.mp4"></video></div>
 <div class="bar"><b>Four passes and a shot</b><small>Jump to touch</small></div>
 <div id="events"></div>
 <p class="hint"><b>≈ Estimated</b> &nbsp;The ball leaves the bottom of the picture during pass 3. White 3 partly hides the shot. Use the arrows to compare adjacent frames.</p>
@@ -1011,17 +1011,9 @@ return {duration,scene,camera,renderer,people,seek,draw,resize,view,orbit,render
 </script>
 <script>
 const $=id=>document.getElementById(id),ref=$('source'),world=$('world')
-// Some hosts return a complete MP4 for a range request, leaving Chrome unable to seek.
-// Load each short public movie once and let the browser seek within the local copy.
-async function loadClip(video){
- const url=video.dataset.clip
- if(!url)return
- if(location.protocol==='file:'){video.src=url;return}
- try{
-   const response=await fetch(url)
-   if(!response.ok)throw Error('Clip unavailable')
-   video.src=URL.createObjectURL(await response.blob())
- }catch{video.src=url}
+// GitHub Pages serves byte ranges. Keep playback and seeking in the native media player.
+function loadClip(video){
+ if(video.dataset.clip)video.src=video.dataset.clip
 }
 let replay
 try{replay=window.replay=buildCourt(world,30)}catch(e){
@@ -1064,7 +1056,9 @@ if(replay&&!location.search.includes('export')){
    $('pos').value=frame
    $('frame').textContent=(frame-first+1)+' / '+(last-first+1)
    $('clock').textContent=stamp(t)
-   $('caption').textContent=cues.findLast(([at])=>at<=t)[1]
+   let cue=cues.length-1
+   while(cue>0&&cues[cue][0]>t)cue--
+   $('caption').textContent=cues[cue][1]
    buttons.forEach((b,i)=>b.classList.toggle('current',t>=events[i][0]-.01&&t<(events[i+1]?.[0]??10.52)-.01))
    // Pan a crop of the unaltered reference. The wider view retains both goals.
    const keys=[[0,41],[1.5,53],[3.3,64],[4.3,81],[6.5,79],[7.12,66],[7.86,17],[8.6,12],[9.2,15],[10.04,0],[12,0]]
@@ -1075,7 +1069,7 @@ if(replay&&!location.search.includes('export')){
  function jump(v){
    ref.pause()
    const frame=frameFor(v)
-   if(ref.readyState||!ref.dataset.clip)ref.currentTime=(frame-first+.02)/25
+   if(ref.readyState||!ref.dataset.clip)ref.currentTime=frame===first?0:(frame-first+.02)/25
    draw(Math.max(start,Math.min(v,last/25)))
  }
  function view(key){
@@ -1092,19 +1086,46 @@ if(replay&&!location.search.includes('export')){
      $('fail').hidden=false
    })
  }
- function sync(){
-   if(!ref.paused&&!ref.seeking){
-     // Render the model continuously between source frames, even at quarter speed.
-     if(first && ref.currentTime>=refEnd)finish()
-     else{
-       const now=Math.min(last/25,start+ref.currentTime)
-       if(t!==now)draw(now,Math.floor(now*25))
-     }
-   }
-   requestAnimationFrame(sync)
+ // Use presented frames and media events even when the browser throttles animation
+ // callbacks or continues to report a seek. Only an explicit jump can go backwards.
+ let animationId=null,videoId=null
+ function advance(seconds){
+   if(ref.paused||!Number.isFinite(seconds))return
+   if(first&&seconds>=refEnd){finish();return}
+   const now=Math.min(last/25,start+seconds)
+   if(now>t)draw(now,Math.floor(now*25+1e-6))
  }
- ref.onplay=()=>$('play').textContent='Pause'
- ref.onpause=()=>$('play').textContent='Play'
+ function animate(){
+   animationId=requestAnimationFrame(animate)
+   advance(ref.currentTime)
+ }
+ function presented(_,frame){
+   videoId=ref.requestVideoFrameCallback(presented)
+   advance(frame.mediaTime)
+ }
+ function stopSync(){
+   if(animationId!==null)cancelAnimationFrame(animationId)
+   if(videoId!==null)ref.cancelVideoFrameCallback(videoId)
+   animationId=videoId=null
+ }
+ function startSync(){
+   stopSync()
+   if(ref.paused)return
+   $('play').textContent='Pause'
+   animationId=requestAnimationFrame(animate)
+   if(ref.requestVideoFrameCallback&&ref.cancelVideoFrameCallback)
+     videoId=ref.requestVideoFrameCallback(presented)
+   advance(ref.currentTime)
+ }
+ ref.onplay=ref.onplaying=startSync
+ ref.ontimeupdate=ref.onseeked=()=>advance(ref.currentTime)
+ ref.onpause=()=>{
+   if(!ref.paused)return
+   stopSync()
+   $('play').textContent='Play'
+ }
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)startSync()})
+ window.addEventListener('pageshow',startSync)
  function finish(){jump(loop?start:last/25);if(loop)play()}
  ref.onended=finish
  $('play').onclick=play;$('restart').onclick=()=>{jump(start);play()}
@@ -1155,7 +1176,7 @@ if(replay&&!location.search.includes('export')){
    $('play').disabled=$('restart').disabled=true
    $('play').textContent='Loading'
    ref.onloadedmetadata=()=>{
-     jump(t)
+     if(t>start)jump(t)
      $('play').disabled=$('restart').disabled=false
      $('play').textContent='Play'
    }
@@ -1166,7 +1187,7 @@ if(replay&&!location.search.includes('export')){
    }
    loadClip(ref)
  }
- replay.resize();view('play');replay.trail(true);jump(start);sync()
+ replay.resize();view('play');replay.trail(true);draw(start)
 }
 </script>
 </body>
