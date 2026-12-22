@@ -56,7 +56,7 @@ video{display:block;aspect-ratio:1.85;width:100%;object-fit:cover}
 .full video{object-fit:contain;aspect-ratio:3.6}
 .full{grid-column:1/-1;grid-row:1}
 .full #film{max-height:68vh}.full video{max-height:68vh}
-.full #events,.full .hint{display:none}
+.full #events,.full .hint,.full #film+.bar{display:none}
 main:has(.full) section{grid-column:1/-1}
 main:has(.full) .viewport,main:has(.full) nav{display:none}
 #events{padding:0 10px 8px}
@@ -81,6 +81,19 @@ select{appearance:none;padding-right:25px;background-image:linear-gradient(45deg
 select:hover{background-color:#355566}
 #events time{font-size:.875rem}
 footer a{color:var(--accent);font-weight:600;font-size:.875rem}
+@media(min-width:641px){
+ canvas{max-height:var(--scene-room,none)}
+ .full #film,.full video{max-height:var(--film-room,68vh)}
+}
+@media(min-width:641px) and (max-height:850px){
+ body{padding-block:10px}
+ header{margin-bottom:10px}
+ h1{font-size:clamp(23px,2vw,30px);margin-top:0}
+ nav,.bar,aside .bar{padding-block:7px}
+ .transport{padding-block:5px 10px}
+ #events button{padding-block:6px}
+ .hint{padding-block:8px}
+}
 @media(max-width:640px){.time,.eyebrow{font-size:.75rem}.transport{gap:5px}#loop{margin-left:auto}nav{justify-content:center}.toggles{margin:auto}}
 @media(max-width:395px){#events button{grid-template-columns:26px 1fr auto;gap:6px;padding:8px 4px}#events time{font-size:.78rem}#events small{font-size:.8rem}#clock{font-size:16px}h1{font-size:21px}}
 @media(max-width:460px){
@@ -1106,6 +1119,7 @@ if(replay&&!location.search.includes('export')){
    full=toggle($('wideSource'))
    $('reference').classList.toggle('full',full)
    $('wideSource').textContent=full?'Back to 3D':'Full panorama'
+   fitPlayer()
    if(!full)replay.resize()
  }
  $('out').onclick=()=>replay.orbit(0,0,1.22)
@@ -1117,6 +1131,25 @@ if(replay&&!location.search.includes('export')){
    const id={ArrowLeft:'prev',ArrowRight:'next',' ':'play',Escape:full?'wideSource':''}[e.key]
    if(id){e.preventDefault();$(id).click()}
  }
+ // Reserve the actual height of the camera controls and transport, including wrapped rows.
+ const panel=world.closest('section'),stage=world.parentElement
+ function fitPlayer(){
+   if(full){
+     const film=$('film').getBoundingClientRect()
+     const below=panel.getBoundingClientRect().bottom-film.bottom
+     const room=innerHeight-film.top-scrollY-below-12
+     $('reference').style.setProperty('--film-room',Math.max(100,Math.floor(room))+'px')
+   }else{
+     const scene=stage.getBoundingClientRect()
+     const below=panel.getBoundingClientRect().bottom-scene.bottom
+     const room=innerHeight-scene.top-scrollY-below-12
+     world.style.setProperty('--scene-room',Math.max(120,Math.floor(room))+'px')
+   }
+ }
+ const layout=new ResizeObserver(fitPlayer)
+ document.querySelectorAll('header,nav,section .bar,.transport,aside .bar:first-child').forEach(el=>layout.observe(el))
+ window.addEventListener('resize',fitPlayer)
+ fitPlayer()
  new ResizeObserver(()=>{if(!full)replay.resize()}).observe(world)
  if(ref.dataset.clip){
    $('play').disabled=$('restart').disabled=true
