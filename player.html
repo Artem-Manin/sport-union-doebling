@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src 'self' file:; base-uri 'none'">
+<title>Sport Union Döbling · 49 goals · 21 December 2026</title>
+<meta name="description" content="Blue 28–21 White. Replay every goal, find your teammates and share a favourite finish.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sport Union Döbling">
+<meta property="og:title" content="Sport Union Döbling · All 49 goals">
+<meta property="og:description" content="Blue 28–21 White · 21 December 2026. Watch the goals and find each scorer and assist.">
+<meta property="og:url" content="https://artem-manin.github.io/sport-union-doebling/2026-12-21/">
+<meta property="og:image" content="https://artem-manin.github.io/sport-union-doebling/2026-12-21/match-20261221.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A shot at the left goal in Sport Union Döbling's 28–21 match on 21 December 2026.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{color-scheme:dark;--bg:#0b151d;--panel:#152631;--edge:#2b424f;--muted:#b6c8d2;--mint:#a7f5d2;--blue:#8accff}
+body{margin:auto;max-width:1450px;padding:14px 12px 30px;background:var(--bg);color:#f5f8fc;font:15px/1.4 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,p{margin:0}
+h1{font-size:clamp(17px,4.7vw,23px);letter-spacing:-.03em}
+h2{font-size:clamp(24px,5vw,34px);line-height:1.16;letter-spacing:-.035em;margin:8px 0 4px;overflow-wrap:anywhere}
+small,#date,#position,#notice{font-size:13px;color:var(--muted)}
+button,select,input{font:600 14px/1.3 system-ui,sans-serif;border:0;border-radius:9px;color:inherit;background:#253d4c;padding:10px 12px;min-height:44px}
+button,select{cursor:pointer}
+button{display:inline-flex;align-items:center;justify-content:center;gap:6px}
+button:disabled{opacity:.55;cursor:default}
+button:hover:enabled,select:hover{background:#365668}
+button[aria-pressed=true],#start{color:#09271d;background:var(--mint)}
+button[aria-pressed=true]:hover,#start:hover{background:#c8ffe8}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+header,.row,.club,.actions,#filters{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header{margin-bottom:14px}
+.back{display:inline-block;text-decoration:none;color:var(--mint);font-size:14px;font-weight:600;margin:0 0 15px}
+.back:hover{text-decoration:underline}
+#pitch{color:var(--mint);display:none}
+#notice:not(:empty){margin:-5px 0 14px}
+#link{width:100%;margin-bottom:14px}
+main{display:grid;gap:18px}
+article,aside{min-width:0;background:var(--panel);border-radius:16px;align-self:start}
+#info{padding:14px}
+#when{font-size:13px;color:var(--muted)}#time{white-space:nowrap}
+#when b{color:#fff}
+#score{font-size:21px;font-weight:700;letter-spacing:-.03em;white-space:nowrap}
+#score small{font-weight:550;letter-spacing:0;vertical-align:2px}
+#score small:first-child,.Blue{color:var(--blue)}
+#score small:last-child,.White{color:#fff}
+#assist{color:var(--muted);overflow-wrap:anywhere}
+video{display:block;width:100%;aspect-ratio:1920/534;background:#000}
+#error{padding:12px;color:#ffdd9e}
+.actions{padding:12px}
+#start,#finish{flex:auto}
+#pager{padding:8px 12px;border-top:1px solid var(--edge)}
+#pager button{background:transparent;color:var(--mint);padding:8px 4px}
+#pager button:hover:enabled{color:white}
+#filters{padding:12px;gap:5px;border-bottom:1px solid var(--edge)}
+#filters button{padding:8px 10px}
+#scorers{min-width:0;flex:1;margin-left:4px;padding:8px;text-overflow:ellipsis}
+#list{padding:6px}
+#list button{width:100%;display:grid;grid-template-columns:30px 1fr auto;gap:10px;text-align:left;background:transparent;padding:10px}
+#list button:hover{background:#203846}
+#list button[aria-current]{background:#24454b;box-shadow:inset 3px 0 var(--mint)}
+#list button[aria-current] .index{color:var(--mint)}
+#list button:focus-visible{outline-offset:-2px}
+#list .index{color:var(--muted);font-size:13px}
+#list strong{font-weight:600;overflow-wrap:anywhere}
+#list small{display:block;font-weight:450;margin-top:3px}
+#list b{font-size:17px}
+@media(max-width:355px){
+ body{padding:10px 8px}button,select,#filters button{padding:7px;font-size:13px}
+ #info,.actions,#filters{padding:10px}#score small,#when{font-size:12px}
+ #start svg,#finish svg{display:none}
+}
+@media(min-width:620px){
+ body{padding:24px 3vw}.club{gap:14px}#pitch{display:block}
+ #info{padding:18px 22px}.actions{padding:16px 20px}#pager{padding:10px 18px}
+ #score{font-size:27px}#score small,#when{font-size:15px}
+}
+@media(min-width:930px){
+ main{grid-template-columns:minmax(0,1fr) clamp(340px,27vw,400px);gap:22px}
+ #list{max-height:calc(100dvh - 220px);min-height:260px;overflow:auto;scrollbar-color:#466575 transparent}
+}
+</style>
+</head>
+<body>
+<a class="back" href="../index.html">← All matches</a>
+<header>
+  <div class="club">
+    <svg id="pitch" width="46" height="32" viewBox="0 0 46 32" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <rect x="1" y="1" width="44" height="30" rx="4"/><path d="M23 1v30M1 9h8v14H1m44 0h-8V9h8"/><circle cx="23" cy="16" r="6"/>
+    </svg>
+    <div><h1 id="club"></h1><p id="date"></p></div>
+  </div>
+  <button id="share">
+    <svg width="17" height="18" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12V1m-4 4 4-4 4 4M4 8H1v10h16V8h-3"/></svg>
+    <span id="shareLabel">Share</span>
+  </button>
+</header>
+<p id="notice" role="status"></p><input id="link" readonly hidden aria-label="Goal link">
+<main>
+  <article aria-labelledby="name">
+    <div id="info" aria-live="polite">
+      <div class="row"><div id="when"><b id="number"></b> · <span id="team"></span> · <span id="time"></span></div>
+        <div id="score"><small>Blue</small> <span id="tally"></span> <small>White</small></div>
+      </div>
+      <h2 id="name"></h2><p id="assist"></p>
+    </div>
+    <video id="video" muted playsinline controls preload="auto" aria-label="Goal replay"></video>
+    <p id="error" role="alert" hidden>Couldn’t load this clip.</p>
+    <div class="actions">
+      <button id="start"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 1v14l12-7z"/></svg>From start</button>
+      <button id="finish" title="Play from two seconds before the goal"><svg width="17" height="16" viewBox="0 0 18 16" fill="currentColor" aria-hidden="true"><path d="M1 2v12l8-6zm8 0v12l8-6z"/></svg>Finish</button>
+      <button id="slow" aria-pressed="false">½ speed</button>
+    </div>
+    <div class="row" id="pager"><button id="prev">← Previous</button><span id="position"></span><button id="next">Next →</button></div>
+  </article>
+  <aside aria-label="Goal list">
+    <div id="filters" role="group" aria-label="Filter goals">
+      <button data-team="All">All</button><button data-team="Blue">Blue</button><button data-team="White">White</button>
+      <select id="scorers" aria-label="Scorer"></select>
+    </div>
+    <div id="list"></div>
+  </aside>
+</main>
+<script type="application/json" id="data">{"title": "Sport Union Döbling", "date": "21 December 2026", "goals": [{"id": 1, "blue": 1, "white": 0, "team": "Blue", "scorer": "Christoph E. #2", "assist": "Emil #1", "time": "00:20:08", "src": "01.mp4", "at": 9}, {"id": 2, "blue": 2, "white": 0, "team": "Blue", "scorer": "Djordjo P. #4", "assist": "Artem M. #3", "time": "00:21:05", "src": "02.mp4", "at": 9}, {"id": 3, "blue": 2, "white": 1, "team": "White", "scorer": "Karl K. #6", "assist": "Matteo #2", "time": "00:21:30", "src": "03.mp4", "at": 9}, {"id": 4, "blue": 3, "white": 1, "team": "Blue", "scorer": "Roland N. #6", "assist": "Djordjo P. #4", "time": "00:23:26", "src": "04.mp4", "at": 9}, {"id": 5, "blue": 4, "white": 1, "team": "Blue", "scorer": "Emil #1", "assist": "Christoph E. #2", "time": "00:25:42", "src": "05.mp4", "at": 9}, {"id": 6, "blue": 4, "white": 2, "team": "White", "scorer": "Karl K. #6", "assist": "Costas #3", "time": "00:26:08", "src": "06.mp4", "at": 9}, {"id": 7, "blue": 5, "white": 2, "team": "Blue", "scorer": "Emil #1", "assist": "Artem M. #3", "time": "00:26:50", "src": "07.mp4", "at": 9}, {"id": 8, "blue": 5, "white": 3, "team": "White", "scorer": "Karl K. #6", "assist": "Christian S. #5", "time": "00:29:09", "src": "08.mp4", "at": 9}, {"id": 9, "blue": 6, "white": 3, "team": "Blue", "scorer": "Artem M. #3", "assist": "Roland N. #6", "time": "00:33:27", "src": "09.mp4", "at": 9}, {"id": 10, "blue": 6, "white": 4, "team": "White", "scorer": "Timon #1", "assist": "Philipp W. #4", "time": "00:35:10", "src": "10.mp4", "at": 9}, {"id": 11, "blue": 6, "white": 5, "team": "White", "scorer": "Matteo #2", "assist": "Philipp W. #4", "time": "00:35:56", "src": "11.mp4", "at": 9}, {"id": 12, "blue": 7, "white": 5, "team": "Blue", "scorer": "Christoph E. #2", "assist": "Emil #1", "time": "00:36:59", "src": "12.mp4", "at": 9}, {"id": 13, "blue": 8, "white": 5, "team": "Blue", "scorer": "Christoph E. #2", "assist": "Emil #1", "time": "00:38:39", "src": "13.mp4", "at": 9}, {"id": 14, "blue": 8, "white": 6, "team": "White", "scorer": "Timon #1", "assist": "", "time": "00:39:18", "src": "14.mp4", "at": 9}, {"id": 15, "blue": 8, "white": 7, "team": "White", "scorer": "Timon #1", "assist": "Karl K. #6", "time": "00:41:45", "src": "15.mp4", "at": 9}, {"id": 16, "blue": 9, "white": 7, "team": "Blue", "scorer": "Engin K. #5", "assist": "Emil #1", "time": "00:45:12", "src": "16.mp4", "at": 9}, {"id": 17, "blue": 10, "white": 7, "team": "Blue", "scorer": "Engin K. #5", "assist": "Emil #1", "time": "00:45:54", "src": "17.mp4", "at": 9}, {"id": 18, "blue": 11, "white": 7, "team": "Blue", "scorer": "Roland N. #6", "assist": "Artem M. #3", "time": "00:48:01", "src": "18.mp4", "at": 9}, {"id": 19, "blue": 12, "white": 7, "team": "Blue", "scorer": "Artem M. #3", "assist": "Christoph E. #2", "time": "00:48:51", "src": "19.mp4", "at": 9}, {"id": 20, "blue": 12, "white": 8, "team": "White", "scorer": "Timon #1", "assist": "", "time": "00:50:38", "src": "20.mp4", "at": 13}, {"id": 21, "blue": 12, "white": 9, "team": "White", "scorer": "Timon #1", "assist": "Matteo #2", "time": "00:52:15", "src": "21.mp4", "at": 9}, {"id": 22, "blue": 12, "white": 10, "team": "White", "scorer": "Philipp W. #4", "assist": "Matteo #2", "time": "00:52:50", "src": "22.mp4", "at": 9}, {"id": 23, "blue": 13, "white": 10, "team": "Blue", "scorer": "Engin K. #5", "assist": "Emil #1", "time": "00:53:31", "src": "23.mp4", "at": 9}, {"id": 24, "blue": 13, "white": 11, "team": "White", "scorer": "Costas #3", "assist": "Karl K. #6", "time": "00:54:04", "src": "24.mp4", "at": 9}, {"id": 25, "blue": 14, "white": 11, "team": "Blue", "scorer": "Emil #1", "assist": "Djordjo P. #4", "time": "00:54:38", "src": "25.mp4", "at": 9}, {"id": 26, "blue": 14, "white": 12, "team": "White", "scorer": "Christian S. #5", "assist": "Matteo #2", "time": "00:55:22", "src": "26.mp4", "at": 9}, {"id": 27, "blue": 15, "white": 12, "team": "Blue", "scorer": "Artem M. #3", "assist": "Djordjo P. #4", "time": "00:56:17", "src": "27.mp4", "at": 9}, {"id": 28, "blue": 16, "white": 12, "team": "Blue", "scorer": "Djordjo P. #4", "assist": "", "time": "00:56:51", "src": "28.mp4", "at": 9}, {"id": 29, "blue": 17, "white": 12, "team": "Blue", "scorer": "Roland N. #6", "assist": "Emil #1", "time": "00:57:34", "src": "29.mp4", "at": 9}, {"id": 30, "blue": 18, "white": 12, "team": "Blue", "scorer": "Emil #1", "assist": "Christoph E. #2", "time": "01:00:24", "src": "30.mp4", "at": 9}, {"id": 31, "blue": 18, "white": 13, "team": "White", "scorer": "Christian S. #5", "assist": "Philipp W. #4", "time": "01:02:30", "src": "31.mp4", "at": 9}, {"id": 32, "blue": 19, "white": 13, "team": "Blue", "scorer": "Christoph E. #2", "assist": "Artem M. #3", "time": "01:03:44", "src": "32.mp4", "at": 9}, {"id": 33, "blue": 20, "white": 13, "team": "Blue", "scorer": "Artem M. #3", "assist": "Engin K. #5", "time": "01:05:42", "src": "33.mp4", "at": 9}, {"id": 34, "blue": 21, "white": 13, "team": "Blue", "scorer": "Engin K. #5", "assist": "Emil #1", "time": "01:15:16", "src": "34.mp4", "at": 9}, {"id": 35, "blue": 22, "white": 13, "team": "Blue", "scorer": "Emil #1", "assist": "Christoph E. #2", "time": "01:18:34", "src": "35.mp4", "at": 9}, {"id": 36, "blue": 23, "white": 13, "team": "Blue", "scorer": "Christoph E. #2", "assist": "Emil #1", "time": "01:19:26", "src": "36.mp4", "at": 9}, {"id": 37, "blue": 23, "white": 14, "team": "White", "scorer": "Timon #1", "assist": "Karl K. #6", "time": "01:20:24", "src": "37.mp4", "at": 9}, {"id": 38, "blue": 24, "white": 14, "team": "Blue", "scorer": "Djordjo P. #4", "assist": "Roland N. #6", "time": "01:20:56", "src": "38.mp4", "at": 9}, {"id": 39, "blue": 24, "white": 15, "team": "White", "scorer": "Timon #1", "assist": "Philipp W. #4", "time": "01:21:26", "src": "39.mp4", "at": 9}, {"id": 40, "blue": 25, "white": 15, "team": "Blue", "scorer": "Roland N. #6", "assist": "Engin K. #5", "time": "01:22:40", "src": "40.mp4", "at": 9}, {"id": 41, "blue": 25, "white": 16, "team": "White", "scorer": "Timon #1", "assist": "Karl K. #6", "time": "01:23:08", "src": "41.mp4", "at": 9}, {"id": 42, "blue": 26, "white": 16, "team": "Blue", "scorer": "Artem M. #3", "assist": "Emil #1", "time": "01:23:44", "src": "42.mp4", "at": 9}, {"id": 43, "blue": 26, "white": 17, "team": "White", "scorer": "Karl K. #6", "assist": "Timon #1", "time": "01:24:10", "src": "43.mp4", "at": 9}, {"id": 44, "blue": 26, "white": 18, "team": "White", "scorer": "Timon #1", "assist": null, "time": "01:25:40", "src": "44.mp4", "at": 9}, {"id": 45, "blue": 26, "white": 19, "team": "White", "scorer": "Karl K. #6", "assist": "Christian S. #5", "time": "01:27:42", "src": "45.mp4", "at": 9}, {"id": 46, "blue": 26, "white": 20, "team": "White", "scorer": "Philipp W. #4", "assist": "", "time": "01:28:14", "src": "46.mp4", "at": 9}, {"id": 47, "blue": 27, "white": 20, "team": "Blue", "scorer": "Christoph E. #2", "assist": "Emil #1", "time": "01:28:42", "src": "47.mp4", "at": 9}, {"id": 48, "blue": 28, "white": 20, "team": "Blue", "scorer": "Emil #1", "assist": "Artem M. #3", "time": "01:29:55", "src": "48.mp4", "at": 9}, {"id": 49, "blue": 28, "white": 21, "team": "White", "scorer": "Philipp W. #4", "assist": "Timon #1", "time": "01:30:24", "src": "49.mp4", "at": 9}]}</script>
+<script>
+const $=id=>document.getElementById(id)
+const {title,date,goals}=JSON.parse($('data').textContent)
+const video=$('video'),list=$('list'),scorers=$('scorers')
+const local=location.protocol==='file:'
+const hash=g=>'#goal-'+g.id
+const score=g=>g.blue+'–'+g.white
+const teams=document.querySelectorAll('[data-team]')
+let group,visible,current
+$('club').textContent=title
+$('date').textContent=date+' · '+goals.length+(goals.length===1?' goal':' goals')
+$('share').disabled=local
+if(!local&&!navigator.share)$('shareLabel').textContent='Copy link'
+
+function add(parent,tag,text,cls=''){
+  const node=document.createElement(tag)
+  node.textContent=text
+  node.className=cls
+  parent.append(node)
+  return node
+}
+function filter(team,wanted=current){
+  group=goals.filter(g=>team==='All'||g.team===team)
+  for(const button of teams){
+    button.setAttribute('aria-pressed',button.dataset.team===team)
+    button.disabled=button.dataset.team!=='All'&&!goals.some(g=>g.team===button.dataset.team)
+  }
+  scorers.replaceChildren(new Option('All scorers',''))
+  for(const name of [...new Set(group.map(g=>g.scorer))].sort((a,b)=>a.localeCompare(b))){
+    scorers.add(new Option(name,name))
+  }
+  render(wanted)
+}
+function render(wanted){
+  visible=group.filter(g=>!scorers.value||scorers.value===g.scorer)
+  list.replaceChildren()
+  for(const g of visible){
+    const row=add(list,'button','')
+    row.dataset.id=g.id
+    row.setAttribute('aria-label','Goal '+g.id+', '+g.scorer+', '+g.team+', '+score(g)+', '+g.time)
+    add(row,'span','#'+g.id,'index')
+    const name=add(row,'strong',g.scorer,g.team)
+    add(name,'small',g.team+' · '+g.time)
+    add(row,'b',score(g))
+    row.onclick=()=>select(g,true)
+  }
+  $('prev').disabled=$('next').disabled=visible.length<2
+  select(visible.includes(wanted)?wanted:visible[0])
+}
+function select(g,play=false){
+  if(g!==current){
+    current=g
+    document.title='Goal '+g.id+' · '+g.scorer+' · '+title
+    $('number').textContent='Goal '+g.id
+    $('team').textContent=g.team
+    $('time').textContent=g.time
+    $('name').textContent=g.scorer
+    $('name').className=g.team
+    $('assist').textContent=g.assist==null?'Assist not recorded':g.assist?'Assist · '+g.assist:'No assist'
+    $('tally').textContent=score(g)
+    $('link').hidden=true
+    $('notice').textContent=local?'Local preview · Sharing needs a hosted link.':''
+    $('error').hidden=true
+    video.pause()
+    video.src=g.src
+  }
+  if(location.hash!==hash(g))history.replaceState(null,'',hash(g))
+  const i=visible.indexOf(g)
+  $('position').textContent=(i+1)+' of '+visible.length
+  for(const [k,row] of [...list.children].entries()){
+    if(k===i)row.setAttribute('aria-current','true')
+    else row.removeAttribute('aria-current')
+  }
+  const item=list.children[i].getBoundingClientRect(),box=list.getBoundingClientRect()
+  if(item.top<box.top||item.bottom>box.bottom)list.scrollTop+=item.top-box.top-box.height/2+item.height/2
+  if(play){
+    if($('info').getBoundingClientRect().top<0)window.scrollTo(0,0)
+    if(video.getBoundingClientRect().bottom>innerHeight)video.scrollIntoView({block:'center'})
+    replay(0)
+  }
+}
+function replay(seconds){
+  video.currentTime=Math.max(0,seconds)
+  video.play().catch(err=>{if(err.name==='NotSupportedError')$('error').hidden=false})
+}
+function move(step){
+  select(visible[(visible.indexOf(current)+step+visible.length)%visible.length],true)
+}
+for(const button of teams)button.onclick=()=>filter(button.dataset.team)
+scorers.onchange=()=>render(current)
+$('prev').onclick=()=>move(-1)
+$('next').onclick=()=>move(1)
+$('start').onclick=()=>replay(0)
+$('finish').onclick=()=>replay(current.at-2)
+$('slow').onclick=()=>{
+  const slower=video.playbackRate!==.5
+  video.defaultPlaybackRate=video.playbackRate=slower ? .5 : 1
+}
+video.onratechange=()=>$('slow').setAttribute('aria-pressed',video.playbackRate===.5)
+video.onerror=()=>$('error').hidden=false
+$('share').onclick=async()=>{
+  if(local)return
+  const url=document.querySelector('meta[property="og:url"]').content+hash(current)
+  if(navigator.share){
+    try{await navigator.share({title:document.title,url});return}
+    catch(err){if(err.name==='AbortError')return}
+  }
+  try{
+    await navigator.clipboard.writeText(url)
+    $('notice').textContent='Link copied'
+  }catch{
+    $('notice').textContent='Copy this link'
+    $('link').hidden=false
+    $('link').value=url
+    $('link').select()
+  }
+}
+function fromHash(){
+  const goal=goals.find(g=>hash(g)===location.hash)||goals[0]
+  if(visible?.includes(goal))select(goal)
+  else filter('All',goal)
+}
+if(goals.length){
+  window.onhashchange=fromHash
+  fromHash()
+}else{
+  document.querySelector('main').remove()
+  $('share').hidden=true
+}
+</script>
+</body>
+</html>
