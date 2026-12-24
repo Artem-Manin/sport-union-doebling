@@ -1,0 +1,1234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src 'self' file:; base-uri 'none'">
+<title>Shot map · Sport Union Döbling</title>
+<link rel="canonical" href="https://artem-manin.github.io/sport-union-doebling/2026-12-21/shots/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sport Union Döbling">
+<meta property="og:title" content="Sport Union Döbling · Shot map">
+<meta property="og:description" content="White 21–28 Blue · 21 December 2026. 183 shots, including 49 goals. Filter by player, team or result and watch each attempt.">
+<meta property="og:url" content="https://artem-manin.github.io/sport-union-doebling/2026-12-21/shots/">
+<meta property="og:image" content="https://artem-manin.github.io/sport-union-doebling/2026-12-21/match-20261221.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sport Union Döbling · White 21–28 Blue · 21 December 2026.">
+<meta name="twitter:card" content="summary_large_image">
+<style>* { box-sizing: border-box }
+[hidden] { display: none !important }
+:root {
+  color-scheme: dark;
+  --bg: #0c151c;
+  --panel: #15232e;
+  --line: #2a3c48;
+  --subtle: #1e303d;
+  --text: #f4f8fa;
+  --muted: #a4b9c6;
+  --accent: #b6f782;
+  --goal: #b6f782;
+  --saved: #71ceff;
+  --blocked: #ffba68;
+  --missed: #ff889a;
+  --pad: clamp(16px, 2.8vw, 46px);
+  --gap: clamp(16px, 1.8vw, 24px);
+}
+body {
+  background: var(--bg);
+  color: var(--text);
+  font: 15px/1.45 "Segoe UI", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+h1,h2,p,dl,dd { margin: 0 }
+h1 { font-size: 28px; letter-spacing: -.05em; font-weight: 720; line-height: 1.15 }
+h2 { font-size: 18px; letter-spacing: -.035em; font-weight: 650 }
+button,select,input { font: inherit; margin: 0; color: inherit; cursor: pointer; touch-action: manipulation }
+button,select { font-weight: 600; background: transparent; padding: 0 12px; border: 0; border-radius: 8px; min-height: 40px }
+button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; white-space: nowrap }
+button:disabled { cursor: default; opacity: .48 }
+button:focus-visible,select:focus-visible,summary:focus-visible,input:focus-visible {
+  outline: 3px solid var(--saved); outline-offset: 3px; z-index: 3;
+}
+@media (hover:hover) {
+  button:enabled:hover, select:hover { background-color: #ffffff10 }
+  .mark:enabled:hover { background: transparent }
+  .mark:enabled:hover .badge { transform: scale(1.13) }
+  summary:hover { color: white }
+}
+.icon { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linejoin: round; stroke-linecap: round; flex-shrink: 0; pointer-events: none }
+.back { transform: rotate(180deg) }
+.down { transform: rotate(90deg) }
+.wrap { max-width: 1370px; margin: auto; padding-inline: var(--pad) }
+.sr { position:absolute; width:1px; height:1px; padding:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap }
+header { border-bottom: 1px solid var(--line) }
+.head,.brand,.filters,.switch,.sides,.sides span,.caption,.scope,.panelHead,.nav,#transport,#actions,.byline,.result,.attributes {
+  display: flex; align-items: center;
+}
+.head { gap: 24px; padding-block: 20px }
+.brand { gap: 13px }
+.match { display: grid; padding-left: 24px; border-left: 1px solid #354550; color: var(--muted); line-height: 1.45; font-size: 13px }
+.match strong { color: var(--text); font-weight: 600; font-size: 15px }
+.switch { padding: 4px; background: #101e28; border-radius: 12px; border: 1px solid var(--line); gap: 2px; color: var(--muted); font-size: 14px }
+.switch button[aria-pressed=true] { color: white; background: #2b3f4e; box-shadow: 0 1px 5px #0001 }
+#modes { margin-left: auto }
+#modes .icon { width: 16px; height: 16px }
+#modes [aria-pressed=true] .icon { color: var(--accent) }
+main { padding-bottom: 32px }
+.filters { margin: 24px 0 20px; gap: 14px; flex-wrap: wrap }
+.picker { position: relative; display: block; min-width: 250px }
+.picker select { width: 100%; height: 50px; appearance: none; background-color: var(--panel); border: 1px solid #415361; border-radius: 12px; padding: 0 38px 0 46px; font-size: 17px; font-weight: 650; letter-spacing: -.015em }
+.picker .icon { position: absolute; top: 50%; left: 15px; margin-top: -10px; height: 20px; width: 20px; color: var(--team, var(--text)) }
+.picker .down { left: auto; right: 12px; color: var(--muted) }
+select option, optgroup { background: var(--panel) }
+.White { --team: #f6f7fa }
+.Blue { --team: #68aaff }
+.dot { display: inline-block; background: var(--team); border-radius: 50%; width: 10px; height: 10px; flex: none }
+.scope { margin-left: auto; color: var(--muted); font-size: 14px; gap: 8px; line-height: 1.45 }
+.scope .icon { color: #f4c679 }
+.scope strong { color: #ffda98; font-weight: 600 }
+.layout { display: grid; grid-template-columns: minmax(0, 1.54fr) minmax(360px, 1fr); gap: var(--gap); align-items: start }
+.map,#inspector { min-width: 0; border-radius: 18px; background: var(--panel); border: 1px solid var(--line) }
+.map { overflow: hidden }
+#outcomes { --stat-pad: 9px; display: grid; grid-template-columns: repeat(5, 1fr) 1.22fr; padding: 12px; gap: 5px; font-size: 14px }
+#outcomes [data-filter] { flex-flow: column-reverse; gap: 4px; font-weight: 500; padding: var(--stat-pad) 1px; color: #baccd7; min-width: 0; line-height: 1.2; border: 1px solid transparent; border-radius: 10px }
+#targetCell { position: relative; display: grid; min-width: 0 }
+#targetCell::before { content: ""; height: 62%; width: 1px; background: #385060; position: absolute; left: -4px; top: 19% }
+#targetCell .statLabel { margin-right: 22px }
+#rateHelp { position: absolute; left: calc(50% + 1.4em); bottom: calc(var(--stat-pad) - 5px); width: 28px; min-height: 28px; padding: 0; border-radius: 50%; z-index: 4 }
+#rateHelp[aria-expanded=true] { --ink: var(--accent) }
+#rateHelp:focus-visible { outline-width: 2px; outline-offset: -2px }
+#rateTip { position: absolute; z-index: 12; top: 100%; right: 0; width: min(250px, 85vw); color: var(--text); background: #0c1923; border: 1px solid #536a79; border-radius: 12px; padding: 12px 15px; font-size: 14px; box-shadow: 0 8px 24px #0005 }
+#rateTip strong { color: var(--accent) }
+#rateBase { color: #baccd7; font-size: 13px; margin-top: 5px }
+#outcomes b { font-size: 25px; letter-spacing: -.03em; font-weight: 650; color: var(--text) }
+#outcomes .statLabel { display: inline-flex; align-items: center; gap: 5px }
+.statValues { display: inline-flex; align-items: baseline; gap: 6px }
+.rate { color: var(--ink, var(--text)); font-size: 14px; font-weight: 600 }
+#outcomes .icon { color: var(--ink, var(--muted)); height: 17px; width: 17px }
+#outcomes [aria-pressed=true] { background: color-mix(in srgb, var(--ink,var(--accent)) 10%, transparent); border-color: color-mix(in srgb, var(--ink,var(--accent)) 65%, transparent); color: var(--text) }
+#outcomes [aria-pressed=true] b { color: var(--ink,var(--accent)) }
+.goal { --ink: var(--goal) }
+.saved { --ink: var(--saved) }
+.blocked { --ink: var(--blocked) }
+.info { --ink: var(--info) }
+:root { --info: #cabbff }
+.coords { font-size: 13px; color: var(--muted); margin-top: 6px }
+.uncertain { margin-top: 5px; font-size: 13px; color: #ffda98 }
+.missed { --ink: var(--missed) }
+.arena { background: radial-gradient(ellipse at 48% 47%, #226259, #174b43 68%, #143d39); color: #d3ece3 }
+.sides,.caption { padding-inline: 5.3%; color: #d1e6df; font-size: 13px; font-weight: 500; gap: 8px }
+.sides { justify-content: space-between; padding-block: 10px 0; font-size: 14px; font-weight: 650; color: #f1fffb }
+.sides span { gap: 7px }
+.sides b { font-family: "Segoe UI Symbol",sans-serif; font-size: 17px; line-height: 1; font-weight: 400; opacity: .85 }
+#showing { font-size: 13px; color: #c1e0d6; font-weight: 500 }
+.caption { display: grid; grid-template-columns: 1fr auto 1fr; padding-block: 0 8px }
+.camera { display: flex; align-items: center }
+.suffix { white-space: pre }
+.camera svg { margin-right: 6px }
+.hall { background: #172831 }
+.hall .floor, .arena:not(.hall) #parquet { display: none }
+#parquet { position: absolute; width: 100%; height: 100%; inset: 0 }
+#skins { background: #09182075; border-color: #ffffff24; font-size: 13px; padding: 3px }
+#skins button { padding: 0 11px; min-height: 34px }
+#skins [aria-pressed=true] { background: #3a4d5a }
+#skins i { width: 13px; height: 13px; border-radius: 3px; border: 1px solid #fff4; background: #247266 }
+#skins [data-skin=hall] i { background: repeating-linear-gradient(45deg,#d9b786 0 3px,#c3a071 3px 6px) }
+.caption .icon { width: 15px }
+#positionNote { margin-left: auto }
+#court { position: relative; width: 100%; aspect-ratio: 24.6/15.7 }
+.floor,#traces,#marks { position: absolute; inset: 0; width: 100%; height: 100% }
+.floor { color: #d9fff492 }
+#traces { pointer-events: none }
+.mark { position: absolute; width: var(--touch,44px); height: var(--touch,44px); min-height: 0; padding: 0; transform: translate(-50%,-50%); border-radius: 50% }
+.dense .mark .badge { max-width: calc(var(--touch) - 2px); max-height: calc(var(--touch) - 2px); box-shadow: 0 0 0 1.4px #122c2a }
+.dense .badge .icon { width: 76%; height: 76%; stroke-width: 2.3 }
+.dense .mark[aria-pressed=true] .badge { box-shadow: 0 0 0 1px #112929,0 0 0 3px white }
+.mark .badge { max-width: calc(var(--touch,44px) - 6px); max-height: calc(var(--touch,44px) - 6px) }
+.badge { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; color: #10232b; background: var(--ink); border-radius: 50%; box-shadow: 0 0 0 2px #122c2ad9,0 3px 6px #05191760; transition: transform .12s }
+.badge .icon { height: 22px; width: 22px }
+.mark[aria-pressed=true] { z-index: 2 }
+.mark[aria-pressed=true] .badge { box-shadow: 0 0 0 2px #112929,0 0 0 4px white,0 0 0 10px #ffffff18,0 2px 6px 6px #11242251 }
+.mark.missed .badge { border-radius: 9px }
+.mark.blocked .badge { border-radius: 9px 9px 50% 50% }
+#inspector { overflow: hidden; grid-column: 2; grid-row: 1 / 3 }
+.panelHead { justify-content: space-between; padding: 12px 18px 12px 22px }
+.nav { gap: 6px; color: var(--muted); font-size: 14px; font-weight: 550 }
+.nav button { color: var(--text); background: var(--subtle); padding: 0; width: 38px; min-height: 36px }
+#index { min-width: 49px; text-align: center }
+#media { background: #081015 }
+.picture { position: relative; aspect-ratio: 16/9; overflow: hidden }
+video,#scheme,#scheme svg.scene,#overlay { display: block; width: 100%; height: 100% }
+video { object-fit: contain }
+#overlay { position: absolute; inset: 0; border-radius: 0; background: transparent; display: grid; align-items: end; justify-items: start; padding: 16px; justify-content: start }
+#overlay .icon { padding: 13px; box-sizing: content-box; border-radius: 50%; background: #071317d9; box-shadow: 0 0 0 1px #ffffff80; color: white; width: 18px; height: 18px }
+#overlay:hover .icon { background: var(--accent); color: var(--bg) }
+#overlay:focus-visible { outline-offset: -3px }
+#ring { position:absolute; width:6%; aspect-ratio:1; transform:translate(-50%,-50%); pointer-events:none; border:2px solid #ffeb88; box-shadow:0 0 0 1px #162323aa; border-radius:50% }
+#overlay.right { justify-content:end }
+#scheme { position: relative; background: #19493e }
+#scheme canvas,#scheme .scene { position: absolute; inset: 0; width: 100%; height: 100% }
+#scheme::after { content: "Fictional play"; position: absolute; bottom: 12px; left: 12px; padding: 4px 9px; font-size: 12px; font-weight: 600; background: #0a161de0; border-radius: 6px }
+#error { position: absolute; inset: 8%; display: grid; place-items: center; color: #ffda98 }
+#transport { gap: 8px; padding-inline: 9px }
+#transport button { font-size: 14px; width: 38px; min-height: 44px; padding: 0 }
+#speed { min-width: 42px }
+.track { flex: 1; position: relative; display: flex }
+#seek { appearance: none; height: 32px; width: 100%; background: linear-gradient(90deg, var(--accent) var(--progress,0%),#3d5059 var(--progress,0%)) center/100% 4px no-repeat }
+#seek::-webkit-slider-thumb { appearance: none; background: var(--accent); width: 13px; height: 13px; border-radius: 50% }
+#tick { position: absolute; height: 14px; width: 2px; background: white; top: 9px; pointer-events: none; border-radius: 2px }
+.details { padding: 20px 22px 18px }
+.byline { justify-content: space-between; gap: 5px; flex-wrap: wrap }
+.result { color: var(--ink); font-size: 23px; font-weight: 650; gap: 9px; letter-spacing: -.035em }
+.result .icon { width: 24px; height: 24px }
+.byline time,.time { color: #c7d7e0; font-size: 15px; letter-spacing: .01em }
+.attributes { color: #d3e0e8; font-size: 15px; gap: 6px; flex-wrap: wrap; margin-top: 7px }
+.attributes strong { font-weight: 600; color: var(--text) }
+.attributes span::before { content: "·"; padding-right: 6px; color: var(--muted) }
+#summary p { margin-top: 12px; color: #b6c8d3 }
+#actions { gap: 9px; flex-wrap: wrap; margin-top: 16px }
+#actions button { background: var(--subtle); flex-grow: 1; font-size: 14px; border: 1px solid #38515f; min-height: 44px }
+#actions button:hover { border-color: #91aab6 }
+#actions #related { color: var(--accent) }
+#evidence { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 14px; color: var(--muted); font-size: 14px }
+summary { cursor: pointer; font-weight: 550 }
+dl { display: grid; grid-template-columns: max-content auto; gap: 7px 12px; margin-top: 12px; overflow-wrap: anywhere }
+dd { color: var(--text); text-align: right }
+.sequence { min-width: 0; grid-column: 1; align-self: start }
+.sequence h2 { font-size: 16px; margin-bottom: 11px }
+#shots { display: flex; gap: 8px; flex-wrap: wrap }
+#shots button { color: #c8d7e1; display: flex; padding-inline: 11px; font-size: 14px; background: var(--panel); border: 1px solid var(--line); min-height: 44px; font-weight: 550 }
+#shots .icon { color: var(--ink) }
+#shots button[aria-pressed=true] { border-color: var(--ink); color: var(--text); background: color-mix(in srgb, var(--ink) 10%,var(--panel)) }
+#shots button:hover { background: var(--subtle) }
+#unplaced { padding: 4px 12px; display: flex; flex-wrap: wrap; gap: 5px }
+#unplaced button { font-size: 13px; color: var(--ink); min-height: 44px }
+#unplaced button[aria-pressed=true] { background: var(--subtle) }
+.full #shots { max-height: 310px; overflow: auto; padding: 3px }
+.full #shots button { flex: 1 0 140px; font-size: 13px }
+@media (min-width: 951px) and (max-height: 850px) {
+  .head { padding-block: 12px }
+  .filters { margin-block: 15px }
+  .wrap { max-width: 1270px }
+  #outcomes { padding-block: 8px; --stat-pad: 6px }
+  .details { padding-block: 14px }
+  .panelHead { padding-block: 9px }
+}
+@media (max-width: 1120px) {
+  :root { --pad: 20px; --gap: 16px }
+  .filters { margin: 18px 0; gap: 10px }
+  .scope { font-size: 13px; max-width: 315px }
+  .details { padding: 16px }
+  #outcomes { padding: 8px; gap: 4px; font-size: 13px }
+  .rate { font-size: 13px }
+  .statValues { gap: 4px }
+  #outcomes b { font-size: 22px }
+  .layout { grid-template-columns: 1.45fr 1fr }
+  .panelHead { padding: 9px 12px 9px 16px }
+  .badge { width: 28px; height: 28px }
+  .badge .icon { width: 20px; height: 20px }
+  #outcomes .statLabel { gap: 3px }
+}
+@media (max-width: 950px) {
+  .scope { width: 100%; max-width: none }
+  .layout { grid-template-columns: 1.32fr 1fr }
+  .match { padding-left: 15px }
+  .head { gap: 15px }
+  #outcomes { grid-template-columns: repeat(3, 1fr); --stat-pad: 5px }
+  #outcomes b { font-size: 19px }
+  #targetCell::before { display: none }
+  .switch button { padding: 0 10px }
+  .result { font-size: 21px }
+}
+@media (max-width: 795px) {
+  :root { --pad: 14px }
+  .head { flex-wrap: wrap; gap: 13px; padding-block: 15px }
+  .match { margin-left: auto; padding: 0; border: none; text-align: right; font-size: 12px }
+  .match strong { font-size: 14px }
+  .wrap { max-width: 670px }
+  .layout { grid-template-columns: 1fr }
+  #inspector { grid-area: auto }
+  .picker { flex: 1; min-width: 212px }
+  .switch button { min-height: 42px }
+  #modes { width: 100% }
+  .switch button { flex: 1 }
+  .filters { margin: 14px 0; gap: 10px }
+  .scope { font-size: 13px }
+  .sides { padding-top: 11px }
+  .caption { padding-bottom: 9px }
+  #outcomes { grid-template-columns: repeat(5, 1fr) 1.28fr }
+  #summary p { min-height: 0 }
+  .nav button { width: 44px; min-height: 44px }
+  .panelHead { padding-block: 7px }
+}
+@media (max-width: 555px) {
+  .full #modes button { font-size: clamp(11px,3.35vw,14px); padding-inline: 4px }
+  :root { --pad: 10px; --gap: 12px }
+  h1 { font-size: 24px }
+  .brand { gap: 9px }
+  .brand svg { width: 35px }
+  #teams,.picker { width: 100% }
+  .switch { padding: 3px; font-size: 14px }
+  .switch button { min-height: 39px }
+  .filters { margin-block: 10px; gap: 8px }
+  .picker select { height: 46px }
+  .scope { line-height: 1.4; font-size: 12px; padding-left: 3px }
+  .sides,.caption,#showing { font-size: 12px }
+  .sides span { gap: 5px }
+  #outcomes { grid-template-columns: repeat(3,1fr); padding: 6px }
+  .badge { width: 25px; height: 25px }
+  .badge .icon { width: 17px; height: 17px }
+  .mark[aria-pressed=true] .badge { box-shadow: 0 0 0 2px #112929,0 0 0 4px white,0 0 0 7px #ffffff20 }
+  #shots button { padding-inline: 8px }
+  #overlay { padding: 10px }
+}
+@media (max-width: 640px), (min-width: 796px) and (max-width: 1030px) {
+  .caption { padding-inline: 3%; font-size: 12px; gap: 3px }
+  .suffix { display: none }
+  #skins { font-size: 12px }
+  #skins button { gap: 5px; padding: 0 7px; min-height: 37px }
+  .camera svg { margin-right: 4px }
+}
+@media (max-width: 370px) {
+  .head { gap: 8px }
+  h1 { font-size: 21px }
+  .brand svg { width: 29px }
+  .match strong,.switch,#outcomes { font-size: 12px }
+  .match { font-size: 11px }
+  .switch button { padding: 0 7px }
+  #outcomes .statLabel { gap: 2px }
+  #outcomes .icon { width: 14px }
+  .details { padding: 13px }
+  .attributes { font-size: 14px }
+  #skins button { padding-inline: 5px }
+  #skins i { display: none }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important } }
+
+.tabs{display:inline-flex;align-items:center;gap:3px;padding:4px;background:#0e1e29;border:1px solid #2b424f;border-radius:13px;margin:0 0 16px}
+.tabs a{display:flex;align-items:center;justify-content:center;gap:8px;color:#c5d6e0;min-height:42px;padding:8px 18px;font:650 15px/1.3 system-ui,sans-serif;text-decoration:none;border-radius:9px}
+.tabs span{font-size:14px;font-weight:550;opacity:.8}
+.tabs a:hover{background:#253d4c}
+.tabs a[aria-current]{background:#a7f5d2;color:#09271d}
+.tabs a:focus-visible{outline:2px solid #8accff;outline-offset:2px}
+@media(max-width:600px){.tabs{display:flex;margin-bottom:12px}.tabs a{flex:1;padding:8px 3px;font-size:14px;gap:6px;white-space:nowrap}.tabs a:last-child{flex:1.28}}
+
+.site{padding-top:20px}
+.site .back{display:inline-block;transform:none;color:#a7f5d2;text-decoration:none;font-size:14px;font-weight:600;margin-bottom:15px}
+.site .back:hover{text-decoration:underline}
+.topMatch,.club{display:flex;align-items:center;gap:14px}.topMatch{justify-content:space-between;margin-bottom:14px}
+#pitch{color:#a7f5d2}
+.site h1{font-size:clamp(17px,4.7vw,23px);line-height:1.4;letter-spacing:-.03em}
+.site #date{color:#b6c8d2;font-size:13px}
+.site #share{background:#253d4c;min-height:44px;font-size:14px}
+#notice:not(:empty){font-size:14px;color:#a7f5d2;margin-bottom:12px}
+#link{width:100%;padding:10px;margin-bottom:12px;background:#253d4c;color:white}
+.site .back{min-height:20px}.site #share{display:inline-flex;align-items:center;gap:6px;padding:10px 12px;border-radius:9px}
+.site #share:hover{background:#365668}
+.filters{margin-top:0}
+@media(max-width:619px){#pitch{display:none}.site{padding-top:14px}.topMatch{gap:6px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <symbol id="goal" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.3"/>
+      <path d="M12 7.3 16.5 10.6 14.8 16h-5.6l-1.7-5.4Z" fill="currentColor" stroke="none"/>
+      <path d="M12 9V5L8.7 3.4m3.3 1.6 3.3-1.6M9 11 5.3 9.8l-1 3.2m1-3.2-.5-3.2M15 11l3.7-1.2 1 3.2m-1-3.2.5-3.2M10.2 15l-2.4 3.4-3-1.1m3 1.1L11 21m2.8-6 2.4 3.4 3-1.1m-3 1.1L13 21" stroke-width="1.45"/>
+    </symbol>
+    <symbol id="saved" viewBox="0 0 24 24">
+      <path d="M7.1 19.7 2.8 13c-1-1.9 1.1-3.2 2.5-1.8l2.1 2.2V5.9a1.5 1.5 0 1 1 3 0v4-6.1a1.55 1.55 0 0 1 3.1 0v6-4.9a1.55 1.55 0 1 1 3.1 0v5.6-3a1.55 1.55 0 0 1 3.1 0v6.6c0 3.7-2.5 7.2-6.2 7.2h-2.9a4.4 4.4 0 0 1-3.5-1.6Z"/>
+    </symbol>
+    <symbol id="blocked" viewBox="0 0 24 24">
+      <path d="M4 5.5 12 2l8 3.5v5c0 5.8-3.7 9-8 11.5-4.3-2.5-8-5.7-8-11.5Z"/><path d="M8.6 11.6h6.8" stroke-width="2.6"/>
+    </symbol>
+    <symbol id="missed" viewBox="0 0 24 24"><path d="M5.5 5.5 18.5 18.5m-13 0 13-13" stroke-width="3.3"/></symbol>
+    <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/></symbol>
+    <symbol id="shirt" viewBox="0 0 24 24"><path d="M8 3q4 6 8 0l6 3-2 5-3-1v11H7V10l-3 1-2-5Z"/></symbol>
+    <symbol id="film" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="3"/><path d="m16 10 6-4v12l-6-4"/></symbol>
+    <symbol id="flask" viewBox="0 0 24 24"><path d="M8 3h8m-6 0v6L3.5 19q-1 2 1.8 2h13.4q2.8 0 1.8-2L14 9V3M7 14h10"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z" fill="currentColor"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+    <symbol id="again" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+    <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.4"/></symbol>
+  </defs>
+</svg>
+<div class="wrap site"><a class="back" href="../../">← All matches</a>
+<div class="topMatch">
+  <div class="club">
+    <svg id="pitch" width="46" height="32" viewBox="0 0 46 32" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <rect x="1" y="1" width="44" height="30" rx="4"/><path d="M23 1v30M1 9h8v14H1m44 0h-8V9h8"/><circle cx="23" cy="16" r="6"/>
+    </svg>
+    <div><h1 id="club"></h1><p id="date"></p></div>
+  </div>
+  <button id="share">
+    <svg width="17" height="18" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12V1m-4 4 4-4 4 4M4 8H1v10h16V8h-3"/></svg>
+    <span id="shareLabel">Share</span>
+  </button>
+</div>
+<nav class="tabs" aria-label="Match view"><a id="openGoals" href="../"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 1v14l12-7z"/></svg>Goals <span>49</span></a><a id="openShots" href="./" aria-current="page"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><circle cx="11" cy="11" r="2"/><path d="M11 1v5m0 10v5M1 11h5m10 0h5"/></svg>Shot map <span>183</span></a></nav><p id="notice" role="status"></p><input id="link" readonly hidden aria-label="Shot link">
+</div>
+<main class="wrap">
+  <div class="filters">
+    <label class="picker">
+      <span class="sr">Player</span>
+      <svg class="icon"><use href="#shirt"/></svg>
+      <select id="player" aria-label="Player"></select>
+      <svg class="icon down"><use href="#right"/></svg>
+    </label>
+    <div class="switch" id="teams" role="group" aria-label="Team">
+      <button data-team="all">Both teams</button>
+      <button data-team="White"><i class="dot White"></i>White</button>
+      <button data-team="Blue"><i class="dot Blue"></i>Blue</button>
+    </div>
+    <div class="scope"><svg class="icon"><use href="#info"/></svg><span id="scope"></span></div>
+  </div>
+  <div class="layout">
+    <section class="map" aria-label="Shot locations">
+      <div id="outcomes" role="group" aria-label="Outcome filters">
+        <div id="targetCell">
+          <button id="rateHelp" aria-label="How are shots on target counted?" aria-expanded="false" aria-controls="rateTip" aria-describedby="rateTip">
+            <svg class="icon" aria-hidden="true"><use href="#info"/></svg>
+          </button>
+          <div id="rateTip" role="tooltip" hidden>
+            <strong>On target = goals + saves</strong>
+            <div id="rateBreakdown"></div>
+            <div id="rateBase"></div>
+          </div>
+        </div>
+      </div>
+      <div class="arena hall" id="arena">
+        <div class="sides">
+          <span><i class="dot White"></i> White <b>⟶</b></span>
+          <span id="showing" aria-live="polite"></span>
+          <span><b>⟵</b> Blue <i class="dot Blue"></i></span>
+        </div>
+        <div id="court">
+          <canvas id="parquet" width="2460" height="1570" aria-hidden="true"></canvas>
+          <svg class="floor" viewBox="-12.3 -7.85 24.6 15.7" aria-hidden="true">
+            <defs>
+              <pattern id="bands" x="-10.94" width="3.64667" height="14" patternUnits="userSpaceOnUse">
+                <path d="M0 0H1.82334V14H0Z" fill="#ffffff" opacity=".032"/>
+              </pattern>
+              <pattern id="mesh" width=".14" height=".14" patternUnits="userSpaceOnUse">
+                <path d="M0 .14V0H.14" stroke="#d7f0e2" stroke-width=".023"/>
+              </pattern>
+              <g id="box" fill="none" stroke="currentColor" stroke-width=".052">
+                <path d="M-10.94 -5A5 5 0 0 1 -10.94 5" fill="#ffffff" fill-opacity=".034"/>
+                <path d="M-10.94 -3.85A3.85 3.85 0 0 1 -10.94 3.85" stroke-dasharray=".17 .15" opacity=".65"/>
+                <circle cx="-7.55" r=".085" fill="currentColor"/>
+                <path d="M-10.94 -6.5a.5 .5 0 0 0 .5 -.5m0 14a.5 .5 0 0 0 -.5 -.5"/>
+                <path d="M-10.94 -1.5h-.85v3h.85Z" fill="url(#mesh)"/>
+                <path d="M-10.94 -1.56v3.12" stroke="#ecf7f4" stroke-width=".115"/>
+                <path d="M-10.94 -1.56v3.12" stroke="#eb7265" stroke-dasharray=".24 .24" stroke-width=".12"/>
+              </g>
+            </defs>
+            <rect x="-10.94" y="-7" width="21.88" height="14" fill="url(#bands)" stroke="currentColor" stroke-width=".063"/>
+            <g stroke="currentColor" stroke-width=".052" fill="none">
+              <path d="M0 -7V7"/><circle r="1.8"/><circle r=".095" fill="currentColor"/>
+            </g>
+            <use href="#box"/><use href="#box" transform="scale(-1 1)"/>
+          </svg>
+          <svg id="traces" aria-hidden="true"></svg>
+          <div id="marks" role="group" aria-label="Select a shot"></div>
+        </div>
+        <div class="caption">
+          <span class="camera"><svg class="icon"><use href="#film"/></svg>Camera<span class="suffix"> side</span></span>
+          <div class="switch" id="skins" role="group" aria-label="Court style">
+            <button data-skin="hall" aria-pressed="true"><i></i>Parquet</button>
+            <button data-skin="green" aria-pressed="false"><i></i>Green</button>
+          </div>
+          <span id="positionNote">Estimated locations</span>
+        </div>
+      </div>
+      <div id="unplaced" hidden aria-label="Shots with an off-camera contact"></div>
+    </section>
+    <aside id="inspector" aria-label="Selected shot">
+      <div class="panelHead">
+        <h2 id="playTitle"></h2>
+        <div class="nav">
+          <button id="prev" aria-label="Previous shot"><svg class="icon back"><use href="#right"/></svg></button>
+          <span id="index"></span>
+          <button id="next" aria-label="Next shot"><svg class="icon"><use href="#right"/></svg></button>
+        </div>
+      </div>
+      <div id="media">
+        <div class="picture">
+          <video id="video" muted playsinline preload="auto" aria-label="Original video, cropped to the attack"></video>
+          <div id="scheme" hidden></div>
+          <button id="overlay" aria-label="Play shot"><svg class="icon"><use href="#play"/></svg></button>
+          <i id="ring" hidden aria-hidden="true"></i>
+          <span id="error" role="alert" hidden>Video unavailable. Please try again.</span>
+        </div>
+        <div id="transport">
+          <button id="toggle" aria-label="Play"><svg class="icon"><use href="#play"/></svg></button>
+          <button id="repeat" aria-label="Replay shot" title="Replay shot"><svg class="icon"><use href="#again"/></svg></button>
+          <div class="track">
+            <input id="seek" type="range" min="0" max="1" step="any" value="0" aria-label="Clip position">
+            <i id="tick"></i>
+          </div>
+          <button id="speed" aria-label="Playback speed">1×</button>
+          <button id="expandVideo" aria-label="Full screen"><svg class="icon"><use href="#expand"/></svg></button>
+        </div>
+      </div>
+      <div class="details">
+        <div id="summary" aria-live="polite"></div>
+        <div id="actions">
+          <button id="contact"><svg class="icon"><use href="#target"/></svg>Contact frame</button>
+          <button id="related" hidden></button>
+        </div>
+        
+      </div>
+    </aside>
+    <section class="sequence" aria-label="Shots in order">
+      <h2>Shot sequence</h2>
+      <div id="shots"></div>
+    </section>
+  </div>
+</main>
+<script type="application/json" id="dataset">{"published":true,"full":true,"pilot":true,"match":[{"play":1,"outcome":"saved","kind":"shot","part":"Right foot","disputed":false,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"1","related":"2","position":{"x":1.49,"z":-1.45},"end":null,"confidence":{},"source":{"time":1156.64,"contact":3.0,"frameDuration":0.04,"marker":[0.19156,0.50816]}},{"play":2,"outcome":"blocked","kind":"follow-up","part":"Follow-up","disputed":false,"woodwork":false,"shooter":{"id":"W6","name":"Karl K.","team":"White","number":"6"},"id":"2","related":"1","position":{"x":9.01,"z":-5.0},"end":null,"confidence":{},"source":{"time":1158.88,"contact":3.0,"frameDuration":0.04,"marker":[0.33835,0.50949]}},{"play":3,"outcome":"blocked","kind":"shot","part":"Right foot","disputed":false,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"3","related":null,"position":{"x":0.05,"z":3.52},"end":null,"confidence":{},"source":{"time":1170.92,"contact":3.0,"frameDuration":0.04,"marker":[0.17278,0.76122]}},{"play":4,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W6","name":"Karl K.","team":"White","number":"6"},"id":"4","related":null,"position":{"x":4.2,"z":-4.87},"end":null,"confidence":{},"source":{"time":1199.28,"contact":3.0,"frameDuration":0.04,"marker":[0.21933,0.46009]}},{"play":5,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":1,"shooter":{"id":"B2","name":"Christoph E.","team":"Blue","number":"2"},"id":"5","related":null,"position":{"x":-8.26,"z":-2.05},"end":{"x":-11.07,"z":-0.92},"confidence":{},"source":{"time":1207.24,"contact":3.0,"frameDuration":0.04,"marker":[0.65236,0.55916]}},{"play":6,"outcome":"goal","kind":"shot","part":"Right foot","disputed":false,"woodwork":false,"archiveGoal":2,"shooter":{"id":"B4","name":"Djordjo P.","team":"Blue","number":"4"},"id":"6","related":null,"position":{"x":-5.87,"z":2.86},"end":{"x":-11.08,"z":-1.26},"confidence":{},"source":{"time":1264.48,"contact":3.0,"frameDuration":0.04,"marker":[0.57256,0.73651]}},{"play":7,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":3,"shooter":{"id":"W6","name":"Karl K.","team":"White","number":"6"},"id":"7","related":null,"position":{"x":-1.36,"z":2.83},"end":{"x":11.11,"z":0.76},"confidence":{},"source":{"time":1288.92,"contact":3.0,"frameDuration":0.04,"marker":[0.14612,0.66479]}},{"play":8,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"8","related":null,"position":{"x":9.08,"z":4.77},"end":null,"confidence":{},"source":{"time":1320.16,"contact":3.0,"frameDuration":0.04,"marker":[0.62088,0.75323]}},{"play":9,"outcome":"missed","kind":"shot","part":"Right foot","disputed":false,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"9","related":null,"position":{"x":7.52,"z":4.81},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":1333.48,"contact":3.0,"frameDuration":0.04,"marker":[0.5878,0.76469]}},{"play":10,"outcome":"missed","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"B4","name":"Djordjo P.","team":"Blue","number":"4"},"id":"10","related":null,"position":{"x":-9.85,"z":-1.56},"end":null,"confidence":{},"source":{"time":1361.12,"contact":3.0,"frameDuration":0.04,"marker":[0.59777,0.57356]}},{"play":12,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":4,"shooter":{"id":"B6","name":"Roland N.","team":"Blue","number":"6"},"id":"12","related":null,"position":{"x":-3.8,"z":-1.57},"end":{"x":-11.1,"z":-0.56},"confidence":{},"source":{"time":1405.68,"contact":3.0,"frameDuration":0.04,"marker":[0.77436,0.55797]}},{"play":13,"outcome":"saved","kind":"shot","part":"Right foot","disputed":false,"woodwork":false,"shooter":{"id":"B5","name":"Engin K.","team":"Blue","number":"5"},"id":"13","related":"14","position":{"x":-5.57,"z":3.09},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":1435.12,"contact":3.0,"frameDuration":0.04,"marker":[0.57318,0.74332]}},{"play":14,"outcome":"blocked","kind":"follow-up","part":"Follow-up","disputed":true,"woodwork":false,"shooter":{"id":"B5","name":"Engin K.","team":"Blue","number":"5"},"id":"14","related":"13","position":{"x":-8.55,"z":4.57},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":1436.92,"contact":3.0,"frameDuration":0.04,"marker":[0.40804,0.75068]}},{"play":15,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B5","name":"Engin K.","team":"Blue","number":"5"},"id":"15","related":null,"position":{"x":-0.59,"z":-0.12},"end":null,"confidence":{},"source":{"time":1475.36,"contact":3.0,"frameDuration":0.04,"marker":[0.82396,0.52918]}},{"play":16,"outcome":"missed","kind":"shot","part":"Right foot","disputed":false,"woodwork":false,"shooter":{"id":"B5","name":"Engin K.","team":"Blue","number":"5"},"id":"16","related":null,"position":{"x":-2.15,"z":3.66},"end":null,"confidence":{},"source":{"time":1488.92,"contact":3.0,"frameDuration":0.04,"marker":[0.71179,0.78599]}},{"play":17,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B1","name":"Emil","team":"Blue","number":"1"},"id":"17","related":null,"position":{"x":-7.3,"z":1.02},"end":null,"confidence":{},"source":{"time":1494.16,"contact":3.0,"frameDuration":0.04,"marker":[0.60554,0.68624]}},{"play":18,"outcome":"goal","kind":"shot","part":"Left foot","disputed":false,"woodwork":false,"archiveGoal":5,"shooter":{"id":"B1","name":"Emil","team":"Blue","number":"1"},"id":"18","related":null,"position":{"x":-7.84,"z":4.03},"end":{"x":-11.08,"z":1.08},"confidence":{},"source":{"time":1541.4,"contact":3.0,"frameDuration":0.04,"marker":[0.4444,0.74771]}},{"play":19,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":6,"shooter":{"id":"W6","name":"Karl K.","team":"White","number":"6"},"id":"19","related":null,"position":{"x":-2.87,"z":0.4},"end":{"x":11.12,"z":0.72},"confidence":{},"source":{"time":1567.64,"contact":3.0,"frameDuration":0.04,"marker":[0.13729,0.48127]}},{"play":20,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":7,"shooter":{"id":"B1","name":"Emil","team":"Blue","number":"1"},"id":"20","related":null,"position":{"x":-4.6,"z":2.8},"end":{"x":-11.08,"z":-1.05},"confidence":{},"source":{"time":1610.16,"contact":3.0,"frameDuration":0.04,"marker":[0.62971,0.74273]}},{"play":21,"outcome":"saved","kind":"shot","part":"Lob","disputed":false,"woodwork":false,"shooter":{"id":"B3","name":"Artem M.","team":"Blue","number":"3"},"id":"21","related":null,"position":{"x":-0.33,"z":4.48},"end":null,"confidence":{},"source":{"time":1642.24,"contact":3.0,"frameDuration":0.04,"marker":[0.8034,0.85183]}},{"play":22,"outcome":"missed","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"W6","name":"Karl K.","team":"White","number":"6"},"id":"22","related":null,"position":{"x":-2.16,"z":-3.7},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":1652.0,"contact":3.0,"frameDuration":0.04,"marker":[0.15158,0.33895]}},{"play":23,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W5","name":"Christian S.","team":"White","number":"5"},"id":"23","related":null,"position":{"x":8.02,"z":3.12},"end":null,"confidence":{},"source":{"time":1666.0,"contact":3.0,"frameDuration":0.04,"marker":[0.5374,0.73044]}},{"play":24,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B3","name":"Artem M.","team":"Blue","number":"3"},"id":"24","related":null,"position":{"x":-7.58,"z":-5.34},"end":null,"confidence":{"player":"Likely"},"source":{"time":1682.52,"contact":3.0,"frameDuration":0.04,"marker":[0.71208,0.47866]}},{"play":25,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"25","related":null,"position":{"x":8.31,"z":1.07},"end":null,"confidence":{},"source":{"time":1706.48,"contact":3.0,"frameDuration":0.04,"marker":[0.44792,0.68717]}},{"play":26,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B3","name":"Artem M.","team":"Blue","number":"3"},"id":"26","related":null,"position":{"x":-6.91,"z":-4.33},"end":null,"confidence":{},"source":{"time":1736.2,"contact":3.0,"frameDuration":0.04,"marker":[0.72058,0.51086]}},{"play":27,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B3","name":"Artem M.","team":"Blue","number":"3"},"id":"27","related":null,"position":{"x":-8.84,"z":3.6},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":1741.64,"contact":3.0,"frameDuration":0.04,"marker":[0.43655,0.7324]}},{"play":28,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":8,"shooter":{"id":"W6","name":"Karl K.","team":"White","number":"6"},"id":"28","related":null,"position":{"x":6.29,"z":-2.45},"end":{"x":11.06,"z":1.16},"confidence":{},"source":{"time":1748.16,"contact":3.0,"frameDuration":0.04,"marker":[0.29201,0.54864]}},{"play":29,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B3","name":"Artem M.","team":"Blue","number":"3"},"id":"29","related":null,"position":{"x":-3.92,"z":3.95},"end":null,"confidence":{},"source":{"time":1778.24,"contact":3.0,"frameDuration":0.04,"marker":[0.59718,0.77852]}},{"play":30,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B5","name":"Engin K.","team":"Blue","number":"5"},"id":"30","related":null,"position":{"x":1.52,"z":0.64},"end":null,"confidence":{},"source":{"time":1796.72,"contact":3.0,"frameDuration":0.04,"marker":[0.85271,0.49813]}},{"play":31,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B4","name":"Djordjo P.","team":"Blue","number":"4"},"id":"31","related":null,"position":{"x":-5.62,"z":1.36},"end":null,"confidence":{},"source":{"time":1825.96,"contact":3.0,"frameDuration":0.04,"marker":[0.65887,0.70081]}},{"play":32,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":true,"woodworkType":"Post","shooter":{"id":"B5","name":"Engin K.","team":"Blue","number":"5"},"id":"32","related":null,"position":{"x":-2.04,"z":-0.97},"end":null,"confidence":{},"source":{"time":1903.44,"contact":3.0,"frameDuration":0.04,"marker":[0.80269,0.54508]}},{"play":33,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B3","name":"Artem M.","team":"Blue","number":"3"},"id":"33","related":null,"position":{"x":-9.67,"z":2.69},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":1908.8,"contact":3.0,"frameDuration":0.04,"marker":[0.44942,0.71194]}},{"play":35,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":true,"woodworkType":"Crossbar","shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"35","related":null,"position":{"x":4.72,"z":4.13},"end":null,"confidence":{"woodwork":"Likely"},"source":{"time":1916.88,"contact":3.0,"frameDuration":0.04,"marker":[0.45849,0.77714]}},{"play":37,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B3","name":"Artem M.","team":"Blue","number":"3"},"id":"37","related":null,"position":{"x":-4.44,"z":-1.71},"end":null,"confidence":{},"source":{"time":1980.68,"contact":3.0,"frameDuration":0.04,"marker":[0.76382,0.55728]}},{"play":38,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":9,"shooter":{"id":"B3","name":"Artem M.","team":"Blue","number":"3"},"id":"38","related":null,"position":{"x":-5.12,"z":-0.08},"end":{"x":-11.08,"z":-0.42},"confidence":{},"source":{"time":2006.04,"contact":3.0,"frameDuration":0.04,"marker":[0.70609,0.47866]}},{"play":39,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W4","name":"Philipp W.","team":"White","number":"4"},"id":"39","related":null,"position":{"x":-0.4,"z":1.52},"end":null,"confidence":{},"source":{"time":2028.04,"contact":3.0,"frameDuration":0.04,"marker":[0.16455,0.59804]}},{"play":41,"outcome":"missed","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"W3","name":"Costas","team":"White","number":"3"},"id":"41","related":null,"position":{"x":4.58,"z":-0.7},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":2066.24,"contact":3.0,"frameDuration":0.04,"marker":[0.25661,0.59405]}},{"play":42,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W3","name":"Costas","team":"White","number":"3"},"id":"42","related":null,"position":{"x":7.69,"z":3.81},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":2070.24,"contact":3.0,"frameDuration":0.04,"marker":[0.55508,0.74506]}},{"play":44,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"44","related":null,"position":{"x":3.11,"z":-3.6},"end":null,"confidence":{},"source":{"time":2091.6,"contact":3.0,"frameDuration":0.04,"marker":[0.2092,0.47201]}},{"play":45,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":10,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"45","related":null,"position":{"x":7.03,"z":-0.66},"end":{"x":11.09,"z":-0.13},"confidence":{},"source":{"time":2109.96,"contact":3.0,"frameDuration":0.04,"marker":[0.34639,0.60386]}},{"play":46,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W4","name":"Philipp W.","team":"White","number":"4"},"id":"46","related":"47","position":{"x":7.93,"z":2.67},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":2153.16,"contact":3.0,"frameDuration":0.04,"marker":[0.51771,0.7229]}},{"play":47,"outcome":"goal","kind":"follow-up","part":"Follow-up","disputed":false,"woodwork":false,"archiveGoal":11,"shooter":{"id":"W2","name":"Matteo","team":"White","number":"2"},"id":"47","related":"46","position":{"x":9.3,"z":-2.22},"end":{"x":11.09,"z":0.49},"confidence":{},"source":{"time":2155.4,"contact":3.0,"frameDuration":0.04,"marker":[0.38718,0.56083]}},{"play":48,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B2","name":"Christoph E.","team":"Blue","number":"2"},"id":"48","related":null,"position":{"x":-0.5,"z":-0.28},"end":null,"confidence":{},"source":{"time":2197.4,"contact":3.0,"frameDuration":0.04,"marker":[0.82551,0.51637]}},{"play":49,"outcome":"missed","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"B1","name":"Emil","team":"Blue","number":"1"},"id":"49","related":"50","position":{"x":-2.18,"z":-3.39},"end":null,"confidence":{},"source":{"time":2217.44,"contact":3.0,"frameDuration":0.04,"marker":[0.80745,0.43688]}},{"play":50,"outcome":"goal","kind":"follow-up","part":"Follow-up","disputed":false,"woodwork":false,"archiveGoal":12,"shooter":{"id":"B2","name":"Christoph E.","team":"Blue","number":"2"},"id":"50","related":"49","position":{"x":-10.04,"z":3.25},"end":{"x":-11.09,"z":0.34},"confidence":{},"source":{"time":2219.08,"contact":3.0,"frameDuration":0.04,"marker":[0.42206,0.71982]}},{"play":51,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"51","related":null,"position":{"x":-1.14,"z":-0.97},"end":null,"confidence":{},"source":{"time":2269.56,"contact":3.0,"frameDuration":0.04,"marker":[0.15753,0.43393]}},{"play":52,"outcome":"blocked","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"W6","name":"Karl K.","team":"White","number":"6"},"id":"52","related":null,"position":{"x":-2.82,"z":4.35},"end":null,"confidence":{},"source":{"time":2279.84,"contact":3.0,"frameDuration":0.04,"marker":[0.1194,0.8015]}},{"play":53,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":13,"shooter":{"id":"B2","name":"Christoph E.","team":"Blue","number":"2"},"id":"53","related":null,"position":{"x":-8.3,"z":1.78},"end":{"x":-11.08,"z":-0.02},"confidence":{},"source":{"time":2317.96,"contact":3.0,"frameDuration":0.04,"marker":[0.53887,0.70081]}},{"play":54,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":14,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"54","related":null,"position":{"x":4.49,"z":-4.18},"end":{"x":11.08,"z":-0.32},"confidence":{},"source":{"time":2357.96,"contact":3.0,"frameDuration":0.04,"marker":[0.22705,0.49808]}},{"play":55,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B4","name":"Djordjo P.","team":"Blue","number":"4"},"id":"55","related":null,"position":{"x":-7.93,"z":2.82},"end":null,"confidence":{},"source":{"time":2394.68,"contact":3.0,"frameDuration":0.04,"marker":[0.49688,0.7236]}},{"play":56,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W2","name":"Matteo","team":"White","number":"2"},"id":"56","related":null,"position":{"x":6.55,"z":-2.55},"end":null,"confidence":{},"source":{"time":2400.44,"contact":3.0,"frameDuration":0.04,"marker":[0.29952,0.54704]}},{"play":58,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":true,"woodworkType":"Post","shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"58","related":null,"position":{"x":8.3,"z":-0.73},"end":null,"confidence":{"woodwork":"Likely"},"source":{"time":2424.08,"contact":3.0,"frameDuration":0.04,"marker":[0.38994,0.60191]}},{"play":59,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W6","name":"Karl K.","team":"White","number":"6"},"id":"59","related":null,"position":{"x":-3.22,"z":2.53},"end":null,"confidence":{},"source":{"time":2451.48,"contact":3.0,"frameDuration":0.04,"marker":[0.12598,0.61236]}},{"play":60,"outcome":"missed","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"60","related":null,"position":{"x":9.49,"z":3.93},"end":null,"confidence":{},"source":{"time":2453.88,"contact":3.0,"frameDuration":0.04,"marker":[0.6011,0.73673]}},{"play":61,"outcome":"missed","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"B5","name":"Engin K.","team":"Blue","number":"5"},"id":"61","related":null,"position":{"x":-0.43,"z":-5.58},"end":null,"confidence":{},"source":{"time":2487.36,"contact":3.0,"frameDuration":0.04,"marker":[0.82881,0.33628]}},{"play":62,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":15,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"62","related":null,"position":{"x":5.07,"z":5.49},"end":{"x":11.1,"z":1.18},"confidence":{},"source":{"time":2504.28,"contact":3.0,"frameDuration":0.04,"marker":[0.56626,0.80146]}},{"play":64,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B6","name":"Roland N.","team":"Blue","number":"6"},"id":"64","related":null,"position":{"x":-5.17,"z":1.38},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":2578.76,"contact":3.0,"frameDuration":0.04,"marker":[0.67825,0.70247]}},{"play":65,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W4","name":"Philipp W.","team":"White","number":"4"},"id":"65","related":null,"position":{"x":-2.83,"z":1.34},"end":null,"confidence":{},"source":{"time":2587.76,"contact":3.0,"frameDuration":0.04,"marker":[0.13438,0.53371]}},{"play":66,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"66","related":null,"position":{"x":0.09,"z":4.88},"end":null,"confidence":{},"source":{"time":2604.0,"contact":3.0,"frameDuration":0.04,"marker":[0.21566,0.98502]}},{"play":67,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W4","name":"Philipp W.","team":"White","number":"4"},"id":"67","related":null,"position":{"x":-3.61,"z":-3.57},"end":null,"confidence":{},"source":{"time":2608.36,"contact":3.0,"frameDuration":0.04,"marker":[0.14148,0.34457]}},{"play":68,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W4","name":"Philipp W.","team":"White","number":"4"},"id":"68","related":null,"position":{"x":-0.14,"z":2.15},"end":null,"confidence":{},"source":{"time":2635.36,"contact":3.0,"frameDuration":0.04,"marker":[0.16837,0.66895]}},{"play":69,"outcome":"blocked","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"B5","name":"Engin K.","team":"Blue","number":"5"},"id":"69","related":null,"position":{"x":-8.61,"z":5.13},"end":null,"confidence":{},"source":{"time":2649.08,"contact":3.0,"frameDuration":0.04,"marker":[0.366,0.75969]}},{"play":71,"outcome":"blocked","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"B5","name":"Engin K.","team":"Blue","number":"5"},"id":"71","related":null,"position":{"x":-3.15,"z":5.77},"end":null,"confidence":{},"source":{"time":2676.16,"contact":3.0,"frameDuration":0.04,"marker":[0.45295,0.96442]}},{"play":72,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W3","name":"Costas","team":"White","number":"3"},"id":"72","related":null,"position":{"x":3.0,"z":-1.55},"end":null,"confidence":{},"source":{"time":2681.08,"contact":3.0,"frameDuration":0.04,"marker":[0.21671,0.55691]}},{"play":74,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B4","name":"Djordjo P.","team":"Blue","number":"4"},"id":"74","related":null,"position":{"x":-4.36,"z":-0.67},"end":null,"confidence":{},"source":{"time":2690.84,"contact":3.0,"frameDuration":0.04,"marker":[0.75551,0.58813]}},{"play":75,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":16,"shooter":{"id":"B5","name":"Engin K.","team":"Blue","number":"5"},"id":"75","related":null,"position":{"x":-6.57,"z":-2.57},"end":{"x":-11.09,"z":-1.18},"confidence":{},"source":{"time":2712.08,"contact":3.0,"frameDuration":0.04,"marker":[0.71376,0.54478]}},{"play":76,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":17,"shooter":{"id":"B5","name":"Engin K.","team":"Blue","number":"5"},"id":"76","related":null,"position":{"x":-8.42,"z":0.89},"end":{"x":-11.08,"z":-0.66},"confidence":{},"source":{"time":2754.0,"contact":3.0,"frameDuration":0.04,"marker":[0.57128,0.67509]}},{"play":77,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W3","name":"Costas","team":"White","number":"3"},"id":"77","related":null,"position":{"x":1.11,"z":-4.19},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":2791.32,"contact":3.0,"frameDuration":0.04,"marker":[0.18292,0.392]}},{"play":78,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W6","name":"Karl K.","team":"White","number":"6"},"id":"78","related":null,"position":{"x":-4.28,"z":1.27},"end":null,"confidence":{},"source":{"time":2829.28,"contact":3.0,"frameDuration":0.04,"marker":[0.12347,0.5206]}},{"play":79,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B2","name":"Christoph E.","team":"Blue","number":"2"},"id":"79","related":null,"position":{"x":-3.97,"z":1.16},"end":null,"confidence":{},"source":{"time":2833.92,"contact":3.0,"frameDuration":0.04,"marker":[0.74156,0.69011]}},{"play":81,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B2","name":"Christoph E.","team":"Blue","number":"2"},"id":"81","related":null,"position":{"x":-6.35,"z":-0.66},"end":null,"confidence":{},"source":{"time":2861.76,"contact":3.0,"frameDuration":0.04,"marker":[0.6952,0.59997]}},{"play":82,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":18,"shooter":{"id":"B6","name":"Roland N.","team":"Blue","number":"6"},"id":"82","related":null,"position":{"x":1.0,"z":4.67},"end":{"x":-11.11,"z":0.36},"confidence":{},"source":{"time":2880.64,"contact":3.0,"frameDuration":0.04,"marker":[0.85863,0.92509]}},{"play":84,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":19,"shooter":{"id":"B3","name":"Artem M.","team":"Blue","number":"3"},"id":"84","related":null,"position":{"x":-9.5,"z":-1.76},"end":null,"confidence":{},"source":{"time":2930.84,"contact":3.0,"frameDuration":0.04,"marker":[0.61122,0.56932]}},{"play":85,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W6","name":"Karl K.","team":"White","number":"6"},"id":"85","related":null,"position":{"x":-1.16,"z":-3.36},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":2952.36,"contact":3.0,"frameDuration":0.04,"marker":[0.15959,0.36239]}},{"play":86,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"86","related":null,"position":null,"end":null,"confidence":{},"source":{"time":2977.16,"contact":3.0,"frameDuration":0.04,"marker":null}},{"play":87,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W6","name":"Karl K.","team":"White","number":"6"},"id":"87","related":null,"position":{"x":-0.02,"z":-0.12},"end":null,"confidence":{},"source":{"time":2994.68,"contact":3.0,"frameDuration":0.04,"marker":[0.17101,0.5132]}},{"play":88,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W5","name":"Christian S.","team":"White","number":"5"},"id":"88","related":null,"position":{"x":8.08,"z":4.31},"end":null,"confidence":{},"source":{"time":3002.92,"contact":3.0,"frameDuration":0.04,"marker":[0.58285,0.75269]}},{"play":89,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":true,"woodworkType":"Post","shooter":{"id":"B2","name":"Christoph E.","team":"Blue","number":"2"},"id":"89","related":"90","position":{"x":0.7,"z":2.25},"end":null,"confidence":{},"source":{"time":3008.56,"contact":3.0,"frameDuration":0.04,"marker":[0.84505,0.62359]}},{"play":90,"outcome":"missed","kind":"follow-up","part":"Follow-up","disputed":false,"woodwork":false,"shooter":{"id":"B3","name":"Artem M.","team":"Blue","number":"3"},"id":"90","related":"89","position":{"x":-6.87,"z":3.71},"end":null,"confidence":{},"source":{"time":3010.04,"contact":3.0,"frameDuration":0.04,"marker":[0.48498,0.74827]}},{"play":91,"outcome":"saved","kind":"shot","part":"Right foot","disputed":false,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"91","related":"92","position":{"x":6.4,"z":-3.95},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":3028.72,"contact":3.0,"frameDuration":0.04,"marker":[0.27986,0.51938]}},{"play":92,"outcome":"goal","kind":"follow-up","part":"Follow-up","disputed":false,"woodwork":false,"archiveGoal":20,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"92","related":"91","position":{"x":6.47,"z":-4.22},"end":{"x":11.1,"z":-0.38},"confidence":{},"source":{"time":3037.28,"contact":3.0,"frameDuration":0.04,"marker":[0.27949,0.51516]}},{"play":93,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B5","name":"Engin K.","team":"Blue","number":"5"},"id":"93","related":null,"position":{"x":-4.34,"z":-3.1},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":3079.76,"contact":3.0,"frameDuration":0.04,"marker":[0.77554,0.52677]}},{"play":94,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W2","name":"Matteo","team":"White","number":"2"},"id":"94","related":null,"position":{"x":0.49,"z":1.6},"end":null,"confidence":{},"source":{"time":3113.2,"contact":3.0,"frameDuration":0.04,"marker":[0.18094,0.65934]}},{"play":95,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":21,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"95","related":null,"position":{"x":6.56,"z":2.83},"end":{"x":11.06,"z":1.19},"confidence":{},"source":{"time":3134.16,"contact":3.0,"frameDuration":0.04,"marker":[0.46538,0.7324]}},{"play":96,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B6","name":"Roland N.","team":"Blue","number":"6"},"id":"96","related":null,"position":null,"end":null,"confidence":{},"source":{"time":3157.92,"contact":3.0,"frameDuration":0.04,"marker":null}},{"play":97,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":22,"shooter":{"id":"W4","name":"Philipp W.","team":"White","number":"4"},"id":"97","related":null,"position":{"x":-2.25,"z":3.52},"end":{"x":11.1,"z":1.17},"confidence":{},"source":{"time":3169.48,"contact":3.0,"frameDuration":0.04,"marker":[0.13065,0.72285]}},{"play":98,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B2","name":"Christoph E.","team":"Blue","number":"2"},"id":"98","related":null,"position":{"x":-1.12,"z":-3.36},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":3199.36,"contact":3.0,"frameDuration":0.04,"marker":[0.82047,0.40758]}},{"play":99,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":23,"shooter":{"id":"B5","name":"Engin K.","team":"Blue","number":"5"},"id":"99","related":null,"position":{"x":-5.16,"z":-0.83},"end":{"x":-11.08,"z":0.53},"confidence":{},"source":{"time":3210.4,"contact":3.0,"frameDuration":0.04,"marker":[0.73968,0.58868]}},{"play":100,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W6","name":"Karl K.","team":"White","number":"6"},"id":"100","related":"101","position":{"x":-3.95,"z":1.16},"end":null,"confidence":{},"source":{"time":3240.44,"contact":3.0,"frameDuration":0.04,"marker":[0.12604,0.51685]}},{"play":101,"outcome":"goal","kind":"follow-up","part":"Follow-up","disputed":false,"woodwork":false,"archiveGoal":24,"shooter":{"id":"W3","name":"Costas","team":"White","number":"3"},"id":"101","related":"100","position":{"x":8.67,"z":-4.93},"end":{"x":11.1,"z":0.47},"confidence":{},"source":{"time":3243.48,"contact":3.0,"frameDuration":0.04,"marker":[0.33072,0.50949]}},{"play":102,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":25,"shooter":{"id":"B1","name":"Emil","team":"Blue","number":"1"},"id":"102","related":null,"position":{"x":-6.94,"z":0.94},"end":{"x":-11.12,"z":0.28},"confidence":{},"source":{"time":3277.2,"contact":3.0,"frameDuration":0.04,"marker":[0.62619,0.63989]}},{"play":103,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":26,"shooter":{"id":"W5","name":"Christian S.","team":"White","number":"5"},"id":"103","related":null,"position":{"x":2.01,"z":0.68},"end":{"x":11.11,"z":-0.09},"confidence":{},"source":{"time":3321.44,"contact":3.0,"frameDuration":0.04,"marker":[0.20926,0.64198]}},{"play":105,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":27,"shooter":{"id":"B3","name":"Artem M.","team":"Blue","number":"3"},"id":"105","related":null,"position":{"x":-2.29,"z":-2.05},"end":{"x":-11.08,"z":-1.05},"confidence":{},"source":{"time":3376.32,"contact":3.0,"frameDuration":0.04,"marker":[0.80249,0.49727]}},{"play":106,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"106","related":null,"position":null,"end":null,"confidence":{"outcome":"Likely"},"source":{"time":3394.92,"contact":3.0,"frameDuration":0.04,"marker":null}},{"play":107,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":28,"shooter":{"id":"B4","name":"Djordjo P.","team":"Blue","number":"4"},"id":"107","related":null,"position":{"x":-1.22,"z":2.98},"end":{"x":-11.08,"z":-0.21},"confidence":{},"source":{"time":3410.28,"contact":3.0,"frameDuration":0.04,"marker":[0.80131,0.75377]}},{"play":108,"outcome":"goal","kind":"shot","part":"Header","disputed":false,"woodwork":false,"archiveGoal":29,"shooter":{"id":"B6","name":"Roland N.","team":"Blue","number":"6"},"id":"108","related":null,"position":{"x":-9.09,"z":-2.13},"end":{"x":-11.08,"z":-1.02},"confidence":{},"source":{"time":3452.96,"contact":3.0,"frameDuration":0.04,"marker":[0.6082,0.37505]}},{"play":112,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W3","name":"Costas","team":"White","number":"3"},"id":"112","related":null,"position":{"x":5.0,"z":3.54},"end":null,"confidence":{},"source":{"time":3565.32,"contact":3.0,"frameDuration":0.04,"marker":[0.4403,0.75969]}},{"play":113,"outcome":"missed","kind":"shot","part":"Volley","disputed":false,"woodwork":false,"shooter":{"id":"W5","name":"Christian S.","team":"White","number":"5"},"id":"113","related":null,"position":{"x":8.59,"z":-3.52},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":3568.44,"contact":3.0,"frameDuration":0.04,"marker":[0.36037,0.4309]}},{"play":114,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W5","name":"Christian S.","team":"White","number":"5"},"id":"114","related":null,"position":{"x":7.76,"z":-4.27},"end":null,"confidence":{},"source":{"time":3576.96,"contact":3.0,"frameDuration":0.04,"marker":[0.31528,0.51796]}},{"play":115,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B2","name":"Christoph E.","team":"Blue","number":"2"},"id":"115","related":"116","position":{"x":-7.99,"z":2.92},"end":null,"confidence":{},"source":{"time":3595.64,"contact":3.0,"frameDuration":0.04,"marker":[0.4844,0.72454]}},{"play":116,"outcome":"saved","kind":"follow-up","part":"Volley","disputed":false,"woodwork":false,"shooter":{"id":"B1","name":"Emil","team":"Blue","number":"1"},"id":"116","related":"115","position":{"x":-7.4,"z":0.42},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":3598.36,"contact":3.0,"frameDuration":0.04,"marker":[0.61636,0.5771]}},{"play":117,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":30,"shooter":{"id":"B1","name":"Emil","team":"Blue","number":"1"},"id":"117","related":null,"position":{"x":-5.57,"z":1.28},"end":null,"confidence":{},"source":{"time":3623.8,"contact":3.0,"frameDuration":0.04,"marker":[0.66478,0.69733]}},{"play":119,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":true,"woodworkType":"Crossbar","shooter":{"id":"B2","name":"Christoph E.","team":"Blue","number":"2"},"id":"119","related":null,"position":{"x":-2.78,"z":-5.6},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":3736.28,"contact":3.0,"frameDuration":0.04,"marker":[0.80539,0.38407]}},{"play":120,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":31,"shooter":{"id":"W5","name":"Christian S.","team":"White","number":"5"},"id":"120","related":null,"position":{"x":6.42,"z":-1.11},"end":{"x":11.06,"z":-0.81},"confidence":{},"source":{"time":3749.76,"contact":3.0,"frameDuration":0.04,"marker":[0.31423,0.58792]}},{"play":121,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B3","name":"Artem M.","team":"Blue","number":"3"},"id":"121","related":"122","position":{"x":-3.24,"z":-4.03},"end":null,"confidence":{},"source":{"time":3820.96,"contact":3.0,"frameDuration":0.04,"marker":[0.79581,0.44623]}},{"play":122,"outcome":"goal","kind":"follow-up","part":"Follow-up","disputed":false,"woodwork":false,"archiveGoal":32,"shooter":{"id":"B2","name":"Christoph E.","team":"Blue","number":"2"},"id":"122","related":"121","position":{"x":0.28,"z":0.14},"end":{"x":-11.11,"z":1.27},"confidence":{},"source":{"time":3822.72,"contact":3.0,"frameDuration":0.04,"marker":[0.83654,0.5058]}},{"play":123,"outcome":"missed","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"B3","name":"Artem M.","team":"Blue","number":"3"},"id":"123","related":null,"position":{"x":-7.4,"z":0.79},"end":null,"confidence":{},"source":{"time":3858.64,"contact":3.0,"frameDuration":0.04,"marker":[0.61233,0.67509]}},{"play":125,"outcome":"saved","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"B5","name":"Engin K.","team":"Blue","number":"5"},"id":"125","related":"126","position":{"x":-8.18,"z":-5.14},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":3938.6,"contact":3.0,"frameDuration":0.04,"marker":[0.69513,0.49147]}},{"play":126,"outcome":"goal","kind":"follow-up","part":"Volley","disputed":false,"woodwork":false,"archiveGoal":33,"shooter":{"id":"B3","name":"Artem M.","team":"Blue","number":"3"},"id":"126","related":"125","position":{"x":-6.82,"z":0.37},"end":{"x":-11.08,"z":0.01},"confidence":{},"source":{"time":3941.24,"contact":3.0,"frameDuration":0.04,"marker":[0.65253,0.55678]}},{"play":129,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W3","name":"Costas","team":"White","number":"3"},"id":"129","related":null,"position":{"x":1.51,"z":0.77},"end":null,"confidence":{},"source":{"time":4012.36,"contact":3.0,"frameDuration":0.04,"marker":[0.19936,0.63966]}},{"play":131,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"131","related":null,"position":{"x":4.85,"z":5.28},"end":null,"confidence":{},"source":{"time":4046.8,"contact":3.0,"frameDuration":0.04,"marker":[0.53177,0.80074]}},{"play":132,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W3","name":"Costas","team":"White","number":"3"},"id":"132","related":null,"position":{"x":6.12,"z":4.62},"end":null,"confidence":{},"source":{"time":4055.64,"contact":3.0,"frameDuration":0.04,"marker":[0.54333,0.77366]}},{"play":133,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B6","name":"Roland N.","team":"Blue","number":"6"},"id":"133","related":"134","position":{"x":-0.71,"z":4.97},"end":null,"confidence":{},"source":{"time":4058.36,"contact":3.0,"frameDuration":0.04,"marker":[0.73743,0.99438]}},{"play":134,"outcome":"missed","kind":"follow-up","part":"Follow-up","disputed":false,"woodwork":false,"shooter":{"id":"B5","name":"Engin K.","team":"Blue","number":"5"},"id":"134","related":"133","position":{"x":-1.0,"z":-0.79},"end":null,"confidence":{},"source":{"time":4061.16,"contact":3.0,"frameDuration":0.04,"marker":[0.81867,0.50931]}},{"play":135,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B6","name":"Roland N.","team":"Blue","number":"6"},"id":"135","related":null,"position":{"x":-5.05,"z":3.55},"end":null,"confidence":{},"source":{"time":4068.28,"contact":3.0,"frameDuration":0.04,"marker":[0.56989,0.75902]}},{"play":136,"outcome":"missed","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"W4","name":"Philipp W.","team":"White","number":"4"},"id":"136","related":null,"position":{"x":-2.78,"z":0.09},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":4074.92,"contact":3.0,"frameDuration":0.04,"marker":[0.13872,0.46629]}},{"play":137,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B6","name":"Roland N.","team":"Blue","number":"6"},"id":"137","related":null,"position":{"x":-7.76,"z":4.08},"end":null,"confidence":{},"source":{"time":4091.96,"contact":3.0,"frameDuration":0.04,"marker":[0.44468,0.74846]}},{"play":138,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W4","name":"Philipp W.","team":"White","number":"4"},"id":"138","related":null,"position":{"x":-3.23,"z":-0.14},"end":null,"confidence":{},"source":{"time":4104.96,"contact":3.0,"frameDuration":0.04,"marker":[0.13568,0.45506]}},{"play":139,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B6","name":"Roland N.","team":"Blue","number":"6"},"id":"139","related":null,"position":{"x":-2.17,"z":-3.32},"end":null,"confidence":{},"source":{"time":4128.24,"contact":3.0,"frameDuration":0.04,"marker":[0.80745,0.43924]}},{"play":140,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"140","related":null,"position":{"x":5.93,"z":-2.85},"end":null,"confidence":{},"source":{"time":4133.28,"contact":3.0,"frameDuration":0.04,"marker":[0.27489,0.54011]}},{"play":141,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B5","name":"Engin K.","team":"Blue","number":"5"},"id":"141","related":null,"position":{"x":-2.86,"z":-3.51},"end":null,"confidence":{},"source":{"time":4164.0,"contact":3.0,"frameDuration":0.04,"marker":[0.79891,0.45398]}},{"play":142,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"142","related":null,"position":{"x":9.42,"z":-3.72},"end":null,"confidence":{},"source":{"time":4177.08,"contact":3.0,"frameDuration":0.04,"marker":[0.3749,0.4544]}},{"play":143,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W2","name":"Matteo","team":"White","number":"2"},"id":"143","related":null,"position":{"x":5.55,"z":-6.64},"end":null,"confidence":{},"source":{"time":4182.84,"contact":3.0,"frameDuration":0.04,"marker":[0.2403,0.42303]}},{"play":144,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B6","name":"Roland N.","team":"Blue","number":"6"},"id":"144","related":null,"position":{"x":-1.76,"z":1.17},"end":null,"confidence":{},"source":{"time":4193.44,"contact":3.0,"frameDuration":0.04,"marker":[0.7985,0.65534]}},{"play":145,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B4","name":"Djordjo P.","team":"Blue","number":"4"},"id":"145","related":null,"position":{"x":-6.66,"z":2.87},"end":null,"confidence":{},"source":{"time":4206.68,"contact":3.0,"frameDuration":0.04,"marker":[0.54387,0.7311]}},{"play":146,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"146","related":null,"position":{"x":1.0,"z":4.68},"end":null,"confidence":{},"source":{"time":4212.2,"contact":3.0,"frameDuration":0.04,"marker":[0.28548,0.92486]}},{"play":147,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W4","name":"Philipp W.","team":"White","number":"4"},"id":"147","related":null,"position":{"x":-3.9,"z":1.89},"end":null,"confidence":{},"source":{"time":4238.0,"contact":3.0,"frameDuration":0.04,"marker":[0.12347,0.55993]}},{"play":148,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W4","name":"Philipp W.","team":"White","number":"4"},"id":"148","related":null,"position":{"x":1.47,"z":-2.69},"end":null,"confidence":{},"source":{"time":4266.56,"contact":3.0,"frameDuration":0.04,"marker":[0.18915,0.45194]}},{"play":149,"outcome":"blocked","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"149","related":null,"position":{"x":6.04,"z":2.0},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":4271.44,"contact":3.0,"frameDuration":0.04,"marker":[0.40728,0.71665]}},{"play":150,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B6","name":"Roland N.","team":"Blue","number":"6"},"id":"150","related":null,"position":{"x":-0.54,"z":0.56},"end":null,"confidence":{},"source":{"time":4303.64,"contact":3.0,"frameDuration":0.04,"marker":[0.82396,0.57022]}},{"play":151,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W4","name":"Philipp W.","team":"White","number":"4"},"id":"151","related":null,"position":{"x":-2.16,"z":0.37},"end":null,"confidence":{},"source":{"time":4319.56,"contact":3.0,"frameDuration":0.04,"marker":[0.14398,0.48127]}},{"play":152,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B6","name":"Roland N.","team":"Blue","number":"6"},"id":"152","related":null,"position":{"x":-4.66,"z":4.03},"end":null,"confidence":{},"source":{"time":4335.44,"contact":3.0,"frameDuration":0.04,"marker":[0.56085,0.77366]}},{"play":153,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W4","name":"Philipp W.","team":"White","number":"4"},"id":"153","related":null,"position":{"x":2.58,"z":5.01},"end":null,"confidence":{},"source":{"time":4356.2,"contact":3.0,"frameDuration":0.04,"marker":[0.40842,0.89728]}},{"play":155,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W2","name":"Matteo","team":"White","number":"2"},"id":"155","related":null,"position":{"x":7.97,"z":2.77},"end":null,"confidence":{},"source":{"time":4406.72,"contact":3.0,"frameDuration":0.04,"marker":[0.52288,0.72384]}},{"play":156,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B1","name":"Emil","team":"Blue","number":"1"},"id":"156","related":null,"position":{"x":-7.63,"z":5.56},"end":null,"confidence":{},"source":{"time":4410.96,"contact":3.0,"frameDuration":0.04,"marker":[0.33758,0.77453]}},{"play":157,"outcome":"missed","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"W4","name":"Philipp W.","team":"White","number":"4"},"id":"157","related":null,"position":null,"end":null,"confidence":{"player":"Likely","outcome":"Likely"},"source":{"time":4472.04,"contact":3.0,"frameDuration":0.04,"marker":null}},{"play":158,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B6","name":"Roland N.","team":"Blue","number":"6"},"id":"158","related":null,"position":{"x":-5.67,"z":0.59},"end":null,"confidence":{"player":"Likely"},"source":{"time":4492.16,"contact":3.0,"frameDuration":0.04,"marker":[0.6943,0.67157]}},{"play":159,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B5","name":"Engin K.","team":"Blue","number":"5"},"id":"159","related":null,"position":{"x":-7.14,"z":5.21},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":4510.2,"contact":3.0,"frameDuration":0.04,"marker":[0.38856,0.77366]}},{"play":160,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":34,"shooter":{"id":"B5","name":"Engin K.","team":"Blue","number":"5"},"id":"160","related":null,"position":{"x":-7.62,"z":2.4},"end":{"x":-11.08,"z":-1.2},"confidence":{},"source":{"time":4515.76,"contact":3.0,"frameDuration":0.04,"marker":[0.53299,0.71665]}},{"play":161,"outcome":"missed","kind":"shot","part":"Volley","disputed":false,"woodwork":false,"shooter":{"id":"W4","name":"Philipp W.","team":"White","number":"4"},"id":"161","related":null,"position":{"x":6.74,"z":-4.29},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":4544.48,"contact":3.0,"frameDuration":0.04,"marker":[0.30564,0.38926]}},{"play":162,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B6","name":"Roland N.","team":"Blue","number":"6"},"id":"162","related":null,"position":{"x":-6.89,"z":1.29},"end":null,"confidence":{},"source":{"time":4584.96,"contact":3.0,"frameDuration":0.04,"marker":[0.60893,0.69441]}},{"play":164,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B6","name":"Roland N.","team":"Blue","number":"6"},"id":"164","related":null,"position":{"x":-8.03,"z":3.1},"end":null,"confidence":{},"source":{"time":4630.4,"contact":3.0,"frameDuration":0.04,"marker":[0.4762,0.72727]}},{"play":165,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B6","name":"Roland N.","team":"Blue","number":"6"},"id":"165","related":null,"position":{"x":-8.96,"z":5.44},"end":null,"confidence":{},"source":{"time":4635.64,"contact":3.0,"frameDuration":0.04,"marker":[0.32738,0.76119]}},{"play":167,"outcome":"missed","kind":"shot","part":"Volley","disputed":false,"woodwork":false,"shooter":{"id":"B2","name":"Christoph E.","team":"Blue","number":"2"},"id":"167","related":null,"position":{"x":-4.42,"z":4.2},"end":null,"confidence":{},"source":{"time":4662.08,"contact":3.0,"frameDuration":0.04,"marker":[0.58066,0.72054]}},{"play":168,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W4","name":"Philipp W.","team":"White","number":"4"},"id":"168","related":null,"position":{"x":5.25,"z":5.36},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":4673.68,"contact":3.0,"frameDuration":0.04,"marker":[0.55405,0.79725]}},{"play":170,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W5","name":"Christian S.","team":"White","number":"5"},"id":"170","related":null,"position":{"x":5.13,"z":-0.91},"end":null,"confidence":{},"source":{"time":4693.6,"contact":3.0,"frameDuration":0.04,"marker":[0.26719,0.59085]}},{"play":171,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B2","name":"Christoph E.","team":"Blue","number":"2"},"id":"171","related":null,"position":{"x":-9.4,"z":-2.69},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":4704.48,"contact":3.0,"frameDuration":0.04,"marker":[0.63158,0.54704]}},{"play":173,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":35,"shooter":{"id":"B1","name":"Emil","team":"Blue","number":"1"},"id":"173","related":null,"position":{"x":-6.52,"z":5.25},"end":{"x":-11.09,"z":-0.96},"confidence":{},"source":{"time":4713.28,"contact":3.0,"frameDuration":0.04,"marker":[0.40051,0.78105]}},{"play":174,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"174","related":null,"position":{"x":-5.83,"z":1.74},"end":null,"confidence":{},"source":{"time":4745.2,"contact":3.0,"frameDuration":0.04,"marker":[0.11339,0.53371]}},{"play":175,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":36,"shooter":{"id":"B2","name":"Christoph E.","team":"Blue","number":"2"},"id":"175","related":null,"position":{"x":-8.04,"z":-4.61},"end":{"x":-11.08,"z":-0.82},"confidence":{},"source":{"time":4765.96,"contact":3.0,"frameDuration":0.04,"marker":[0.6939,0.50949]}},{"play":177,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B2","name":"Christoph E.","team":"Blue","number":"2"},"id":"177","related":null,"position":{"x":-3.84,"z":4.56},"end":null,"confidence":{},"source":{"time":4804.84,"contact":3.0,"frameDuration":0.04,"marker":[0.56706,0.79493]}},{"play":178,"outcome":"missed","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"B4","name":"Djordjo P.","team":"Blue","number":"4"},"id":"178","related":null,"position":{"x":-10.61,"z":-5.17},"end":null,"confidence":{},"source":{"time":4809.72,"contact":3.0,"frameDuration":0.04,"marker":[0.6345,0.47095]}},{"play":179,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":37,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"179","related":null,"position":{"x":7.35,"z":3.72},"end":{"x":11.06,"z":-0.93},"confidence":{},"source":{"time":4823.0,"contact":3.0,"frameDuration":0.04,"marker":[0.54184,0.74714]}},{"play":180,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":38,"shooter":{"id":"B4","name":"Djordjo P.","team":"Blue","number":"4"},"id":"180","related":null,"position":{"x":-7.0,"z":3.65},"end":{"x":-11.08,"z":-0.42},"confidence":{},"source":{"time":4855.68,"contact":3.0,"frameDuration":0.04,"marker":[0.48337,0.74506]}},{"play":181,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":39,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"181","related":null,"position":{"x":7.47,"z":-1.93},"end":{"x":11.09,"z":-0.55},"confidence":{},"source":{"time":4885.84,"contact":3.0,"frameDuration":0.04,"marker":[0.3381,0.56589]}},{"play":183,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B6","name":"Roland N.","team":"Blue","number":"6"},"id":"183","related":null,"position":{"x":-7.68,"z":-1.67},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":4938.6,"contact":3.0,"frameDuration":0.04,"marker":[0.66371,0.56932]}},{"play":184,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W6","name":"Karl K.","team":"White","number":"6"},"id":"184","related":null,"position":{"x":-3.27,"z":0.79},"end":null,"confidence":{},"source":{"time":4956.0,"contact":3.0,"frameDuration":0.04,"marker":[0.13249,0.5]}},{"play":185,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":40,"shooter":{"id":"B6","name":"Roland N.","team":"Blue","number":"6"},"id":"185","related":null,"position":{"x":-1.49,"z":3.25},"end":{"x":-11.08,"z":-0.06},"confidence":{},"source":{"time":4959.12,"contact":3.0,"frameDuration":0.04,"marker":[0.78246,0.77539]}},{"play":186,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":41,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"186","related":null,"position":{"x":-2.77,"z":0.47},"end":{"x":11.12,"z":-0.77},"confidence":{},"source":{"time":4986.88,"contact":3.0,"frameDuration":0.04,"marker":[0.13766,0.48502]}},{"play":187,"outcome":"missed","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"B3","name":"Artem M.","team":"Blue","number":"3"},"id":"187","related":null,"position":{"x":-9.15,"z":-2.34},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":5012.12,"contact":3.0,"frameDuration":0.04,"marker":[0.63189,0.55514]}},{"play":188,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":42,"shooter":{"id":"B3","name":"Artem M.","team":"Blue","number":"3"},"id":"188","related":null,"position":{"x":-8.78,"z":4.88},"end":{"x":-11.08,"z":-0.3},"confidence":{},"source":{"time":5023.24,"contact":3.0,"frameDuration":0.04,"marker":[0.38941,0.75447]}},{"play":189,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":43,"shooter":{"id":"W6","name":"Karl K.","team":"White","number":"6"},"id":"189","related":null,"position":{"x":-0.01,"z":2.15},"end":{"x":11.06,"z":1.14},"confidence":{},"source":{"time":5049.64,"contact":3.0,"frameDuration":0.04,"marker":[0.17115,0.67608]}},{"play":190,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"190","related":null,"position":{"x":5.7,"z":6.04},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":5079.84,"contact":3.0,"frameDuration":0.04,"marker":[0.65809,0.80419]}},{"play":191,"outcome":"blocked","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"191","related":null,"position":{"x":0.97,"z":2.32},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":5098.84,"contact":3.0,"frameDuration":0.04,"marker":[0.19337,0.70741]}},{"play":194,"outcome":"missed","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"B5","name":"Engin K.","team":"Blue","number":"5"},"id":"194","related":null,"position":{"x":-8.81,"z":-5.71},"end":null,"confidence":{},"source":{"time":5112.56,"contact":3.0,"frameDuration":0.04,"marker":[0.68598,0.47515]}},{"play":195,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"195","related":null,"position":{"x":5.6,"z":5.27},"end":null,"confidence":{},"source":{"time":5117.6,"contact":3.0,"frameDuration":0.04,"marker":[0.55556,0.79116]}},{"play":196,"outcome":"missed","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"196","related":null,"position":{"x":7.67,"z":1.14},"end":null,"confidence":{},"source":{"time":5127.96,"contact":3.0,"frameDuration":0.04,"marker":[0.42938,0.68991]}},{"play":197,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"197","related":null,"position":{"x":8.35,"z":-3.14},"end":null,"confidence":{},"source":{"time":5132.96,"contact":3.0,"frameDuration":0.04,"marker":[0.34545,0.54011]}},{"play":198,"outcome":"goal","kind":"shot","part":"Volley","disputed":false,"woodwork":false,"archiveGoal":44,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"198","related":null,"position":{"x":4.54,"z":-5.25},"end":{"x":11.09,"z":1.14},"confidence":{},"source":{"time":5139.88,"contact":3.0,"frameDuration":0.04,"marker":[0.22674,0.41199]}},{"play":199,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W4","name":"Philipp W.","team":"White","number":"4"},"id":"199","related":null,"position":{"x":1.05,"z":1.12},"end":null,"confidence":{},"source":{"time":5159.8,"contact":3.0,"frameDuration":0.04,"marker":[0.19096,0.6468]}},{"play":200,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W6","name":"Karl K.","team":"White","number":"6"},"id":"200","related":null,"position":{"x":-2.04,"z":-0.69},"end":null,"confidence":{},"source":{"time":5191.36,"contact":3.0,"frameDuration":0.04,"marker":[0.14759,0.43258]}},{"play":201,"outcome":"missed","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"W2","name":"Matteo","team":"White","number":"2"},"id":"201","related":null,"position":{"x":4.04,"z":-5.04},"end":null,"confidence":{},"source":{"time":5206.68,"contact":3.0,"frameDuration":0.04,"marker":[0.21646,0.44827]}},{"play":202,"outcome":"missed","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"W5","name":"Christian S.","team":"White","number":"5"},"id":"202","related":null,"position":{"x":9.04,"z":5.41},"end":null,"confidence":{},"source":{"time":5215.04,"contact":3.0,"frameDuration":0.04,"marker":[0.64371,0.76309]}},{"play":203,"outcome":"blocked","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"B1","name":"Emil","team":"Blue","number":"1"},"id":"203","related":null,"position":{"x":2.64,"z":-1.38},"end":null,"confidence":{},"source":{"time":5225.52,"contact":3.0,"frameDuration":0.04,"marker":[0.85863,0.40824]}},{"play":205,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":45,"shooter":{"id":"W6","name":"Karl K.","team":"White","number":"6"},"id":"205","related":null,"position":{"x":-0.04,"z":-1.8},"end":{"x":11.08,"z":-0.56},"confidence":{},"source":{"time":5261.44,"contact":3.0,"frameDuration":0.04,"marker":[0.17088,0.4373]}},{"play":206,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":46,"shooter":{"id":"W4","name":"Philipp W.","team":"White","number":"4"},"id":"206","related":null,"position":{"x":6.26,"z":5.57},"end":{"x":11.06,"z":-1.05},"confidence":{},"source":{"time":5293.48,"contact":3.0,"frameDuration":0.04,"marker":[0.60976,0.78971]}},{"play":208,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B6","name":"Roland N.","team":"Blue","number":"6"},"id":"208","related":"209","position":{"x":-2.78,"z":3.63},"end":null,"confidence":{},"source":{"time":5319.72,"contact":3.0,"frameDuration":0.04,"marker":[0.67507,0.77934]}},{"play":209,"outcome":"goal","kind":"follow-up","part":"Follow-up","disputed":false,"woodwork":false,"archiveGoal":47,"shooter":{"id":"B2","name":"Christoph E.","team":"Blue","number":"2"},"id":"209","related":"208","position":{"x":-6.88,"z":-2.16},"end":{"x":-11.08,"z":0.46},"confidence":{},"source":{"time":5322.04,"contact":3.0,"frameDuration":0.04,"marker":[0.6979,0.55514]}},{"play":211,"outcome":"saved","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"shooter":{"id":"B3","name":"Artem M.","team":"Blue","number":"3"},"id":"211","related":null,"position":{"x":-3.94,"z":1.81},"end":null,"confidence":{},"source":{"time":5372.08,"contact":3.0,"frameDuration":0.04,"marker":[0.71872,0.71838]}},{"play":212,"outcome":"saved","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"W1","name":"Timon","team":"White","number":"1"},"id":"212","related":null,"position":{"x":7.17,"z":-3.72},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":5387.48,"contact":3.0,"frameDuration":0.04,"marker":[0.30509,0.5243]}},{"play":213,"outcome":"blocked","kind":"shot","part":"Shot","disputed":true,"woodwork":false,"shooter":{"id":"B1","name":"Emil","team":"Blue","number":"1"},"id":"213","related":null,"position":{"x":-1.54,"z":-0.42},"end":null,"confidence":{"outcome":"Likely"},"source":{"time":5392.68,"contact":3.0,"frameDuration":0.04,"marker":[0.81076,0.49024]}},{"play":214,"outcome":"goal","kind":"shot","part":"Shot","disputed":false,"woodwork":false,"archiveGoal":48,"shooter":{"id":"B1","name":"Emil","team":"Blue","number":"1"},"id":"214","related":null,"position":{"x":-7.94,"z":-0.84},"end":{"x":-11.09,"z":-0.69},"confidence":{},"source":{"time":5394.52,"contact":3.0,"frameDuration":0.04,"marker":[0.6385,0.59247]}},{"play":215,"outcome":"goal","kind":"shot","part":"Right foot","disputed":false,"woodwork":false,"archiveGoal":49,"shooter":{"id":"W4","name":"Philipp W.","team":"White","number":"4"},"id":"215","related":null,"position":{"x":0.11,"z":-3.06},"end":{"x":11.06,"z":1.28},"confidence":{},"source":{"time":5423.48,"contact":3.0,"frameDuration":0.04,"marker":[0.1725,0.39902]}}]}</script>
+
+<script>// Plan view of the hall using the floor dimensions and line work from replay3d/court.js.
+// All dimensions are estimates. One metre spans 100 backing pixels, with +Z towards the camera.
+(() => {
+  const canvas = document.getElementById('parquet')
+  const ctx = canvas.getContext('2d')
+  const w = canvas.width, h = canvas.height, pi = Math.PI
+  let seed = 924107
+  const random = () => (seed = seed * 16807 % 2147483647) / 2147483647
+
+  // Oak strips laid in a herringbone pattern. Paint the grain in the strip's own coordinates.
+  function strip() {
+    const tone = 66 + random()*7
+    ctx.fillStyle = `hsl(${36 + random()*4} 44% ${tone}%)`
+    ctx.fillRect(.3,.3,79.4,15.4)
+    for (let j=0; j<7; j++) {
+      ctx.fillStyle = random() < .5 ? '#59331618' : '#fff5c91c'
+      ctx.fillRect(random()*13, 1 + random()*13, 24 + random()*42, .4 + random())
+    }
+  }
+  ctx.fillStyle = '#ae956d'
+  ctx.fillRect(0,0,w,h)
+  ctx.translate(w/2,h/2)
+  ctx.save()
+  ctx.rotate(pi/4)
+  for (let a=-98; a<=98; a++) {
+    for (let b=-20; b<=20; b++) {
+      const x = 16*(a+5*b), y = 16*(-a+5*b)
+      if (Math.abs(x+y)>1240 || Math.abs(x-y)>1900) continue
+      ctx.save()
+      ctx.translate(x,y)
+      strip()
+      ctx.translate(96,0)
+      ctx.rotate(pi/2)
+      strip()
+      ctx.restore()
+    }
+  }
+  ctx.restore()
+  ctx.scale(100,100)
+  function line(color,width,...points) {
+    ctx.strokeStyle = color
+    ctx.lineWidth = width
+    ctx.beginPath()
+    for (const [x,z] of points) ctx.lineTo(x,z)
+    ctx.stroke()
+  }
+  function arc(color,width,x,r,start=0,end=2*pi) {
+    ctx.strokeStyle = color
+    ctx.lineWidth = width
+    ctx.beginPath()
+    ctx.arc(x,0,r,start,end)
+    ctx.stroke()
+  }
+  const main = '#27302fc4', secondary = '#32333087'
+  const blue = '#397eaf98', green = '#267a5880'
+  line(green,.045,[-11.25,-5.7],[11.25,-5.7],[11.25,5.7],[-11.25,5.7],[-11.25,-5.7])
+  line(blue,.059,[-9,-4.5],[9,-4.5],[9,4.5],[-9,4.5],[-9,-4.5])
+  for (const side of [-1,1]) {
+    ctx.save()
+    ctx.scale(side,1)
+    line(blue,.055,[3,-4.5],[3,4.5])
+    line(green,.045,[2,-5.7],[2,5.7])
+    line(main,.062,[11.25,-6.45],[11.25,6.45])
+    arc(main,.06,11.22,5.02,pi/2,1.5*pi)
+    arc('#bd503aab',.05,11.22,4.47,pi/2,1.5*pi)
+    arc(secondary,.038,11.22,3.83,pi/2,1.5*pi)
+    line(secondary,.038,[11.25,-1.93],[7.58,-1.93],[7.58,1.93],[11.25,1.93])
+    arc(secondary,.04,7.58,1.92,pi/2,1.5*pi)
+    ctx.setLineDash([.16,.19])
+    arc(secondary,.035,7.58,1.92,-pi/2,pi/2)
+    ctx.setLineDash([])
+    arc(secondary,.04,9.55,.98,pi/2,1.5*pi)
+    ctx.restore()
+  }
+  line(main,.072,[0,-6.95],[0,6.95])
+  arc(main,.068,0,1.8)
+  arc(main,.10,0,.05)
+
+  // A quiet border marks the walls. The striped front of the goal sits in front of the wall.
+  const light = ctx.createRadialGradient(0,-1,1,0,0,13)
+  light.addColorStop(0,'#fff6d51b')
+  light.addColorStop(.7,'#a4784104')
+  light.addColorStop(1,'#4b38213a')
+  ctx.fillStyle = light
+  ctx.fillRect(-12.3,-7.85,24.6,15.7)
+  ctx.strokeStyle = '#473a2d4d'
+  ctx.lineWidth = .16
+  ctx.strokeRect(-11.92,-7.04,23.84,14.08)
+  ctx.strokeStyle = '#172831'
+  ctx.lineWidth = .9
+  ctx.strokeRect(-12.4,-7.51,24.8,15.02)
+  for (const side of [-1,1]) {
+    ctx.save()
+    ctx.scale(side,1)
+    ctx.translate(10.94,0)
+    ctx.fillStyle = '#2c374165'
+    ctx.fillRect(0,-1.54,.9,3.08)
+    for (let i=0; i<=20; i++) line('#ffffff99',.022,[0,-1.5+i*.15],[.9,-1.5+i*.15])
+    for (let i=1; i<=6; i++) line('#ffffff99',.022,[i*.15,-1.5],[i*.15,1.5])
+    line('#303631',.066,[0,-1.54],[.9,-1.54],[.9,1.54],[0,1.54])
+    line('#382c24',.17,[0,-1.55],[0,1.55])
+    line('#fffefa',.127,[0,-1.55],[0,1.55])
+    ctx.setLineDash([.238,.238])
+    line('#c62724',.13,[0,-1.55],[0,1.55])
+    ctx.restore()
+  }
+})()
+</script>
+<script>(() => {
+'use strict'
+const $ = id => document.getElementById(id)
+const data = JSON.parse($('dataset').textContent)
+const published = data.published === true
+const examples = (data.demo?.attempts || []).map((a, i) => ({
+  id: 'example-' + (i + 1), play: a.play, shooter: {id: a.player, ...data.demo.players[a.player]},
+  position: {x: a.x, z: a.z}, end: {x: a.end[0], z: a.end[1]}, part: a.part,
+  outcome: a.outcome, woodwork: a.woodwork, kind: a.followUp ? 'follow-up' : 'shot'
+}))
+const icon = id => `<svg aria-hidden="true" class="icon"><use href="#${id}"/></svg>`
+const safe = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
+const labels = {goal: 'Goal', saved: 'Saved', blocked: 'Blocked', missed: 'Missed', info: 'Result pending'}
+const pending = (data.match || []).filter(s => s.outcome === 'info')
+const disputed = (data.match || []).filter(s => s.disputed)
+const filters = [
+  ['all', 'All shots'], ['goal', 'Goals'], ['saved', 'Saved'], ['blocked', 'Blocked'],
+  ['missed', 'Missed'], ['target', 'On target']
+]
+const chosen = (button, on) => button.setAttribute('aria-pressed', String(on))
+const woodwork = s => s.woodwork ? ' · ' + (s.woodworkType || 'Post') + (s.confidence?.woodwork === 'Likely' ? '?' : '') : ''
+const title = s => labels[s.outcome] + woodwork(s)
+const onTarget = s => s.outcome === 'goal' || s.outcome === 'saved'
+function matches(s, key) {
+  return key === 'all' || (key === 'target' ? onTarget(s) : s.outcome === key)
+}
+function clock(s, full = true) {
+  if (!s.source) return 'Example ' + s.play + (s.kind === 'follow-up' ? 'b' : '')
+  const cs = Math.round(published ? s.source.time * 100 : s.source.pts * 100 / s.source.timeBase)
+  const pad = n => String(Math.floor(n)).padStart(2, '0')
+  const hms = [pad(cs / 360000), pad(cs / 6000 % 60), pad(cs / 100 % 60)].join(':')
+  return full ? hms + '.' + pad(cs % 100) : hms
+}
+function describe(s) {
+  return [clock(s), s.shooter.name, s.shooter.team, s.shooter.id, s.kind, title(s)].join(' · ')
+}
+
+let all, team, outcome, selected, visible, checking
+const video = $('video')
+const urls = new Map()
+const clipTime = s => published ? s.source.contact : (s.source.pts - s.source.clipStartPts) / s.source.timeBase
+let useFiles = !!data.full, replayNext = true
+let stopAt = Infinity
+function previewURL(n) {
+  if (useFiles) return new URL('media/' + String(n).padStart(published ? 3 : 2,'0') + '.mp4', location.href).href
+  if (!urls.has(n)) {
+    const encoded = $('clip-' + n).textContent
+    const bytes = Uint8Array.fromBase64 ? Uint8Array.fromBase64(encoded)
+      : Uint8Array.from(atob(encoded), c => c.charCodeAt(0))
+    urls.set(n, URL.createObjectURL(new Blob([bytes], {type:'video/mp4'})))
+  }
+  return urls.get(n)
+}
+function transport() {
+  const running = !video.paused
+  $('toggle').innerHTML = icon(running ? 'pause' : 'play')
+  $('toggle').setAttribute('aria-label', running ? 'Pause' : 'Play')
+  $('overlay').innerHTML = running ? '' : icon('play')
+  $('overlay').setAttribute('aria-label', running ? 'Pause shot' : 'Play shot')
+  if (running) $('ring').hidden = true
+  else markContact()
+}
+function markContact() {
+  const marker = selected?.source?.marker
+  const ring = $('ring')
+  ring.hidden = true
+  if (!marker || !video.videoWidth || !video.paused || video.seeking) return
+  const elapsed = video.currentTime - clipTime(selected)
+  if (elapsed < -.001 || elapsed >= selected.source.frameDuration) return
+  const [u,v] = marker
+  const aspect = video.videoWidth/video.videoHeight / (16/9)
+  ring.style.left = 50 + (u-.5)*100*Math.min(1,aspect) + '%'
+  ring.style.top = 50 + (v-.5)*100*Math.min(1,1/aspect) + '%'
+  ring.hidden = false
+}
+function progress() {
+  if (!video.duration || !selected.source) return
+  const p = video.currentTime / video.duration
+  $('seek').value = p
+  $('seek').style.setProperty('--progress', 100 * p + '%')
+  $('tick').style.left = 100 * clipTime(selected) / video.duration + '%'
+  markContact()
+  if (video.currentTime >= stopAt) {
+    replayNext = true
+    video.pause()
+    stopAt = Infinity
+  }
+}
+function play() {
+  replayNext = false
+  // Source failures are handled by the media error event. A quick new selection
+  // or a browser denying autoplay can also reject this promise.
+  video.play().catch(transport)
+}
+function showClip(autoplay) {
+  const s = selected
+  const url = previewURL(data.full && !published ? s.source.pts : s.play)
+  const t = clipTime(s)
+  $('ring').hidden = true
+  $('overlay').classList.toggle('right', s.source.marker?.[0] < .32)
+  $('error').hidden = true
+  const speed = video.defaultPlaybackRate
+  if (video.src !== url) video.src = url
+  video.playbackRate = speed
+  replayNext = !autoplay
+  const context = data.pilot ? 2.65 : 1.65
+  stopAt = autoplay ? t + context : Infinity
+  // Seek inside the frame. Chromium sometimes rounds a seek at a PTS boundary down.
+  const seek = autoplay ? Math.max(0, t - context) : t + .01
+  video.onloadedmetadata = () => {
+    if (Math.abs(video.currentTime-seek) > .05) video.currentTime = seek
+    progress()
+  }
+  video.currentTime = seek
+  if (autoplay) play()
+  progress()
+}
+video.ontimeupdate = progress
+video.onseeked = video.onloadeddata = markContact
+video.onpause = video.onplay = transport
+video.onended = () => { replayNext = true }
+video.onerror = () => {
+  if (!selected.source) return
+  // Windows WebKit can play the adjacent MP4 but rejects a blob URL.
+  if (!useFiles && location.protocol === 'file:') {
+    useFiles = true
+    showClip(!replayNext)
+  } else $('error').hidden = false
+}
+$('toggle').onclick = $('overlay').onclick = () => {
+  if (!video.paused) video.pause()
+  else if (replayNext) showClip(true)
+  else play()
+}
+$('repeat').onclick = () => showClip(true)
+$('contact').onclick = () => {
+  video.pause()
+  showClip(false)
+}
+$('seek').oninput = () => {
+  replayNext = false
+  stopAt = Infinity
+  if (video.duration) video.currentTime = video.duration * Number($('seek').value)
+  progress()
+}
+$('speed').onclick = () => {
+  const speed = video.playbackRate === 1 ? 0.5 : 1
+  video.defaultPlaybackRate = video.playbackRate = speed
+  $('speed').textContent = speed + '×'
+}
+$('expandVideo').onclick = async () => {
+  try {
+    if (document.fullscreenElement) await document.exitFullscreen()
+    else if (video.requestFullscreen) await video.requestFullscreen()
+    else video.webkitEnterFullscreen()
+  } catch {
+    video.controls = true
+  }
+}
+video.onfullscreenchange = () => { video.controls = !!document.fullscreenElement }
+
+// Place the symbol separately from its true anchor when targets would collide.
+function placements(points, w, h) {
+  let size = 44
+  if (data.full) size = Math.min(44,Math.max(11,Math.floor(Math.sqrt(.23*w*h/Math.max(1,points.length)))))
+  while (Math.floor(w/size)*Math.floor(h/size) < points.length && size > 1) size--
+  $('court').style.setProperty('--touch', size + 'px')
+  $('court').classList.toggle('dense', size < 30)
+  const clamp = (x, max) => Math.min(max - size/2, Math.max(size/2, x))
+  const placed = []
+  const free = (x,y) => placed.every(q => Math.abs(q.x-x) >= size || Math.abs(q.y-y) >= size)
+  if (data.full) {
+    // Keep true positions when possible. Resolve clusters locally, including repeat strikes.
+    const offsets = [{x:0,y:0}]
+    for (let r=1; r<=8; r++) for (let i=-r; i<=r; i++) {
+      for (const sign of [-1,1]) {
+        offsets.push({x:i, y:sign*r})
+        if (Math.abs(i) < r) offsets.push({x:sign*r,y:i})
+      }
+    }
+    offsets.sort((a,b) => a.x*a.x + a.y*a.y - b.x*b.x - b.y*b.y)
+    for (const p of points) {
+      let candidate
+      for (const d of offsets) {
+        const x = clamp(p.x + d.x*(size+.1),w), y = clamp(p.y + d.y*(size+.1),h)
+        if (free(x,y)) { candidate = {x,y}; break }
+      }
+      if (!candidate) break
+      placed.push(candidate)
+    }
+    if (placed.length === points.length) return placed
+    placed.length = 0
+  }
+  for (const [i,p] of points.entries()) {
+    const other = points.find((q,j) => j > i && Math.hypot(p.x-q.x, p.y-q.y) < size*.55)
+    const x = clamp(p.x - (other ? size*.54 : 0), w)
+    const y = clamp(p.y, h)
+    const opts = [{x,y}]
+    if (!free(x,y)) {
+      for (const q of placed) {
+        for (const sign of [-1,1]) {
+          opts.push({x: clamp(q.x + sign*size, w), y}, {x, y: clamp(q.y + sign*size, h)})
+        }
+      }
+      opts.sort((a,b) => Math.hypot(a.x-p.x,a.y-p.y) - Math.hypot(b.x-p.x,b.y-p.y))
+    }
+    const best = opts.find(o => free(o.x,o.y))
+    if (!best) {
+      // Dense mobile view. Guarantee a distinct button per shot, including identical points.
+      const cols = Math.floor(w/size), rows = Math.floor(h/size)
+      const grid = Array.from({length: cols*rows}, (_,j) => ({
+        x: (j%cols + .5)*w/cols, y: (Math.floor(j/cols)+.5)*h/rows
+      }))
+      return points.map(pt => {
+        grid.sort((a,b) => Math.hypot(a.x-pt.x,a.y-pt.y) - Math.hypot(b.x-pt.x,b.y-pt.y))
+        return grid.shift() || pt
+      })
+    }
+    placed.push(best)
+  }
+  return placed
+}
+
+function draw() {
+  const {width:w, height:h} = $('court').getBoundingClientRect()
+  if (!w) return
+  const project = p => ({x: (p.x/24.6 + .5)*w, y: (p.z/15.7 + .5)*h})
+  const located = visible.filter(s => s.position)
+  const points = located.map(s => project(s.position))
+  const locations = placements(points,w,h)
+  const a = selected.position && project(selected.position), b = a && selected.end && project(selected.end)
+  const color = key => 'var(--' + key + ')'
+  const ink = color(selected.outcome)
+  const path = !b ? [] : [
+    `<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="#0a222b" stroke-opacity=".85" stroke-width="4.3" stroke-dasharray="5 5" stroke-linecap="round"/>`,
+    `<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="${ink}" stroke-width="2.2" stroke-dasharray="5 5" stroke-linecap="round"/>`,
+    `<circle cx="${b.x}" cy="${b.y}" r="4" stroke="#10252a" stroke-width="1.5" fill="${ink}"/>`
+  ]
+  for (const id of ['shots','unplaced']) {
+    for (const btn of $(id).children) chosen(btn, btn.dataset.id === selected.id)
+  }
+  if (data.full) {
+    // Keep the selected time in the scrolling list without moving the page or the video.
+    const list = $('shots')
+    const row = list.querySelector('[aria-pressed=true]')
+    if (row) {
+      const box = list.getBoundingClientRect(), item = row.getBoundingClientRect()
+      if (item.top < box.top || item.bottom > box.bottom) {
+        list.scrollTop += (item.top + item.bottom - box.top - box.bottom) / 2
+      }
+    }
+  }
+  for (const [i, s] of located.entries()) {
+    const btn = $('marks').children[i]
+    const p = points[i], q = locations[i]
+    btn.style.left = q.x + 'px'
+    btn.style.top = q.y + 'px'
+    chosen(btn, s === selected)
+    if (Math.hypot(q.x-p.x,q.y-p.y) > 3) {
+      if (s !== selected && points.length > 40) {
+        path.push(`<line x1="${q.x}" y1="${q.y}" x2="${p.x}" y2="${p.y}" stroke="#0a222b" stroke-opacity=".55" stroke-width="1.25"/><circle cx="${p.x}" cy="${p.y}" r="2" fill="${color(s.outcome)}" stroke="#153731"/>`)
+        continue
+      }
+      path.push(`<line x1="${q.x}" y1="${q.y}" x2="${p.x}" y2="${p.y}" stroke="#11272b" stroke-width="3.5"/>`)
+      path.push(`<line x1="${q.x}" y1="${q.y}" x2="${p.x}" y2="${p.y}" stroke="${color(s.outcome)}" stroke-width="1.7"/>`,
+        `<circle cx="${p.x}" cy="${p.y}" r="3" fill="${color(s.outcome)}" stroke="#153731"/>`)
+    }
+  }
+  $('traces').innerHTML = path.join('')
+}
+
+// Fictional attempts have diagrams only. The video element is kept out of this view.
+function illustrate(s) {
+  const side = s.shooter.team === 'White' ? 1 : -1
+  const hall = $('arena').classList.contains('hall')
+  // Frame the attacking end, keeping the shooter, posts and arrival in view.
+  const span = Math.max(10, 13.7 - side*s.position.x, (Math.abs(s.position.z) + 3.3)*16/9)
+  const left = side > 0 ? 11.95-span : -11.95
+  const top = s.position.z/2 - span*9/32
+  const scale = 480/span
+  const x = v => (v-left)*scale, y = v => (v-top)*scale
+  const start = x(s.position.x), z = y(s.position.z)
+  const finish = x(s.end.x), bottom = y(s.end.z)
+  const stopped = ['blocked','saved'].includes(s.outcome)
+  const contact = s.shooter.team === 'White' ? '#fff' : '#68aaff'
+  const opponent = s.shooter.team === 'White' ? '#68aaff' : '#fff'
+  $('scheme').innerHTML = `<canvas width="960" height="540"></canvas>
+    <svg viewBox="0 0 480 270" class="scene" role="img" aria-label="Fictional shot diagram">
+      <g transform="translate(${x(0)} ${y(0)}) scale(${scale})" color="#89b1a6" visibility="${hall?'hidden':'visible'}">
+        <path d="M-10.94 -7H10.94V7H-10.94ZM0 -7V7" stroke="currentColor" fill="none" stroke-width=".052"/>
+        <circle r="1.8" stroke="currentColor" fill="none" stroke-width=".052"/>
+        <use href="#box" transform="scale(${-side} 1)"/>
+      </g>
+      <g stroke-width="2" stroke="#0c202a">
+        <line x1="${start}" y1="${z}" x2="${finish}" y2="${bottom}" stroke-width="5"/>
+        <line x1="${start}" y1="${z}" x2="${finish}" y2="${bottom}" stroke="var(--${s.outcome})" stroke-width="2.5" stroke-dasharray="6 4"/>
+        <circle cx="${start-side*16}" cy="${z}" r="12" fill="${contact}"/>
+        ${stopped ? `<circle cx="${finish+side*16}" cy="${bottom}" r="12" fill="${opponent}"/>` : ''}
+        <circle cx="${finish}" cy="${bottom}" r="10" fill="var(--${s.outcome})"/>
+        <circle cx="${start}" cy="${z}" r="5" fill="#fff" id="ball"/>
+      </g>
+    </svg>`
+  if (hall) {
+    $('scheme').querySelector('canvas').getContext('2d').drawImage($('parquet'),
+      (12.3+left)*100, (7.85+top)*100, span*100, span*100*9/16, 0,0,960,540)
+  }
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    $('ball').animate([{transform:'translate(0,0)'},{transform:`translate(${finish-start}px,${bottom-z}px)`}],
+      {duration:1050, easing:'ease-out', fill:'forwards'})
+  }
+}
+
+const shotHash = s => s.archiveGoal ? '#goal-' + s.archiveGoal : '#shot-' + s.play
+const local = location.protocol === 'file:'
+let lastGoal
+function updateLinks(s) {
+  const player = $('player').value
+  const query = new URLSearchParams()
+  if (player !== 'all') query.set('player', player)
+  if (team !== 'all') query.set('team', team)
+  if (s.archiveGoal) lastGoal = s
+  const goal = new URL(local ? '../index.html' : '../', location.href)
+  goal.search = query
+  if (lastGoal && (player === 'all' || player === lastGoal.shooter.id)
+    && (team === 'all' || team === lastGoal.shooter.team)) goal.hash = shotHash(lastGoal)
+  $('openGoals').href = goal.href
+  if (outcome !== 'all') query.set('outcome', outcome)
+  const map = new URL(local ? 'index.html' : './', location.href)
+  map.search = query
+  map.hash = shotHash(s)
+  $('openShots').href = map.href
+  if (!local && map.href !== location.href) history.replaceState(null, '', map.href)
+  $('link').hidden = true
+  $('notice').textContent = ''
+}
+async function shareShot() {
+  const url = $('openShots').href
+  if (navigator.share) {
+    try { await navigator.share({title: document.title, url}); return }
+    catch (error) { if (error.name === 'AbortError') return }
+  }
+  try {
+    await navigator.clipboard.writeText(url)
+    $('notice').textContent = 'Link copied'
+  } catch {
+    $('notice').textContent = 'Copy this link'
+    $('link').value = url
+    $('link').hidden = false
+    $('link').select()
+  }
+}
+function fromLink() {
+  // Resolve the target before setting the video source. A direct link loads only one clip.
+  const params = new URLSearchParams(location.search)
+  const start = all.find(s => shotHash(s) === location.hash || '#shot-' + s.play === location.hash)
+  const player = all.find(s => s.shooter.id === params.get('player'))?.shooter
+  const bib = player && (!start || start.shooter.id === player.id) ? player.id : 'all'
+  const side = params.get('team')
+  const teamName = ['White','Blue'].includes(side) && (!start || start.shooter.team === side)
+    && (bib === 'all' || player.team === side) ? side : 'all'
+  const key = params.get('outcome')
+  const result = filters.some(([id]) => id === key) && (!start || matches(start, key)) ? key : 'all'
+  setTeam(teamName, start, bib, result)
+}
+
+function inspect(s, autoplay = false) {
+  selected = s
+  video.pause()
+  const real = !!s.source
+  const p = s.shooter
+  const idx = visible.indexOf(s)
+  const pair = data.pilot ? data.match.find(o => o.id === s.related)
+    : all.find(o => o.play === s.play && o !== s)
+  const further = data.full && data.match.find(o => o.related === s.id && o.kind === 'follow-up' && o !== pair)
+  $('playTitle').textContent = published && s.archiveGoal ? 'Goal ' + s.archiveGoal : data.pilot ? 'Event ' + s.play
+    : (real ? 'Play ' : 'Example ') + s.play + (pair ? s.kind === 'follow-up' ? ' · Follow-up' : ' · First shot' : '')
+  $('index').textContent = `${idx+1} / ${visible.length}`
+  $('prev').disabled = $('next').disabled = visible.length < 2
+  $('scheme').hidden = real
+  video.hidden = $('overlay').hidden = $('transport').hidden = $('contact').hidden = !real
+  if (!published) $('evidence').hidden = !real
+  $('related').hidden = !pair
+  $('actions').hidden = !real && !pair
+  function navigate(to) {
+    if (!all.includes(to)) openMode('match')
+    if (published && team !== 'all' && team !== to.shooter.team) {
+      setTeam('all', to, 'all')
+    } else if (!visible.includes(to)) {
+      if ($('player').value !== to.shooter.id) $('player').value = 'all'
+      if (!matches(to,outcome)) outcome = 'all'
+      filter(to)
+    }
+    inspect(to, true)
+  }
+  $('further')?.remove()
+  if (pair) {
+    $('related').textContent = pair.play > s.play ? 'See follow-up →'
+      : pair.kind === 'follow-up' ? '← Previous shot' : '← First shot'
+    if (!data.full && pair.kind === 'follow-up') $('related').textContent = 'See follow-up →'
+    $('related').onclick = () => navigate(pair)
+  }
+  if (further) {
+    const btn = document.createElement('button')
+    btn.id = 'further'
+    btn.textContent = 'Next shot →'
+    btn.onclick = () => navigate(further)
+    $('related').after(btn)
+  }
+  const distance = s.position && Math.hypot((p.team === 'White' ? 10.94 : -10.94) - s.position.x, s.position.z)
+  const coords = s.position ? `X ${s.position.x} m · Z ${s.position.z} m` : 'Contact off camera'
+  const meaning = {
+    goal:'The shot crosses the line and counts once as a goal.',
+    saved:'The keeper stops a shot on target.',
+    blocked:'A defender stops the ball before it reaches goal.',
+    missed:s.woodwork ? 'The shot hits the post and stays out. It counts as a miss.' : 'The ball goes wide of the goal.'
+  }
+  $('summary').innerHTML = `
+    <div class="byline">
+      <span class="result ${s.outcome}">${icon(s.outcome)}${title(s)}</span>
+      <time>${real ? clock(s) : 'Illustration only'}</time>
+    </div>
+    <div class="attributes"><i class="dot ${p.team}"></i><strong>${safe(p.name)}${real ? ' #' + safe(p.number) : ''}</strong>
+      <span>${safe(s.part)}</span>${s.position ? `<span title="Approximate floor distance to the centre of the goal">≈ ${distance.toFixed(1)} m</span>` : ''}</div>
+    ${published ? `<div class="coords">${p.team}${s.position ? '' : ' · Contact off camera'}${s.confidence.player ? ' · Player ID uncertain' : ''}${s.confidence.outcome ? ' · Result uncertain' : ''}</div>`
+      : data.pilot ? `<div class="coords">${p.team} · ${coords} · ${s.confidence.player === 'Club confirmed' ? 'Club confirmed' : 'Player ID · ' + safe(s.confidence.player)}</div>` : ''}
+    ${s.disputed ? '<div class="uncertain">Disputed attempt · counted</div>' : ''}
+    ${published ? '' : `<p>${safe(real ? s.note : meaning[s.outcome])}</p>`}`
+  if (published) {
+    updateLinks(s)
+    showClip(autoplay)
+  } else if (real) {
+    const {source:r, position:pos, confidence:c} = s
+    $('facts').innerHTML = [
+      ['Source frame', `${r.recording} · ${r.frame}`], ['PTS', `${r.pts} × 1/${r.timeBase} s`],
+      ['Clip contact', `${r.modelSeconds.toFixed(2)} s · ${c.time.toLowerCase()} ${r.clipFrame}`],
+      ['Location', pos ? `${c.position} · X ${pos.x} / Z ${pos.z} m` : 'Off camera'],
+      ['Player', c.player], ['Outcome', c.outcome],
+      ...(s.disputed ? [['Attempt', s.accepted ? 'Counted by user decision' : 'Disputed · counted']] : [])
+    ].map(([k,v]) => `<dt>${k}</dt><dd>${safe(v)}</dd>`).join('')
+    showClip(autoplay)
+  } else {
+    $('error').hidden = true
+    illustrate(s)
+  }
+  draw()
+}
+function selectShot(s) {
+  inspect(s,true)
+  const rect = $('media').getBoundingClientRect()
+  if (rect.bottom > window.innerHeight || rect.top < 0) $('inspector').scrollIntoView({block:'nearest'})
+}
+function step(n) {
+  inspect(visible[(visible.indexOf(selected)+n+visible.length)%visible.length], true)
+}
+$('prev').onclick = () => step(-1)
+$('next').onclick = () => step(1)
+
+const help = $('rateHelp')
+let ratesPinned = false
+function showRates(open, pin = false) {
+  ratesPinned = open && pin
+  $('rateTip').hidden = !open
+  help.setAttribute('aria-expanded', String(open))
+}
+help.onclick = () => showRates(!ratesPinned, true)
+help.onfocus = () => { if (help.matches(':focus-visible')) showRates(true) }
+help.onblur = () => showRates(false)
+$('targetCell').onpointerenter = e => { if (e.pointerType === 'mouse' && !ratesPinned) showRates(true) }
+$('targetCell').onpointerleave = e => { if (e.pointerType === 'mouse' && !ratesPinned) showRates(false) }
+document.addEventListener('pointerdown', e => {
+  if (!$('targetCell').contains(e.target)) showRates(false)
+})
+document.addEventListener('keydown', e => { if (e.key === 'Escape') showRates(false) })
+
+function filter(preferred) {
+  const shots = all.filter(s => (team === 'all' || s.shooter.team === team)
+    && ($('player').value === 'all' || $('player').value === s.shooter.id))
+  const player = shots[0].shooter
+  if (published) {
+    const count = shots.filter(s => s.disputed).length
+    const scope = $('player').value !== 'all' ? 'Player' : team === 'all' ? 'Full match' : team
+    const note = count ? count + ' disputed ' + (count === 1 ? 'shot' : 'shots') + ' included' : 'Estimated locations'
+    $('scope').innerHTML = '<strong>' + scope + '</strong> · ' + note
+  }
+  $('player').parentElement.className = 'picker ' + ($('player').value === 'all' ? '' : player.team)
+  if (!shots.some(s => matches(s,outcome))) outcome = 'all'
+  visible = shots.filter(s => matches(s,outcome))
+  showRates(false)
+  // The outcome filter changes the points, never the denominator of either rate.
+  const counts = Object.fromEntries(filters.map(([key]) => [key, shots.filter(s => matches(s,key)).length]))
+  for (const btn of $('outcomes').querySelectorAll('[data-filter]')) {
+    const key = btn.dataset.filter
+    const n = counts[key]
+    btn.querySelector('b').textContent = n
+    const rate = btn.querySelector('.rate')
+    if (rate) rate.textContent = Math.round(n * 1000 / shots.length) / 10 + '%'
+    btn.disabled = n === 0
+    chosen(btn, key === outcome)
+  }
+  $('rateBreakdown').textContent = `${counts.goal} + ${counts.saved} = ${counts.target} on target`
+  $('rateBase').textContent = `Both percentages are based on ${shots.length} ${shots.length === 1 ? 'shot' : 'shots'} in this selection.`
+  const openCount = shots.filter(s => s.outcome === 'info').length
+  $('showing').textContent = checking ? openCount + ' pending' : outcome === 'target' ? 'Goals + saves'
+    : outcome === 'all' ? `${shots.length} ${shots.length===1 ? 'shot' : 'shots'}` + (openCount ? ' · ' + openCount + ' pending' : '')
+      : `${visible.length} of ${shots.length} ${shots.length===1 ? 'shot' : 'shots'}`
+  $('marks').replaceChildren()
+  $('shots').replaceChildren()
+  $('unplaced').replaceChildren()
+  $('unplaced').hidden = visible.every(s => s.position)
+  for (const s of visible) {
+    for (const id of [s.position ? 'marks' : 'unplaced','shots']) {
+      const btn = document.createElement('button')
+      const mark = id === 'marks'
+      btn.className = (mark ? 'mark ' : '') + s.outcome
+      btn.title = describe(s)
+      btn.setAttribute('aria-label', describe(s))
+      btn.dataset.id = s.id
+      btn.onclick = () => selectShot(s)
+      btn.innerHTML = mark ? `<span class="badge">${icon(s.outcome)}</span>`
+        : (id === 'unplaced' ? 'Off camera · ' : '') + icon(s.outcome) + (data.pilot ? clock(s,false).slice(data.full ? 0 : 3) + ' · ' + safe(s.shooter.id)
+          : s.source ? clock(s,false) : clock(s)) + woodwork(s)
+      $(id).append(btn)
+    }
+  }
+  inspect(visible.includes(preferred) ? preferred : visible[0])
+}
+function setTeam(value, start, bib = start?.shooter.id || 'all', result = 'all') {
+  team = value
+  outcome = result
+  for (const b of $('teams').children) {
+    chosen(b, team === b.dataset.team)
+    b.disabled = b.dataset.team !== 'all' && !all.some(s => s.shooter.team === b.dataset.team)
+  }
+  const players = new Map(all.map(s => [s.shooter.id,s.shooter]))
+  const menu = $('player')
+  menu.replaceChildren(new Option('All players', 'all'))
+  for (const side of ['White','Blue']) {
+    if (team !== 'all' && side !== team) continue
+    const group = document.createElement('optgroup')
+    group.label = side
+    for (const p of players.values()) {
+      if (p.team === side) group.append(new Option(p.name + ' · ' + p.team + (p.number ? ' #' + p.number : ''), p.id))
+    }
+    if (group.children.length) menu.append(group)
+  }
+  menu.value = bib
+  filter(start)
+}
+function openMode(mode) {
+  checking = mode === 'review'
+  const real = mode !== 'demo'
+  const disputes = mode === 'disputed'
+  all = checking ? pending : disputes ? disputed : real ? data.match : examples
+  $('outcomes').hidden = checking
+  document.querySelector('.sequence h2').textContent = checking ? 'Shots with a pending result'
+    : disputes ? 'Disputed attempts' : 'Shot sequence'
+  $('club').textContent = real ? 'Sport Union Döbling' : 'Fictional players'
+  $('date').textContent = real ? '21 Dec 2026 · Match D' : 'Illustrated examples'
+  $('scope').innerHTML = data.pilot
+    ? checking ? '<strong>Result pending</strong> · Included in shot totals'
+      : disputes ? '<strong>Disputed attempts</strong> · Included in shot totals'
+      : data.draft ? '<strong>Full match preview</strong> · Checking frame coverage'
+      : data.full ? '<strong>Full match</strong> · Disputed shots included'
+      : '<strong>First 10 minutes</strong> · 19:00–29:00 on video'
+    : real
+    ? `<strong>Partial sample</strong> · Only ${new Set(all.map(s=>s.play)).size} selected goal clips`
+    : '<strong>Fictional data</strong> · No match statistics or video'
+  $('positionNote').innerHTML = (real ? 'Estimated' : 'Illustrative') + '<span class="suffix"> locations</span>'
+  for (const b of $('modes').children) chosen(b, mode === b.dataset.mode)
+  $('evidence').open = false
+  setTeam('all', data.pilot ? undefined : real ? all.find(s=>s.play===20) : examples[0])
+}
+for (const [key,label] of filters) {
+  const btn = document.createElement('button')
+  btn.dataset.filter = btn.className = key
+  const showRate = key === 'target' || key === 'goal'
+  const rate = showRate ? '<small class="rate"></small><span class="sr"> of all shots</span>' : ''
+  btn.innerHTML = `<span class="statLabel">${key === 'all' || key === 'target' ? '' : icon(key)}${label}</span>
+    <span class="statValues"><b></b>${rate}</span>`
+  if (key === 'target') btn.setAttribute('aria-describedby', 'rateTip')
+  if (key === 'saved') btn.title = 'Shots saved by the keeper'
+  btn.onclick = () => {
+    outcome = outcome === key ? 'all' : key
+    filter(selected)
+  }
+  if (key === 'target') $('targetCell').prepend(btn)
+  else $('targetCell').before(btn)
+}
+if (data.pilot && !published) {
+  document.body.classList.toggle('full', !!data.full)
+  const [shots, review] = $('modes').children
+  shots.textContent = 'Shots · ' + data.match.length
+  review.dataset.mode = 'review'
+  review.textContent = 'Pending · ' + pending.length
+  review.disabled = !pending.length
+  if (data.full && disputed.length) {
+    const button = document.createElement('button')
+    button.dataset.mode = 'disputed'
+    button.textContent = 'Disputed · ' + disputed.length
+    review.before(button)
+    $('modes').setAttribute('aria-label','Shot lists')
+  }
+}
+for (const b of $('skins').children) b.onclick = () => {
+  $('arena').classList.toggle('hall', b.dataset.skin === 'hall')
+  for (const option of $('skins').children) chosen(option, option === b)
+  if (!selected.source) illustrate(selected)
+}
+for (const b of $('teams').children) b.onclick = () => setTeam(b.dataset.team)
+$('player').onchange = () => { outcome = 'all'; filter() }
+if (published) {
+  all = data.match
+  document.body.classList.add('full')
+  $('club').textContent = 'Sport Union Döbling'
+  $('date').textContent = '21 December 2026'
+  $('share').disabled = local
+  if (!local && !navigator.share) $('shareLabel').textContent = 'Copy link'
+  $('share').onclick = shareShot
+  window.addEventListener('hashchange', fromLink)
+  fromLink()
+} else {
+  for (const b of $('modes').children) b.onclick = () => openMode(b.dataset.mode)
+  $('modes').hidden = !data.match
+  openMode(data.match ? 'match' : 'demo')
+}
+new ResizeObserver(draw).observe($('court'))
+})()
+</script>
+</body>
+</html>
