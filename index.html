@@ -61,6 +61,14 @@ input{width:100%;font-size:14px;font-weight:450}
  a,button{font-size:14px;padding:11px 12px}
 }
 @media(max-width:360px){a,button{padding:10px;gap:5px}}
+
+.actions{display:flex;align-items:center}
+.openMap{position:relative;background:#203d43;box-shadow:inset 0 0 0 1px #78ceaf85;color:var(--mint)}
+.openMap::after{content:none}
+.openMap:hover{background:#2b524e}
+
+@media(max-width:730px){.actions{width:100%;gap:7px}.actions a{flex:auto;padding-inline:9px}.actions button{font-size:0;gap:0;width:44px;padding-inline:8px}}
+@media(max-width:370px){.actions a{font-size:13px;gap:5px;padding-inline:6px}.actions a svg{width:14px}.actions{gap:5px}}
 </style>
 </head>
 <body>
@@ -79,7 +87,8 @@ input{width:100%;font-size:14px;font-weight:450}
         <a href="2026-12-21/index.html" aria-label="Play 49 goals from 21 December 2026">
           <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 1v14l12-7z"/></svg>Play 49 goals
         </a>
-        <button hidden aria-live="polite">
+        <a class="openMap" href="2026-12-21/shots/"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><circle cx="11" cy="11" r="2"/><path d="M11 1v5m0 10v5M1 11h5m10 0h5"/></svg>Shot map</a>
+        <button hidden aria-label="Share" aria-live="polite">
           <svg width="17" height="18" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12V1m-4 4 4-4 4 4M4 8H1v10h16V8h-3"/></svg>Share
         </button>
       </div>
