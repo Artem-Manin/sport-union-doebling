@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>Plus/Minus · 21 December 2026 · Sport Union Döbling</title>
+<link rel="canonical" href="https://artem-manin.github.io/sport-union-doebling/2026-12-21/plus-minus/">
+<meta property="og:url" content="https://artem-manin.github.io/sport-union-doebling/2026-12-21/plus-minus/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sport Union Döbling">
+<meta property="og:title" content="Sport Union Döbling · Plus/Minus">
+<meta property="og:description" content="White 21–28 Blue · 21 December 2026. Compare players and see who was on court for each of the 49 goals.">
+<meta property="og:image" content="https://artem-manin.github.io/sport-union-doebling/2026-12-21/match-20261221.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>.tabs{display:inline-flex;align-items:center;gap:3px;padding:4px;background:#0e1e29;border:1px solid #2b424f;border-radius:13px;margin:0 0 16px}
+.tabs a{display:flex;align-items:center;justify-content:center;gap:8px;color:#c5d6e0;min-height:42px;padding:8px 18px;font:650 15px/1.3 system-ui,sans-serif;text-decoration:none;border-radius:9px}
+.tabs span{font-size:14px;font-weight:550;opacity:.8}
+.tabs a:hover{background:#253d4c}
+.tabs a[aria-current]{background:#a7f5d2;color:#09271d}
+.tabs a:focus-visible{outline:2px solid #8accff;outline-offset:2px}
+@media(max-width:600px){.tabs{display:flex;margin-bottom:12px}.tabs a{flex:1;padding:8px 3px;font-size:14px;gap:6px;white-space:nowrap}.tabs a:last-child{flex:1.28}}
+
+@media(max-width:600px){
+  .tabs{display:grid;grid-template-columns:1fr 1.15fr 1.08fr;width:100%;gap:2px}
+  .tabs a{font-size:14px;padding:8px 2px;gap:4px;white-space:nowrap}
+  .tabs span{font-size:12px}
+  .tabs svg{display:none}
+}
+@media(max-width:374px){.tabs span{display:none}.tabs a{font-size:13px}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{
+  color-scheme:dark;--bg:#0b151d;--panel:#152631;--edge:#2b424f;--muted:#b6c8d2;
+  --mint:#a7f5d2;--blue:#8accff;--loss:#ffa59a;--win:#82efbe;--orange:#ffc079;
+  --space:20px;--control:#253d4c;--focus:#3c6579
+}
+body{margin:auto;max-width:1536px;padding:22px 2.7vw 34px;background:var(--bg);color:#f5f8fc;font:15px/1.4 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+a{color:inherit;text-decoration:none}
+button,select,input{font:inherit;color:inherit;cursor:pointer}
+button,select,#watch{min-height:42px;border:0;border-radius:9px;padding:9px 13px;background:var(--control);font-size:14px;font-weight:650}
+button:hover:enabled,select:hover{background:#365668}
+button:disabled{opacity:.42;cursor:default}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+h1,h2,h3,p{margin:0}h1,h2{letter-spacing:-.03em;line-height:1.18}
+h1{font-size:clamp(17px,4.7vw,23px)}
+h2{font-size:clamp(19px,4.5vw,25px)}
+h3{font-size:16px;letter-spacing:-.01em}
+small,#date,.note,.intro,.boardFoot,.key{font-size:13px;color:var(--muted)}
+#date{margin-top:3px}strong{color:#f5f8fc}
+.back{display:inline-block;font-size:14px;font-weight:600;margin-bottom:15px;color:var(--mint)}
+.back:hover,.textLink:hover{text-decoration:underline}
+.club,.score,header,.spread,.boardFoot,.chartHead,.eventBar,.steps,.watch,.key,.key span,.info,.textLink,#watch,#calc,.values,.values span,#readout,.tools label span{display:flex;align-items:center;gap:8px}
+.club{gap:14px}#pitch,.textLink,.info,#calc{color:var(--mint)}
+header,.spread,.boardFoot,.chartHead,.eventBar{justify-content:space-between}
+header{margin-bottom:15px}
+.score{white-space:nowrap;gap:11px;font-weight:650}
+.score b{font-size:23px;letter-spacing:-.03em}
+.blue{color:var(--blue)}
+.board,#progress,#event{background:var(--panel);border:1px solid #263d4a;border-radius:16px}
+.boardTop{padding:14px var(--space) 0}
+.info,.textLink,#calc{padding:0;background:transparent;white-space:nowrap;font-size:13px;font-weight:650}
+.info:hover:enabled,.textLink:hover:enabled,#calc:hover:enabled{background:none;text-decoration:underline}
+.i{display:inline-grid;place-items:center;width:16px;height:16px;border:1.5px solid currentColor;border-radius:50%;font-size:12px;line-height:1;font-weight:700}
+.intro{margin:1px 0 12px;font-size:14px}
+.key{gap:6px 19px;flex-wrap:wrap;margin:15px 0 13px}
+.key span{gap:6px}
+.key i,.mark i{display:grid;place-items:center;font-style:normal;border-radius:4px;font-weight:700;font-size:15px;line-height:1}
+.key i{width:20px;height:22px}
+.key .scrollCue,#modes{display:none}
+.pos{background:#1b5047;color:var(--win)}.neg{background:#58373c;color:var(--loss)}
+.box{box-shadow:inset 0 0 0 1.65px currentColor}
+.out{background:#1c313e;color:#839daa}
+.matrix{overflow-x:auto;scrollbar-color:#4e6d80 var(--panel);padding:0 12px 2px}
+table{width:100%;border-spacing:0;table-layout:fixed;font-size:14px}
+.playerCol{width:140px}.statCol{width:48px}.goalsCol{width:70px}.vsCol{width:76px}
+th,td{font-variant-numeric:tabular-nums;text-align:center;padding:0}
+th{font-weight:600}
+.side th{background:#213745;color:var(--muted);height:30px;font-size:12px}
+.side th:first-child{border-radius:7px 0 0 7px;text-align:left;padding-left:9px;font-size:14px}
+.side th:last-child{border-radius:0 7px 7px 0}
+.side th:nth-last-child(2){color:white}
+.side th:last-child button{color:var(--mint)}
+.side .badge{font-size:13px;color:white;font-weight:700}
+.side.blueSide th{background:#1a3a53}
+.side.blueSide .badge{color:#a7d6ff}
+.side .colnum{font-size:clamp(10px,.84vw,12px);font-weight:550}
+.side .colnum button,.name,.mark,.side .formula{min-height:0;border-radius:0;padding:0;background:none;width:100%;height:100%;color:inherit;font:inherit}
+.side .formula{font-size:12px;font-weight:650;text-decoration:underline dotted;text-underline-offset:3px}
+.side .colnum button{height:30px}
+tbody+tbody .side th{border-top:8px solid var(--panel)}
+tr[data-player]{height:32px}
+.name{display:flex;align-items:center;gap:7px;text-align:left;padding:0 6px;white-space:nowrap;min-height:32px;font-size:14px;font-weight:600}
+.name b{width:21px;text-align:center;color:#aac0cd;font-size:12px}
+.name[aria-pressed=true],.name[aria-pressed=true] b{color:var(--mint)}
+tr.chosen{background:#203d40}
+tr.chosen th{box-shadow:inset 3px 0 var(--mint)}
+.mark{height:32px;display:grid;padding:3px 1px}
+.mark i{width:100%;height:100%}
+.mark:hover:enabled,.name:hover:enabled{background:#365366}
+.mark:hover i,.mark:focus-visible i{filter:brightness(1.45)}
+table button:focus-visible{outline-offset:-2px}
+.colnum.active button{color:#0b2520;background:var(--mint);border-radius:4px}
+.mark.active{background:#456570}
+tr.chosen .active{background:var(--mint)}
+.gf{font-size:13px;color:#d4e1e9}
+.total,.relative{font-weight:750;font-size:15px}
+.detail{font:inherit;background:transparent;padding:0;width:100%;min-height:32px}
+.detail:hover:enabled{background:#365668;text-decoration:underline}
+.gain{color:var(--win)}.loss{color:var(--loss)}.level{color:#c6d6de}
+.boardFoot{padding:4px var(--space) 6px;line-height:1.3}
+.boardFoot .textLink{min-height:32px}
+#event{margin:12px 0 18px;scroll-margin-top:12px}
+.eventBar{padding:14px var(--space);gap:12px 24px}
+.steps{gap:5px}.steps button,.close{width:39px;font-size:25px;padding:0;line-height:1}
+.focusGoal{text-align:center;width:82px}
+.focusGoal small,.goalInfo small{display:block}
+.goalInfo{flex:1;min-width:0}.goalInfo>span{font-weight:650}
+.watch{flex:none}
+#watch{background:var(--mint);color:#09271d;justify-content:center}
+#watch:hover{background:#d0ffea}
+#lineups{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;border-top:1px solid var(--edge);padding:16px var(--space)}
+#lineups h3{margin-bottom:4px}
+#lineups small{grid-column:1/-1}
+#lineups p{margin:4px 0;font-size:14px}#lineups p span{color:var(--muted);display:inline-block;width:49px;font-size:13px}
+#progress{padding:14px var(--space) var(--space);scroll-margin-top:10px}
+#heading{scroll-margin-top:16px}
+.tools{display:grid;grid-template-columns:1fr 1fr auto;gap:14px;align-items:end;margin:13px 0 17px}
+.tools label{display:grid;color:var(--muted);font-size:13px;gap:6px;min-width:0}
+select{width:100%;min-width:0;color:white}
+.seg,#modes{gap:3px;background:#0e1e29;border-radius:10px;padding:3px}
+.seg{display:flex}
+.seg button,#modes button{min-height:36px;font-size:13px;padding:7px 14px;background:none;color:var(--muted)}
+.seg button[aria-pressed=true],#modes button[aria-pressed=true]{background:#305061;color:white}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--mint);flex:none}
+.dot.alt{background:var(--orange);border-radius:2px}
+#readout{flex-wrap:wrap;gap:6px 18px;color:var(--muted);font-size:14px;border-bottom:1px solid var(--edge);padding:0 0 14px}
+#readout span{display:flex;align-items:center;gap:6px}
+.chartHead{min-height:40px;margin-top:8px;flex-wrap:wrap}
+.chartHead h3{display:flex;align-items:center;gap:5px}
+.values{font-size:14px;gap:6px 22px;flex-wrap:wrap}
+.values span{gap:6px}.values b{font-size:17px}
+#calc{min-height:30px;width:28px;justify-content:center}
+#plots svg{display:block;width:100%;overflow:visible;touch-action:pan-y;cursor:crosshair}
+#plots text{fill:var(--muted);font-size:12px}
+.scrub{margin:4px 19px 14px 36px}
+.scrub input{width:100%;margin:0;accent-color:var(--mint);height:28px}
+#goalLabel{font-weight:650;font-size:14px}
+.note{margin-top:13px}
+dialog{max-width:min(445px,94vw);padding:24px;border:1px solid #496572;border-radius:18px;background:var(--panel);color:inherit}
+dialog::backdrop{background:#030b11bb}
+dialog .close{float:right;margin:-6px -6px 0 10px}
+dialog p{margin:16px 0}
+#worked{background:var(--bg);border-radius:12px;padding:15px;margin-bottom:14px}
+#worked h3{font-size:15px;color:var(--mint)}
+#worked p{font-size:14px;margin:9px 0 0}
+#worked b{font-size:16px}
+@media(max-width:1250px){
+  #modes{display:inline-flex;margin:0 0 12px}
+  body[data-mode=totals] :is(.key,.goalCol,.colnum,.goalCell){display:none}
+  body[data-mode=totals] :is(.playerCol,.statCol,.goalsCol,.vsCol){width:auto}
+  body[data-mode=totals] .playerCol{width:23%}
+  body[data-mode=timeline] table{width:calc(100% + 1px);min-width:1330px}
+  body[data-mode=timeline] :is(.statCol,.goalsCol,.vsCol,.num){display:none}
+  body[data-mode=timeline] tr>th:first-child{position:sticky;left:0;z-index:1;background:var(--panel);border-right:1px solid #395263}
+  body[data-mode=timeline] .side th:first-child{background:#213745}
+  body[data-mode=timeline] .chosen th:first-child{background:#203d40}
+  .key{margin-top:2px}.key .scrollCue{display:flex;color:var(--mint)}
+  tr[data-player],.name,.mark{height:38px}
+  .mark{padding:4px 2px}
+  .matrix{padding-inline:0}.boardTop{padding-top:10px}
+  .name{padding-left:12px}
+  .side th:first-child{padding-left:16px;border-radius:0}
+  .side th:last-child{border-radius:0}
+}
+@media(max-width:940px){
+  .eventBar{display:grid;grid-template-columns:1fr auto;gap:12px}
+  .eventBar .score{justify-content:flex-end}
+  #lineups p span{display:block}
+}
+@media(max-width:660px){
+  :root{--space:13px}
+  body{padding:13px 10px 24px}
+  #pitch{display:none}.club{gap:0}
+  header{margin-bottom:12px}
+  .back{margin-bottom:11px}
+  .score{font-size:12px;gap:5px}.score b{font-size:18px}
+  .intro{font-size:13px;margin:0 0 11px}
+  .info,.textLink{font-size:12px;gap:5px}
+  .boardTop{padding-top:6px}
+  #modes{display:flex}#modes button{flex:1;padding-inline:5px}
+  .key{font-size:12px;gap:7px 12px}
+  .key span{gap:4px}.key i{width:16px;height:19px}
+  tr[data-player],.name,.mark{height:41px}
+  .name{gap:3px;padding:0 2px 0 6px;font-size:13px}
+  .name b{width:16px}
+  body[data-mode=totals] .playerCol,.playerCol{width:120px}
+  table,.gf{font-size:12px}
+  .total,.relative{font-size:14px}
+  .side th,.side .formula{font-size:11px}
+  .side th:first-child{padding-left:11px}
+  .side th{height:32px}
+  .mark i{font-size:16px}
+  .boardFoot{font-size:12px}
+  .tools{grid-template-columns:1fr 1fr;gap:12px 8px}
+  .seg{grid-column:1/-1}.seg button{flex:1}
+  select{padding:8px;font-size:14px}
+  .eventBar{gap:11px 6px;padding-block:12px}
+  .steps button{width:32px}.focusGoal{width:74px;font-size:14px}
+  .watch{gap:6px;grid-column:1/-1}.watch>*{flex:1}
+  .goalInfo{grid-column:1/-1;font-size:14px}
+  #lineups{gap:10px}
+  #lineups p{font-size:13px}
+  .chartHead{gap:4px 12px}
+  .values{gap:8px;font-size:12px}.values span{gap:4px}.values b{font-size:15px}
+  .scrub{margin:0}.scrub small{font-size:12px}
+  #readout{font-size:13px;gap:6px 12px}
+  .note{font-size:12px}
+}
+@media(max-width:455px){
+  body[data-mode=totals] .playerCol{width:116px}
+  body[data-mode=totals] .vsCol{width:60px}
+  body[data-mode=totals] .goalsCol{width:52px}
+  .score{gap:4px}
+}
+@media(max-width:379px){
+  header{flex-wrap:wrap}
+  .boardTop .spread h2{font-size:17px}
+  .info span{display:none}
+  .tools select{font-size:13px;padding-inline:4px}
+}
+@media(max-width:353px){
+  .goalsCol,.gf{display:none}
+}
+</style>
+</head>
+<body data-mode="totals">
+<a class="back" href="../../">← All matches</a>
+<header>
+  <div class="club">
+    <svg id="pitch" width="46" height="32" viewBox="0 0 46 32" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <rect x="1" y="1" width="44" height="30" rx="4"/><path d="M23 1v30M1 9h8v14H1m44 0h-8V9h8"/><circle cx="23" cy="16" r="6"/>
+    </svg>
+    <div><h1 id="club">Sport Union Döbling</h1><p id="date">21 December 2026</p></div>
+  </div>
+  
+  <div class="score"><span>White</span> <b id="finalScore"></b> <span class="blue">Blue</span></div>
+</header>
+<nav class="tabs" aria-label="Match view"><a id="openGoals" href="../"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 1v14l12-7z"/></svg>Goals <span>49</span></a><a id="openShots" href="../shots/"><svg width="19" height="19" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><circle cx="11" cy="11" r="2"/><path d="M11 1v5m0 10v5M1 11h5m10 0h5"/></svg>Shot map <span>183</span></a><a id="openStats" aria-current="page" href="../plus-minus/"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 5h7M5.5 1.5v7M11 15h7M3.5 16.5l13-13"/></svg>Plus/Minus</a></nav>
+<main>
+  <section class="board" aria-labelledby="heading">
+    <div class="boardTop">
+      <div class="spread">
+        <h2 id="heading">Plus/Minus</h2>
+        <button class="info" id="explain" aria-haspopup="dialog"><span class="i">i</span> How it works</button>
+      </div>
+      <p class="intro"><strong>+/−</strong> is the goal difference with you on court. <strong>vs Team</strong> compares it with your team’s average over the same number of goals.</p>
+      <div id="modes" role="group" aria-label="Table view">
+        <button data-mode="totals" aria-pressed="true">Totals</button>
+        <button data-mode="timeline" aria-pressed="false">All 49 goals</button>
+      </div>
+      <div class="key">
+        <span><i class="pos">+</i> Scored</span>
+        <span><i class="neg">−</i> Conceded</span>
+        <span><i class="box">+</i> Goalkeeper</span>
+        <span><i class="out">·</i> Off court</span>
+        <span class="scrollCue">↔ Scroll through goals</span>
+      </div>
+    </div>
+    <div class="matrix" id="matrix">
+      <table id="roster" aria-label="Full match totals and roles at each goal"></table>
+    </div>
+    <div class="boardFoot"><span id="hint">Select a player for their match graph or a goal for its lineups.</span>
+      <button class="textLink" id="toTrend">Player graph ↓</button>
+    </div>
+  </section>
+  <section id="event" aria-label="Selected goal">
+    <div class="eventBar">
+      <div class="steps">
+        <button id="prev" aria-label="Previous goal">‹</button>
+        <div class="focusGoal"><strong id="number"></strong><small id="clock"></small></div>
+        <button id="next" aria-label="Next goal">›</button>
+      </div>
+      <div class="score"><span>White</span> <b id="tally"></b> <span class="blue">Blue</span></div>
+      <div class="goalInfo"><span id="scorer"></span><small id="keepers"></small></div>
+      <div class="watch">
+        <button id="showXI" aria-controls="lineups" aria-expanded="false">Lineups</button>
+        <a id="watch"><svg width="12" height="14" viewBox="0 0 12 14" fill="currentColor" aria-hidden="true"><path d="M1 1v12l10-6Z"/></svg>Watch goal</a>
+      </div>
+    </div>
+    <div id="lineups" hidden></div>
+  </section>
+  <section id="progress" aria-labelledby="progressTitle">
+    <div class="spread">
+      <h2 id="progressTitle">Player progression</h2>
+      <a class="textLink" href="#heading" id="toBoard">All players ↑</a>
+    </div>
+    <div class="tools">
+      <label><span><i class="dot"></i>Player</span><select id="player"></select></label>
+      <label><span><i class="dot alt"></i>Compare with</span><select id="compare"></select></label>
+      <div class="seg" role="group" aria-label="Horizontal axis">
+        <button data-axis="goal" aria-pressed="true">By goal</button>
+        <button data-axis="time" aria-pressed="false">By time</button>
+      </div>
+    </div>
+    <div id="readout" aria-live="polite"></div>
+    <div id="plots">
+      <div class="chartHead"><h3>Plus/Minus</h3><div id="raw" class="values"></div></div>
+      <svg id="absolute" role="img"></svg>
+      <div class="chartHead"><h3>vs Team <button id="calc" aria-label="Explain vs Team" aria-haspopup="dialog"><span class="i">i</span></button></h3><div id="relative" class="values"></div></div>
+      <svg id="adjusted" role="img"></svg>
+    </div>
+    <div class="scrub"><input id="scrubber" type="range" min="0" max="49" value="49" step="1" aria-label="Inspect match at goal">
+      <div class="spread"><small>Kickoff</small><span id="goalLabel"></span><small>Full time</small></div>
+    </div>
+    <p class="note">Each step is a goal. Both lines stay level while the player is off court. The team average uses the final score across all 49 goals.</p>
+  </section>
+</main>
+<dialog id="help" aria-labelledby="helpTitle">
+  <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+  <h2 id="helpTitle">How to read Plus/Minus</h2>
+  <p><b>+/−</b> counts goals while you play, including in goal. You get +1 when your team scores and −1 when it concedes.</p>
+  <p><b>vs Team</b> shows how far your goal difference is above or below your team’s average for the same number of goals by both sides.</p>
+  <div id="worked"></div>
+  <small>Field and GK split the total by role. An outlined mark shows who kept goal at that instant. A spell with no goals leaves no mark.</small>
+</dialog>
+<script id="matchData" type="application/json">{"players":{"W1":"Timon","W2":"Matteo","W3":"Costas","W4":"Philipp W.","W5":"Christian S.","W6":"Karl K.","B1":"Emil","B2":"Christoph E.","B3":"Artem M.","B4":"Djordjo P.","B5":"Engin K.","B6":"Roland N."},"goals":[{"id":1,"time":"00:20:08","scorer":"B2","white":"1456","blue":"4123"},{"id":2,"time":"00:21:05","scorer":"B4","white":"2156","blue":"5234"},{"id":3,"time":"00:21:30","scorer":"W6","white":"3126","blue":"6345"},{"id":4,"time":"00:23:26","scorer":"B6","white":"4123","blue":"1456"},{"id":5,"time":"00:25:42","scorer":"B1","white":"5234","blue":"2156"},{"id":6,"time":"00:26:08","scorer":"W6","white":"6345","blue":"3126"},{"id":7,"time":"00:26:50","scorer":"B1","white":"1456","blue":"4123"},{"id":8,"time":"00:29:09","scorer":"W6","white":"2156","blue":"5234"},{"id":9,"time":"00:33:27","scorer":"B3","white":"3126","blue":"6345"},{"id":10,"time":"00:35:10","scorer":"W1","white":"4123","blue":"1456"},{"id":11,"time":"00:35:56","scorer":"W2","white":"5234","blue":"2156"},{"id":12,"time":"00:36:59","scorer":"B2","white":"6345","blue":"3126"},{"id":13,"time":"00:38:39","scorer":"B2","white":"1456","blue":"4123"},{"id":14,"time":"00:39:18","scorer":"W1","white":"2156","blue":"5234"},{"id":15,"time":"00:41:45","scorer":"W1","white":"3126","blue":"6345"},{"id":16,"time":"00:45:12","scorer":"B5","white":"4123","blue":"1456"},{"id":17,"time":"00:45:54","scorer":"B5","white":"5234","blue":"2156"},{"id":18,"time":"00:48:01","scorer":"B6","white":"6345","blue":"3126"},{"id":19,"time":"00:48:51","scorer":"B3","white":"1456","blue":"4123"},{"id":20,"time":"00:50:38","scorer":"W1","white":"2156","blue":"5234"},{"id":21,"time":"00:52:15","scorer":"W1","white":"3126","blue":"6345"},{"id":22,"time":"00:52:50","scorer":"W4","white":"4123","blue":"1456"},{"id":23,"time":"00:53:31","scorer":"B5","white":"5234","blue":"2156"},{"id":24,"time":"00:54:04","scorer":"W3","white":"6345","blue":"3126"},{"id":25,"time":"00:54:38","scorer":"B1","white":"1456","blue":"4123"},{"id":26,"time":"00:55:22","scorer":"W5","white":"2156","blue":"5234"},{"id":27,"time":"00:56:17","scorer":"B3","white":"3126","blue":"6345"},{"id":28,"time":"00:56:51","scorer":"B4","white":"4123","blue":"1456"},{"id":29,"time":"00:57:34","scorer":"B6","white":"5234","blue":"2156"},{"id":30,"time":"01:00:24","scorer":"B1","white":"6345","blue":"3126"},{"id":31,"time":"01:02:30","scorer":"W5","white":"1456","blue":"4123"},{"id":32,"time":"01:03:44","scorer":"B2","white":"2156","blue":"5234"},{"id":33,"time":"01:05:42","scorer":"B3","white":"3126","blue":"6345"},{"id":34,"time":"01:15:16","scorer":"B5","white":"5234","blue":"2156"},{"id":35,"time":"01:18:34","scorer":"B1","white":"6345","blue":"3126"},{"id":36,"time":"01:19:26","scorer":"B2","white":"1456","blue":"4123"},{"id":37,"time":"01:20:24","scorer":"W1","white":"2156","blue":"5234"},{"id":38,"time":"01:20:56","scorer":"B4","white":"4126","blue":"6345"},{"id":39,"time":"01:21:26","scorer":"W1","white":"5124","blue":"1456"},{"id":40,"time":"01:22:40","scorer":"B6","white":"6245","blue":"2156"},{"id":41,"time":"01:23:08","scorer":"W1","white":"1456","blue":"3126"},{"id":42,"time":"01:23:44","scorer":"B3","white":"2156","blue":"4123"},{"id":43,"time":"01:24:10","scorer":"W6","white":"4126","blue":"5234"},{"id":44,"time":"01:25:40","scorer":"W1","white":"5124","blue":"6345"},{"id":45,"time":"01:27:42","scorer":"W6","white":"6245","blue":"1456"},{"id":46,"time":"01:28:14","scorer":"W4","white":"1456","blue":"2156"},{"id":47,"time":"01:28:42","scorer":"B2","white":"2156","blue":"3126"},{"id":48,"time":"01:29:55","scorer":"B1","white":"4126","blue":"4123"},{"id":49,"time":"01:30:24","scorer":"W4","white":"5124","blue":"5234"}]}</script>
+<script>'use strict'
+
+const $ = id => document.getElementById(id)
+const {players, goals} = JSON.parse($('matchData').textContent)
+const teams = {W: 'White', B: 'Blue'}
+const shirts = Object.keys(players)
+const teamShirts = side => shirts.filter(id => id[0] === side)
+const label = id => teams[id[0]] + ' ' + id[1] + ' · ' + players[id]
+const escapeText = s => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;')
+const nameOf = id => escapeText(players[id])
+const signed = (v, places = 0) => (v < 0 ? '−' : v > 0 ? '+' : '') + Math.abs(v).toFixed(places)
+const shade = v => v < 0 ? 'loss' : v > 0 ? 'gain' : 'level'
+const sides = {W: 'white', B: 'blue'}
+const end = goals.length
+const indexFile = location.protocol === 'file:' ? 'index.html' : ''
+const events = [{W: 0, B: 0, id: 0, time: '00:19:00.36'}]
+for (const g of goals) {
+  const last = events.at(-1)
+  events.push({...g, W: last.W + Number(g.scorer[0] === 'W'), B: last.B + Number(g.scorer[0] === 'B')})
+}
+for (const g of events) g.seconds = g.time.split(':').reduce((n, t) => n * 60 + Number(t), 0)
+const margin = id => 2 * events[end][id[0]] - end
+const tally = g => g.W + ' – ' + g.B
+$('finalScore').textContent = tally(events[end])
+
+// The final team rate stays fixed throughout the game. Only on-court goals move the curves.
+const series = {}
+for (const id of shirts) {
+  const rows = [{gf: 0, ga: 0, raw: 0, adj: 0, keeper: 0, role: ''}]
+  for (const g of goals) {
+    const last = rows.at(-1)
+    const index = g[sides[id[0]]].indexOf(id[1])
+    const role = index < 0 ? 'Off court' : index === 0 ? 'Goalkeeper' : 'Outfield'
+    const delta = index < 0 ? 0 : g.scorer[0] === id[0] ? 1 : -1
+    const gf = last.gf + Number(delta > 0)
+    const ga = last.ga + Number(delta < 0)
+    const raw = gf - ga
+    const keeper = last.keeper + (index === 0 ? delta : 0)
+    const adj = (raw * end - (gf + ga) * margin(id)) / end
+    rows.push({gf, ga, raw, adj, delta, keeper, role})
+  }
+  series[id] = rows
+}
+
+const params = new URLSearchParams(location.search)
+let player = shirts.includes(params.get('player')) ? params.get('player') : 'W1'
+let compare = ''
+let goal = Math.min(end, Number(location.hash.match(/^#goal-(\d+)$/)?.[1] ?? end))
+let axis = 'goal'
+const selected = () => compare ? [player, compare] : [player]
+const dot = id => `<i class="dot${id === compare ? ' alt' : ''}"></i>`
+
+function tableRow(id) {
+  const r = series[id][end]
+  const marks = goals.map(g => {
+    const {role, delta} = series[id][g.id]
+    const style = delta > 0 ? 'pos' : delta < 0 ? 'neg' : 'out'
+    const sign = delta > 0 ? '+' : delta < 0 ? '−' : '·'
+    const hint = `${nameOf(id)} · Goal ${g.id} · ${role}` + (delta ? ' · ' + signed(delta) : '')
+    return `<td class="goalCell"><button class="mark" data-goal="${g.id}" aria-label="${hint}"
+      title="${hint}" tabindex="-1"><i class="${style}${role === 'Goalkeeper' ? ' box' : ''}">${sign}</i></button></td>`
+  }).join('')
+  return `<tr data-player="${id}">
+    <th scope="row"><button class="name"><b>${id[1]}</b>${nameOf(id)}</button></th>${marks}
+    <td class="num gf">${r.gf}–${r.ga}</td><td class="num">${signed(r.raw - r.keeper)}</td>
+    <td class="num">${signed(r.keeper)}</td><td class="num total ${shade(r.raw)}">${signed(r.raw)}</td>
+    <td class="num relative ${shade(r.adj)}"><button class="detail" aria-haspopup="dialog"
+      aria-label="Explain vs Team for ${nameOf(id)}, ${signed(r.adj, 1)}">${signed(r.adj, 1)}</button></td></tr>`
+}
+
+const numbers = goals.map(g => `<th scope="col" class="colnum"><button data-goal="${g.id}" tabindex="-1"
+  aria-label="Goal ${g.id}, ${nameOf(g.scorer)}">${g.id}</button></th>`).join('')
+$('roster').innerHTML = `<colgroup><col class="playerCol"><col class="goalCol" span="${end}">
+  <col class="goalsCol"><col class="statCol" span="3"><col class="vsCol"></colgroup>` +
+  Object.entries(teams).map(([side, team]) => `<tbody><tr class="side ${side === 'B' ? 'blueSide' : ''}">
+    <th scope="col"><span class="badge">${team}</span></th>${numbers}
+    <th scope="col" class="num gf" title="Goals for and against">GF–GA</th>
+    <th scope="col" class="num">Field</th><th scope="col" class="num">GK</th><th scope="col" class="num">+/−</th>
+    <th scope="col" class="num"><button class="formula" aria-haspopup="dialog">vs Team</button></th></tr>
+    ${teamShirts(side).map(tableRow).join('')}</tbody>`).join('')
+
+function explain(id, at = end) {
+  const r = series[id][at]
+  const team = teams[id[0]]
+  const n = r.gf + r.ga
+  const base = n * margin(id) / end
+  const rounded = signed(base, Number.isInteger(base) ? 0 : 1)
+  const amount = Math.abs(r.adj).toFixed(1).replace(/\.0$/, '')
+  const result = r.adj === 0 ? 'Right at the team average.' :
+    `${amount} ${amount === '1' ? 'goal' : 'goals'} ${r.adj > 0 ? 'above' : 'below'} ${team}’s average.`
+  const interval = at === end ? 'Full match' : at ? 'Through goal ' + at : 'Kickoff'
+  const sample = n + (n === 1 ? ' goal' : ' goals')
+  $('worked').innerHTML = `<h3>${escapeText(label(id))} · ${interval}</h3>
+    <p>With ${nameOf(id)} on court, ${team} scored ${r.gf} and conceded ${r.ga}. That’s <b>${signed(r.raw)}</b> over ${sample}.</p>
+    <p>${team} finished at ${signed(margin(id))} over ${end} goals. For ${sample}, the team average works out to<br>
+      <b>${signed(margin(id))} × ${n} / ${end} ${Number.isInteger(base) ? '=' : '≈'} ${rounded}</b></p>
+    <p><b>vs Team &nbsp; ${signed(r.raw)} − (${rounded}) = ${signed(r.adj, 1)}</b></p>
+    <p>${result}</p>`
+  $('help').showModal()
+}
+
+function showLineups(g) {
+  $('lineups').innerHTML = Object.entries(teams).map(([side, team]) => {
+    const ids = [...g[sides[side]]].map(n => side + n)
+    const list = arr => arr.map(id => id[1] + ' ' + nameOf(id)).join(' · ')
+    return `<div><h3 class="${sides[side]}">${team}</h3>
+      <p><span>GK</span>${list(ids.slice(0, 1))}</p>
+      <p><span>Field</span>${list(ids.slice(1))}</p>
+      <p><span>Off</span>${list(teamShirts(side).filter(id => !ids.includes(id)))}</p></div>`
+  }).join('')
+  if (g.id === 33 || g.id === 34) {
+    const note = document.createElement('small')
+    note.textContent = 'Between goals 33 and 34, ' + players.W4 + ' and ' + players.B1 +
+      ' also played in goal. Neither team scored during that spell.'
+    $('lineups').append(note)
+  }
+}
+
+function eventPanel() {
+  const g = events[goal]
+  $('number').textContent = goal ? 'Goal ' + goal : 'Kickoff'
+  $('clock').textContent = new Date(Math.round(g.seconds) * 1000).toISOString().slice(11, 19)
+  $('tally').textContent = tally(g)
+  $('scorer').textContent = goal ? label(g.scorer) : 'Start of play'
+  $('keepers').textContent = goal ? `GK · White ${g.white[0]} · Blue ${g.blue[0]}` : ''
+  $('prev').disabled = goal === 0
+  $('next').disabled = goal === end
+  $('showXI').disabled = !goal
+  if (!goal) $('showXI').setAttribute('aria-expanded', 'false')
+  $('watch').hidden = !goal
+  $('watch').href = $('openGoals').href = '../' + indexFile + (goal ? '#goal-' + goal : '')
+  $('openShots').href = '../shots/' + indexFile + (goal ? '#goal-' + goal : '?player=' + player)
+  $('lineups').hidden = !goal || $('showXI').getAttribute('aria-expanded') !== 'true'
+  if (!$('lineups').hidden) showLineups(g)
+}
+
+const charts = [
+  {plot: $('absolute'), values: $('raw'), key: 'raw', title: 'Plus/Minus', places: 0},
+  {plot: $('adjusted'), values: $('relative'), key: 'adj', title: 'vs Team', places: 1}
+]
+let xs, y, width
+const ink = id => id === compare ? 'var(--orange)' : 'var(--mint)'
+function drawCharts() {
+  width = $('plots').clientWidth
+  const left = 32, right = width - 18, top = 13, bottom = width < 550 ? 139 : 165
+  const span = events[end].seconds - events[0].seconds
+  xs = events.map(g => left + (right - left) * (axis === 'goal'
+    ? g.id / end : (g.seconds - events[0].seconds) / span))
+  const values = selected().flatMap(id => series[id].flatMap(r => [r.raw, r.adj]))
+  const step = Math.max(1, Math.ceil((Math.max(...values) - Math.min(...values)) / 6))
+  const low = Math.floor(Math.min(...values) / step) * step
+  const high = Math.ceil(Math.max(...values) / step) * step
+  y = v => top + (bottom - top) * (high - v) / (high - low)
+  let grid = ''
+  for (let v = low; v <= high; v += step) {
+    grid += `<path d="M${left} ${y(v)}H${right}" stroke="${v ? 'var(--edge)' : '#7992a2'}"/>
+      <text x="${left - 7}" y="${y(v) + 4}" text-anchor="end">${signed(v)}</text>`
+  }
+  // The time scale displays elapsed minutes from kickoff in the source recording.
+  let ticks = ''
+  const stride = width < 600 ? 10 : 5
+  const count = axis === 'goal' ? end : span / 60
+  for (let i = 0; i <= count; i += stride) {
+    const x = left + (right - left) * i / count
+    ticks += `<text x="${x}" y="${bottom + 22}" text-anchor="middle">${i}${axis === 'time' ? '′' : ''}</text>`
+    grid += `<path d="M${x} ${top}V${bottom}" stroke="var(--edge)" opacity="0.55"/>`
+  }
+  for (const {plot, key} of charts) {
+    plot.setAttribute('viewBox', `0 0 ${width} ${bottom + 30}`)
+    const paths = selected().slice().reverse().map(id => {
+      const d = series[id].map((r, i) => i ? `H${xs[i]}V${y(r[key])}` : `M${left} ${y(0)}`).join('')
+      return `<path d="${d}" fill="none" stroke="${ink(id)}" stroke-width="2.5" stroke-linejoin="round"/>`
+    }).join('')
+    plot.innerHTML = grid + ticks + paths + `<g class="cursor"></g>`
+  }
+}
+
+function updateReadout() {
+  const g = events[goal]
+  const title = goal ? 'Goal ' + goal + ' · ' + tally(g) : 'Kickoff'
+  $('readout').innerHTML = `<strong>${title}</strong>` + (goal ? selected().map(id => {
+    const r = series[id][goal]
+    return `<span>${dot(id)}${nameOf(id)} · ${r.role} ${r.delta ?
+      '<b class="' + shade(r.delta) + '">' + signed(r.delta) + '</b>' : ''}</span>`
+  }).join('') : '')
+  $('scrubber').value = goal
+  $('scrubber').setAttribute('aria-valuetext', title)
+  const elapsed = Math.round(g.seconds - events[0].seconds)
+  const clock = Math.floor(elapsed / 60) + ':' + String(elapsed % 60).padStart(2, '0')
+  $('goalLabel').textContent = 'Goal ' + goal + (axis === 'time' ? ' · ' + clock : ' of ' + end)
+  for (const chart of charts) {
+    const {plot, key, values, places} = chart
+    const x = xs[goal]
+    let marks = `<path d="M${x} 4V${plot.viewBox.baseVal.height - 23}" stroke="#c7dce5" stroke-dasharray="4 3"/>`
+    values.innerHTML = selected().map(id => {
+      const v = series[id][goal][key]
+      const point = id === compare ? `<rect x="${x - 4}" y="${y(v) - 4}" width="8" height="8"` :
+        `<circle cx="${x}" cy="${y(v)}" r="5"`
+      marks += point + ` fill="${ink(id)}" stroke="var(--bg)" stroke-width="1.5"/>`
+      return `<span>${dot(id)}${nameOf(id)} <b>${signed(v, places)}</b></span>`
+    }).join('')
+    plot.querySelector('.cursor').innerHTML = marks
+    plot.setAttribute('aria-label', chart.title + ', ' + title + ', ' + values.innerText)
+  }
+}
+
+function selectGoal(n) {
+  goal = Math.max(0, Math.min(end, n))
+  $('roster').querySelectorAll('.active').forEach(cell => cell.classList.remove('active'))
+  $('roster').querySelectorAll(`[data-goal="${goal}"]`).forEach(btn =>
+    (btn.classList.contains('mark') ? btn : btn.parentElement).classList.add('active'))
+  $('roster').querySelectorAll('.mark[tabindex="0"]').forEach(btn => btn.tabIndex = -1)
+  const mark = $('roster').querySelector(`.chosen .mark[data-goal="${goal || 1}"]`)
+  mark.tabIndex = 0
+  const matrix = $('matrix')
+  if (mark.offsetWidth && matrix.scrollWidth > matrix.clientWidth) {
+    const col = mark.getBoundingClientRect()
+    const area = matrix.getBoundingClientRect()
+    const first = $('roster').rows[0].cells[0].offsetWidth
+    if (col.left < area.left + first || col.right > area.right) {
+      matrix.scrollLeft += col.left - area.left - (first + area.width) / 2
+    }
+  }
+  eventPanel()
+  updateReadout()
+}
+
+function updatePlayers() {
+  if (player === compare) compare = ''
+  $('player').value = player
+  $('compare').value = compare
+  for (const option of $('compare').options) option.disabled = option.value === player
+  for (const row of $('roster').querySelectorAll('[data-player]')) {
+    const active = row.dataset.player === player
+    row.classList.toggle('chosen', active)
+    row.querySelector('.name').setAttribute('aria-pressed', active)
+  }
+  drawCharts()
+  selectGoal(goal)
+}
+
+function jump(id) {
+  $(id).scrollIntoView({block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'})
+}
+$('roster').addEventListener('click', e => {
+  const button = e.target.closest('button')
+  if (!button) return
+  const id = button.closest('[data-player]')?.dataset.player
+  if (button.matches('.formula,.detail')) return explain(id || player)
+  if (button.dataset.goal) goal = Number(button.dataset.goal)
+  if (id && id !== player) {
+    player = id
+    updatePlayers()
+  } else selectGoal(goal)
+  if (button.matches('.name')) jump('progress')
+  else $('event').scrollIntoView({block: 'nearest'})
+})
+$('roster').addEventListener('keydown', e => {
+  if (!e.target.matches('.mark')) return
+  const dirs = {ArrowUp: [-1, 0], ArrowDown: [1, 0], ArrowLeft: [0, -1], ArrowRight: [0, 1]}
+  if (!Object.hasOwn(dirs, e.key)) return
+  e.preventDefault()
+  const [di, dj] = dirs[e.key]
+  const id = shirts[shirts.indexOf(e.target.closest('tr').dataset.player) + di]
+  const n = Number(e.target.dataset.goal) + dj
+  $('roster').querySelector(`[data-player="${id}"] .mark[data-goal="${n}"]`)?.focus()
+})
+
+for (const select of [$('player'), $('compare')]) {
+  if (select === $('compare')) select.add(new Option('None', ''))
+  for (const side of Object.keys(teams)) {
+    const group = document.createElement('optgroup')
+    group.label = teams[side]
+    for (const id of teamShirts(side)) group.append(new Option(label(id), id))
+    select.append(group)
+  }
+}
+$('player').onchange = e => { player = e.target.value; updatePlayers() }
+$('compare').onchange = e => { compare = e.target.value; updatePlayers() }
+$('prev').onclick = () => selectGoal(goal - 1)
+$('next').onclick = () => selectGoal(goal + 1)
+$('scrubber').oninput = e => selectGoal(Number(e.target.value))
+$('showXI').onclick = () => {
+  $('showXI').setAttribute('aria-expanded', $('lineups').hidden)
+  eventPanel()
+}
+$('toTrend').onclick = () => jump('progress')
+$('toBoard').onclick = e => { e.preventDefault(); jump('heading') }
+$('calc').onclick = () => explain(player, goal)
+$('explain').onclick = () => explain(player)
+for (const mode of document.querySelectorAll('#modes button')) {
+  mode.onclick = () => {
+    document.body.dataset.mode = mode.dataset.mode
+    for (const b of mode.parentNode.children) b.setAttribute('aria-pressed', b === mode)
+    selectGoal(goal)
+  }
+}
+for (const button of document.querySelectorAll('[data-axis]')) {
+  button.onclick = () => {
+    axis = button.dataset.axis
+    for (const b of button.parentNode.children) b.setAttribute('aria-pressed', b === button)
+    drawCharts()
+    updateReadout()
+  }
+}
+for (const {plot} of charts) {
+  const inspect = e => {
+    const x = e.clientX - plot.getBoundingClientRect().left
+    const i = xs.reduce((best, v, j) => Math.abs(x - v) < Math.abs(x - xs[best]) ? j : best, 0)
+    if (i !== goal) selectGoal(i)
+  }
+  plot.onclick = inspect
+  plot.onpointermove = e => { if (e.buttons === 1 && e.pointerType === 'mouse') inspect(e) }
+}
+updatePlayers()
+new ResizeObserver(() => {
+  if (width !== $('plots').clientWidth) {
+    drawCharts()
+    selectGoal(goal)
+  }
+}).observe($('plots'))
+</script>
+</body>
+</html>
